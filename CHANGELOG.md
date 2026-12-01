@@ -6,6 +6,17 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/) and [Conventional Commits](https://www.conventionalcommits.org/).
 
+## v17.6.0 (2026-11-30)
+
+### Changed
+
+- **Core**: Upgraded Zensical to v0.1.4
+
+### Fixed
+
+- **Wiki**: Fixed abbreviation list syntax error
+- **Core**: Updated tests to catch abbreviation list syntax errors
+
 ## v17.5.0 (2026-11-25)
 
 ### Added

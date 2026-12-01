@@ -337,7 +337,7 @@
 *[SUMC]: Shared User Mobility Conference / Shared Use Mobility Center
 *[SVEA]: Snoqualmie Valley Economic Alliance
 *[SVG]: Scalable Vector Graphics
-*[SWFT] Self-Weighted Fine-Tuning
+*[SWFT]: Self-Weighted Fine-Tuning
 *[TAM]: Transportation Asset Management
 *[TAMP]: Transportation Asset Management Plan
 *[TANF]: Temporary Assistance for Needy Families
