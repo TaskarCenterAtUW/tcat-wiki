@@ -12,6 +12,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 - **Core**: Upgraded Zensical to v0.1.4
 
+### Fixed
+
+- **Wiki**: Fixed abbreviation list syntax error
+- **Core**: Updated tests to catch abbreviation list syntax errors
+
 ## v17.5.0 (2026-11-25)
 
 ### Added

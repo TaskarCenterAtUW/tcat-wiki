@@ -48,7 +48,7 @@ topics:
 risk_level: low
 authority_level: official
 publication_status: published
-last_reviewed: 2026-11-11
+last_reviewed: 2026-11-30
 retrieval_priority: high
 assistant_behavior:
     allow_inference: false
@@ -65,7 +65,7 @@ tags:
 
 ## Short Answer
 
-This page lists all 420 abbreviations, acronyms, and initialisms used across TCAT Wiki documentation and TCAT platforms and tools.
+This page lists all 421 abbreviations, acronyms, and initialisms used across TCAT Wiki documentation and TCAT platforms and tools.
 
 ## Significance
 
@@ -416,6 +416,7 @@ The table below maps each abbreviated form to its full expansion. Entries are so
 | SUMC | Shared User Mobility Conference / Shared Use Mobility Center |
 | SVEA | Snoqualmie Valley Economic Alliance |
 | SVG | Scalable Vector Graphics |
+| SWFT | Self-Weighted Fine-Tuning |
 | TAM | Transportation Asset Management |
 | TAMP | Transportation Asset Management Plan |
 | TANF | Temporary Assistance for Needy Families |
