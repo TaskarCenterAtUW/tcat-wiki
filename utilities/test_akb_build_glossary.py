@@ -27,3 +27,17 @@ def test_substantive_difference_is_not_ignored():
     new = "---\nlast_reviewed: 2026-08-28\n---\n\n# Changed Glossary\n"
 
     assert not glossary._only_last_reviewed_differs(old, new)
+
+
+def test_all_abbreviation_definitions_use_plugin_syntax():
+    lines = glossary.INPUT_PATH.read_text(encoding="utf-8").splitlines()
+    malformed = [
+        f"{line_number}: {line}"
+        for line_number, line in enumerate(lines, start=1)
+        if line.startswith("*[") and glossary.ABBR_RE.fullmatch(line) is None
+    ]
+
+    assert not malformed, (
+        "Abbreviation definitions must use '*[ABBR]: Expansion'; "
+        f"malformed lines: {malformed}"
+    )
