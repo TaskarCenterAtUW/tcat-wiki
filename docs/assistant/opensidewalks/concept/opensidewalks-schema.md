@@ -19,7 +19,7 @@ topics:
 risk_level: medium
 authority_level: provisional
 publication_status: draft
-last_reviewed: 2026-07-22
+last_reviewed: 2026-12-02
 retrieval_priority: high
 assistant_behavior:
     allow_inference: false
@@ -48,7 +48,7 @@ The graph model allows routing and analysis tools to construct network relations
 
 ## What This Means
 
-Core entities include Nodes, Edges, and Zones. Custom Nodes, Edges, and Zones extend those graph models; Custom Points, Lines, and Polygons extend the non-network Adjacent models. Edges reference endpoint Nodes with `_u_id` and `_v_id`; Zones reference Nodes with `_w_id`. Data is intended to be largely compatible with OpenStreetMap but may come from other sources.
+Core entities include Nodes, Edges, and Zones. Custom Nodes, Edges, and Zones extend those graph models; Custom Points, Lines, and Polygons extend the non-network Adjacent models. Edges reference endpoint Nodes with `_u_id` and `_v_id`; Zones reference Nodes with `_w_id`. Data is intended to be largely compatible with OpenStreetMap but may come from other sources. Tags' keys and values follow the OpenStreetMap API's maximum of 255 UTF-8 Unicode code points.
 
 ## What This Does Not Mean
 
@@ -64,7 +64,7 @@ A sidewalk Edge references two endpoint Nodes, while a nearby bench is represent
 
 ## Assistant Guidance
 
-Do not infer a field's meaning across schema versions. Ask which entity, geometry, and consumer are involved, and cite the versioned schema.
+Do not infer a field's meaning across schema versions. Distinguish OSM tag keys from other serialized properties when discussing key-length limits, and cite the versioned schema and upstream [OpenStreetMap API v0.6 documentation](https://wiki.openstreetmap.org/wiki/API_v0.6).
 
 ## Related Concepts
 

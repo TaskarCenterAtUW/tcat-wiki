@@ -18,7 +18,7 @@ topics:
 risk_level: medium
 authority_level: explanatory
 publication_status: draft
-last_reviewed: 2026-10-26
+last_reviewed: 2026-12-02
 retrieval_priority: high
 assistant_behavior:
     allow_inference: false
@@ -49,7 +49,7 @@ Sidewalks use `highway=footway` and `footway=sidewalk`; crossings use `footway=c
 
 ## What This Does Not Mean
 
-The categories do not prove that every feature is mapped, correctly tagged, or accessible to every traveler.
+A painted or hatched area alone does not establish that OS-CONNECT represents a traffic island; physical separation, the feature's role in the crossing movement, and nearby pedestrian connections can affect its representation. The categories do not prove that every feature is mapped, correctly tagged, or accessible to every traveler.
 
 ## How To Use This
 

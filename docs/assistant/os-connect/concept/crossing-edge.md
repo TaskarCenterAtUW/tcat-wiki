@@ -18,7 +18,7 @@ topics:
 risk_level: medium
 authority_level: provisional
 publication_status: draft
-last_reviewed: 2026-08-28
+last_reviewed: 2026-12-02
 retrieval_priority: high
 assistant_behavior:
     allow_inference: false
@@ -46,15 +46,15 @@ Representing crossings as edges allows network analysis and routing to distingui
 
 ## What This Means
 
-Inspect the graph schema and edge attributes to understand direction, cost, restrictions, connections, and source. A crossing edge may be derived or processed rather than a direct field observation.
+Inspect the graph schema and edge attributes to understand direction, cost, restrictions, connections, and source. A crossing edge may be derived or processed rather than a direct field observation. For a closed crossing, keep the geometry connected and represent its closed status with a tag tgat represents the restriction, rather than disconnecting the edge from the network.
 
 ## What This Does Not Mean
 
-A graph includes a crossing edge between two sidewalk nodes. A routing analysis can use it to test network connectivity while separately considering crossing attributes and current conditions.
+A connected crossing edge does not prove that the crossing is open for pedestrians or any other mode, safe, or legally designated. Graph connectivity alone is not a legal or engineering determination.
 
 ## How To Use This
 
-A crossing edge does not prove that a physical crossing exists exactly as modeled, that it is accessible, or that it is safe. Graph connectivity is not a legal or engineering determination.
+Check release-specific closure and access attributes before treating a crossing as usable; use the documented schema for exact keys and supported modes.
 
 ## Example
 
