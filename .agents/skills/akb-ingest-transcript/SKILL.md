@@ -51,6 +51,8 @@ End with: **Do you want to make any changes to this plan, or should I proceed wi
 
 Only after approval, reread each target and apply transcript-supported changes only. Flag conflicts instead of choosing silently.
 
+Article prose must never narrate the evidence source or review process. Do not write phrases such as `The transcript says...`, `The transcript does not establish...`, or `The available evidence suggests...`; state the supported subject-matter fact directly, including any genuine domain limitation. Keep provenance and confidence discussion in the proposal's **Evidence notes**, not in article text.
+
 For new pages, invoke the `akb-new-article` skill.
 
 For updates, modify only evidence-affected sections/metadata. Regenerate `docs/assistant/dispatch.md` with `python utilities/akb_generate_dispatch.py`; never edit it manually. Validate paths, types, fields, enums, headings, existing links, uncertainty, claims, and publication restrictions. Report changed files, unresolved evidence, and validation performed; run no unrelated work.
