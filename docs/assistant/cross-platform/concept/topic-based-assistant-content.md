@@ -17,12 +17,12 @@ topics:
 risk_level: medium
 authority_level: provisional
 publication_status: draft
-last_reviewed: 2026-06-02
+last_reviewed: 2026-12-02
 retrieval_priority: high
 assistant_behavior:
     allow_inference: false
-    requires_citation: true
-    abstain_if_missing_context: true
+    requires_citation: false
+    abstain_if_missing_context: false
 related_pages:
     - assistant/cross-platform/index.md
     - assistant/cross-platform/concept/documentation-guide-types.md
@@ -44,7 +44,7 @@ Atomic pages improve retrieval and reduce unrelated context in answers.
 
 ## What This Means
 
-Each page should have a clear scope and avoid duplicating unrelated workflows.
+Each page should have a clear scope and avoid duplicating unrelated workflows. The corpus should also answer common, basic user questions directly alongside detailed technical topics.
 
 ## What This Does Not Mean
 
@@ -52,7 +52,7 @@ Concise content does not permit unsupported inference or omitted caveats.
 
 ## How To Use This
 
-Split broad manuals into question-oriented concepts and workflows where useful.
+Split broad manuals into question-oriented concepts and workflows where useful, and pair detailed material with focused pages that answer common first-step questions.
 
 ## Example
 
