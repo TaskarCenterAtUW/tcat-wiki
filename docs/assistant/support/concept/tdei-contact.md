@@ -5,6 +5,7 @@ slug: tdei-contact
 doc_type: concept
 questions:
     - Who should external partners contact for TDEI support?
+    - How can I find the current TDEI dataset steward?
 audiences:
     - planner
     - jurisdiction
@@ -24,7 +25,7 @@ topics:
 risk_level: medium
 authority_level: provisional
 publication_status: draft
-last_reviewed: 2026-08-28
+last_reviewed: 2026-12-02
 retrieval_priority: high
 assistant_behavior:
     allow_inference: false
@@ -45,7 +46,7 @@ tags:
 
 ## Short Answer
 
-Use the current TDEI Portal documentation for documented questions about accounts, project groups, datasets, jobs, releases, and downloads. Use the verified TDEI support email for unresolved operational issues; use Office Hours only when the question is appropriate for collaborative mapping discussion. The correct path depends on the specific workflow and access context.
+Use the current TDEI Portal documentation for documented questions about accounts, project groups, datasets, jobs, releases, and downloads. For unresolved issues, use the most specific documented support path; if it does not resolve a TDEI support question, contact the TDEI help desk at [helpdesk@tdei.us](mailto:helpdesk@tdei.us) as the final fallback. Use Office Hours when the question is appropriate for collaborative discussion.
 
 ## Significance
 
@@ -55,23 +56,24 @@ Clear routing helps partners distinguish portal support from OS-CONNECT data ste
 
 - Identify the portal action, dataset, project group, account, or release involved.
 - Consult the current TDEI manual and support information.
+- Dataset metadata may identify provenance or source organizations without naming an individual steward; use the most specific verified support path available, with the TDEI help desk at [helpdesk@tdei.us](mailto:helpdesk@tdei.us) as the final fallback.
 - Include the relevant identifier, version, error, and steps when requesting help.
 
 ## What This Does Not Mean
 
-The TDEI support path does not guarantee access, correction, publication, or a response time. Do not infer a private contact from a general article.
+The TDEI support path does not guarantee access, correction, publication, or a response time. Do not infer a private contact from provenance metadata or a general article.
 
 ## How To Use This
 
-Start with the current portal manual and use the verified TDEI support email for unresolved account or portal issues. Separate those problems from OS-CONNECT data questions, which may belong in the OS-CONNECT reporting or support path.
+Start with the current portal manual and use the most specific documented support path for unresolved account or portal issues. If that path does not resolve the issue, contact the TDEI help desk at [helpdesk@tdei.us](mailto:helpdesk@tdei.us) as the final fallback. Separate those problems from OS-CONNECT data questions, which may belong in the OS-CONNECT reporting or support path.
 
 ## Example
 
-A partner cannot find a released dataset. Staff ask for the project group and dataset context, check the current portal guidance, and route the unresolved access question through the documented TDEI path.
+A partner downloads metadata for a released dataset but finds no named steward. Staff check the current portal guidance and any more specific support path, then contact the TDEI help desk at [helpdesk@tdei.us](mailto:helpdesk@tdei.us) if the question remains unresolved.
 
 ## Assistant Guidance
 
-Do not invent contact names, addresses, permissions, or timelines. Cite current TDEI documentation and abstain when the portal state or responsible owner cannot be verified.
+Do not invent contact names, addresses, permissions, or timelines. If the responsible owner cannot be verified, do not name one; use the most specific documented support path, with the TDEI help desk at [helpdesk@tdei.us](mailto:helpdesk@tdei.us) as the final fallback. Cite current TDEI documentation and abstain when the portal state or access context is missing.
 
 ## Related Concepts
 

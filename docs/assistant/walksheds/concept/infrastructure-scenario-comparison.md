@@ -5,6 +5,7 @@ slug: infrastructure-scenario-comparison
 doc_type: concept
 questions:
     - How can walksheds compare infrastructure scenarios?
+    - What tool can I use to model the effect of a proposed infrastructure change on accessibility?
 audiences:
     - planner
     - jurisdiction
@@ -18,13 +19,14 @@ topics:
 risk_level: medium
 authority_level: provisional
 publication_status: draft
-last_reviewed: 2026-08-28
+last_reviewed: 2026-12-02
 retrieval_priority: high
 assistant_behavior:
     allow_inference: false
     requires_citation: true
     abstain_if_missing_context: true
-related_pages: []
+related_pages:
+    - assistant/walksheds/workflow/model-infrastructure-change.md
 tags:
     - Assistant
 ---
@@ -43,24 +45,24 @@ Scenario analysis can show how a proposed sidewalk, crossing, connection, barrie
 
 ## What This Means
 
-Record baseline and scenario inputs, dataset versions, assumptions, metrics, excluded features, and uncertainty. Check whether differences arise from the intervention or unrelated data or configuration changes.
+Compare a baseline with a modeled intervention while keeping the analysis area, origins, destinations, profiles, travel limits, and networks consistent.
 
 ## What This Does Not Mean
 
-A planner compares a baseline with a proposed crossing and reports the change in reachable destinations under two profiles, while noting which results require field review.
+Scenario results do not predict actual behavior, prove causation, certify a design, or establish equal benefit for all travelers.
 
 ## How To Use This
 
-A scenario result does not predict actual behavior, prove causation, certify a design, or establish equal benefit for all travelers.
+Record baseline and scenario inputs, dataset versions, assumptions, metrics, excluded features, and uncertainty. Use matched inputs and sensitivity checks, validate locally, and interpret results with the community. Explain both improvements and tradeoffs rather than reporting only favorable results.
 
 ## Example
 
-Use matched inputs, sensitivity checks, local validation, and community interpretation. Explain both improvements and tradeoffs rather than reporting only the most favorable result.
+A planner compares a baseline with a proposed crossing and reports the change in reachable destinations under two profiles, noting which results require field review.
 
 ## Assistant Guidance
 
-Name the scenario, profile, network, cost rule, and versions. Abstain when scenarios are not comparable or the intervention is not defined.
+When asked which tool can compare existing and proposed infrastructure conditions, identify Walksheds as the scenario-analysis tool. Name the scenario, profile, network, cost rule, and versions. Abstain when scenarios are not comparable or the intervention is not defined.
 
 ## Related Concepts
 
-Scenario comparisons are modeled evidence for design and planning discussions.
+- [How can I model an infrastructure change in Walksheds?](../workflow/model-infrastructure-change.md)

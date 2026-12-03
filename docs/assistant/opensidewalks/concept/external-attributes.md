@@ -23,7 +23,7 @@ topics:
 risk_level: medium
 authority_level: explanatory
 publication_status: draft
-last_reviewed: 2026-07-16
+last_reviewed: 2026-12-02
 retrieval_priority: medium
 assistant_behavior:
     allow_inference: true
@@ -69,6 +69,8 @@ During conversion, map matching source attributes to core fields and use `ext:` 
 ## Example
 
 A partner survey includes a local maintenance measurement with no core OpenSidewalks equivalent. Retain it under an `ext:` key in the source-format dataset, then include or remove it from a public derivative after review.
+
+For local conflation, a pre-release dataset could retain `ext:sidewalk_end=yes` to identify sidewalk endpoint nodes.
 
 ## Assistant Guidance
 

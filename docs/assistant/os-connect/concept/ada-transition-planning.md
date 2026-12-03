@@ -19,7 +19,7 @@ topics:
 risk_level: high
 authority_level: explanatory
 publication_status: draft
-last_reviewed: 2026-10-26
+last_reviewed: 2026-12-02
 retrieval_priority: medium
 assistant_behavior:
     allow_inference: false
@@ -54,11 +54,11 @@ OS-CONNECT does not certify accessibility, prove current conditions, replace fie
 
 ## How To Use This
 
-Document the dataset version and limitations, validate important locations on the ground, and have qualified agency staff determine what evidence the plan requires.
+Document the dataset version and limitations, supplement mapped data with field-survey information for locally selected attributes, validate important locations on the ground, and have qualified agency staff determine what evidence the plan requires.
 
 ## Example
 
-An agency identifies possible gaps near public facilities in OS-CONNECT, schedules field verification, and assigns responsible facilities before drafting or updating its plan.
+A partner jurisdiction uses OS-CONNECT to identify possible gaps near public facilities, supplements the analysis with field-survey attributes chosen for local needs, and schedules verification before updating its plan.
 
 ## Assistant Guidance
 

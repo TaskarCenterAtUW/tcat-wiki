@@ -5,6 +5,7 @@ slug: report-feature-counts-and-lengths
 doc_type: concept
 questions:
     - Why do QA/QC reports show feature counts and lengths?
+    - Where can I find the number of sidewalks in a jurisdiction's data?
 audiences:
     - planner
     - jurisdiction
@@ -18,7 +19,7 @@ topics:
 risk_level: medium
 authority_level: explanatory
 publication_status: draft
-last_reviewed: 2026-11-24
+last_reviewed: 2026-12-02
 retrieval_priority: medium
 assistant_behavior:
     allow_inference: false
@@ -38,7 +39,7 @@ tags:
 
 ## Short Answer
 
-Counts show how many mapped features occur; lengths show linear extent. Walkshed tables report feature counts and lengths inside each modeled profile's reachable network, not jurisdiction-wide inventory totals. The report separates road, footpath, and total lengths from feature counts such as crossings and curbs.
+Use the jurisdiction's QA/QC report to find mapped-feature counts, such as the number of sidewalks. Counts show how many mapped features occur; lengths show linear extent. Walkshed tables report feature counts and lengths inside each modeled profile's reachable network, not jurisdiction-wide inventory totals. The report separates road, footpath, and total lengths from feature counts such as crossings and curbs.
 
 ## Significance
 

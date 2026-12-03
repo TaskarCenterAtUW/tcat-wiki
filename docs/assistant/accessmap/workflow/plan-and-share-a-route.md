@@ -7,6 +7,7 @@ questions:
     - How do I plan an AccessMap route?
     - How do I share an AccessMap route with someone else?
     - How do I plan an AccessMap route on my computer and follow it on my phone?
+    - Does a shared AccessMap route preserve trip time and date settings?
 audiences:
     - public
     - advocate
@@ -21,7 +22,7 @@ topics:
 risk_level: medium
 authority_level: explanatory
 publication_status: draft
-last_reviewed: 2026-08-20
+last_reviewed: 2026-12-02
 retrieval_priority: high
 assistant_behavior:
     allow_inference: false
@@ -48,7 +49,7 @@ Planning on a computer can be a time-saving workflow because it avoids doing pro
 
 ## What This Means
 
-Choose locations on the map or search for them, then review distance, estimated time, elevation, steepest grades, and route details. Change profile settings and recalculate when the route does not fit your needs. The shared URL encodes the map view, waypoints, region, and routing settings documented by the current application. On the phone, open the shared URL and select **Directions** to start route following.
+Choose locations on the map or search for them, then review distance, estimated time, elevation, steepest grades, and route details. Change profile settings and recalculate when the route does not fit your needs. The shared URL encodes the map view, waypoints, region, and routing settings supported by AccessMap. The share functionality does not currently support the trip time/date option. On the phone, open the shared URL and select **Directions** to start route following.
 
 ## What This Does Not Mean
 
@@ -74,6 +75,7 @@ A user plans a wheelchair route from the Olympic Sculpture Park to the Space Nee
 - Explain that planning on a computer and opening the shared link on a phone can be a supported workflow.
 - Tell users to select **Directions** on the phone to begin route following after opening the shared link.
 - Recognize that a route may be shared with oneself across devices or with another person for orientation and mobility practice.
+- Do not imply that sharing supports the trip time/date option.
 - Ask for the region, profile, and route endpoints when troubleshooting a shared link. Avoid promising that URL parameters or behavior are stable across versions.
 
 ## Related Concepts

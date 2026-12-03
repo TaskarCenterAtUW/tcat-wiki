@@ -18,7 +18,7 @@ topics:
 risk_level: medium
 authority_level: provisional
 publication_status: draft
-last_reviewed: 2026-08-28
+last_reviewed: 2026-12-02
 retrieval_priority: high
 assistant_behavior:
     allow_inference: false
@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-Crossings may be inferred from pedestrian geometry, roadway relationships, imagery, source inventories, or processing rules. The exact method is release-specific, and an inferred crossing should be distinguished from a directly observed or agency-confirmed feature.
+Crossings may be inferred from pedestrian geometry, roadway relationships, imagery, source inventories, or processing rules. The exact method is release-specific, and an inferred crossing should be distinguished from a directly observed or agency-confirmed feature. Whether a driveway or property entrance counts as a crossing can vary by jurisdiction and purpose; do not assume a universal threshold.
 
 ## Significance
 
@@ -46,7 +46,7 @@ Inference can help construct a connected pedestrian graph where source data do n
 
 ## What This Means
 
-Check the inference method, source dates, geometry, confidence information, and validation status. Inspect complex intersections and important routes locally, and preserve whether a feature was inferred or confirmed.
+Check the inference method, source dates, geometry, confidence information, and validation status. When classifying a driveway, parking-lot entrance, or other access point, check the jurisdiction's definition and the dataset's criteria rather than applying a threshold from another jurisdiction. Inspect complex intersections and important routes locally, and preserve whether a feature was inferred or confirmed.
 
 ## What This Does Not Mean
 
@@ -62,7 +62,7 @@ Use inferred features for screening with appropriate caveats, compare them again
 
 ## Assistant Guidance
 
-Name the source and method, distinguish inferred from observed information, and abstain from definitive claims when the processing or validation evidence is unknown.
+Name the source and method, distinguish inferred from observed information, and ask for the jurisdiction and purpose when a crossing definition is unclear. Do not generalize local legal thresholds or make definitive claims when processing or validation evidence is unknown.
 
 ## Related Concepts
 
