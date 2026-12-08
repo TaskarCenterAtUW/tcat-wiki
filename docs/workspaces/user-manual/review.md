@@ -41,7 +41,7 @@ Replace `{workspace-id}` with the workspace's ID and `{changeset-id}` with the c
 The review list can contain these item types:
 
 - **Changeset** — a group of edits uploaded together. Each item can show its changeset number, review status, date, editor, comment, and counts of created, modified, and deleted elements.
-- **Feedback** — feedback items appear in the list when **Feedback** is included in the review filters.
+- **Feedback** — reports submitted through the TDEI Data Viewer for the TDEI dataset used to create a workspace appear as feedback items in its review list. If multiple open workspaces were created from that dataset, the report appears in each. Include **Feedback** in the review filters to display these items; see the [TDEI Data Viewer feedback guidance](../../tdei/data-viewer/user-manual/feature-inspection-and-feedback.md).
 - **Note** — a workspace note with its note number, date, comment, and author.
 
 Select an item to focus it on the map. The selected item is highlighted in the list, and its controls appear over the map.
