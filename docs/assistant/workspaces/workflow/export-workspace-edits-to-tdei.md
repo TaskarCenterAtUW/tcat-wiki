@@ -67,5 +67,5 @@ Cite the current export guide and abstain when permissions, target, or source ve
 
 ## Related Concepts
 
- - [What caveats apply to export and publication?](../concept/workspace-export-and-publication-caveats.md)
- - [How should review happen before export?](pre-export-review.md)
+- [What caveats apply to export and publication?](../concept/workspace-export-and-publication-caveats.md)
+- [How should review happen before export?](pre-export-review.md)
