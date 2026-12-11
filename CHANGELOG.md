@@ -6,6 +6,14 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/) and [Conventional Commits](https://www.conventionalcommits.org/).
 
+## v17.8.1 (2026-12-10)
+
+### Fixed
+
+- **Core**: Fixed stale paths and options in agent guidance
+    - Details: _Corrected the walksheds folder, stylesheet path, and `run-utils.ps1` options in AGENTS.md, and removed the nonexistent `export_rag.py` reference from the assistant schema_
+- **Core**: Removed unused `tdei-walkshed` title mapping from navigation generator
+
 ## v17.8.0 (2026-12-08)
 
 ### Changed
