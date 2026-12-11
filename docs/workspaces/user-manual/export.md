@@ -46,7 +46,7 @@ Uploading to TDEI requires a **POC** or **osw_data_generator** role in at least 
 1. Review the **Download** option
 2. **Select** **Start Preparing File for Download**
 3. Wait while Workspaces prepares the file
-4. When the button changes to **Start**, **select** it again to download the prepared file to your device
+4. When the button changes to **Save**, **select** it to download the prepared file to your device
 
 !!! note "Preparation time"
 

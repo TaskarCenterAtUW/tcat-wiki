@@ -60,12 +60,12 @@ Workspaces is where per-feature stewardship happens. TDEI handles whole-dataset 
 
 **Editors (choose by role and task)**
 
-| Editor                                               | Typical use                      | Notes from workshop                                                                                      |
-| :--------------------------------------------------- | :------------------------------- | :------------------------------------------------------------------------------------------------------- |
-| [Rapid](../../../rapid/index.md)                     | Web-based editing in the browser | Workspaces supports **Rapid 2** and **Rapid 3**; Rapid 2 was used as the more stable option when demoing |
-| [AVIV ScoutRoute](../../../aviv-scoutroute/index.md) | Mobile / field-style capture     | Often used for on-the-ground reporting; managers may follow up in Rapid for geometry                     |
+| Editor                                               | Typical use                      | Notes                                                                                                        |
+| :--------------------------------------------------- | :------------------------------- | :----------------------------------------------------------------------------------------------------------- |
+| [Rapid](../../../rapid/index.md)                     | Web-based editing in the browser | Workspaces opens **Rapid 3** by default for OSW workspaces; **Rapid 2** remains available as a legacy choice |
+| [AVIV ScoutRoute](../../../aviv-scoutroute/index.md) | Mobile / field-style capture     | Often used for on-the-ground reporting; managers may follow up in Rapid for geometry                         |
 
-Open the workspace from the Dashboard and select **Rapid Editor**. Workspaces launches the editor for that dataset type: the GTFS-Pathways editor is a modified Rapid experience distinct from the main OSW Rapid editor. The map shows the selected workspace's data, not the global OSM planet. If you are working through a Tasking project, select a task and choose **Map a Task** instead. Verify the selected workspace before editing.
+Open the workspace from the Dashboard and select **Rapid Editor**, which opens Rapid 3 for an OSW workspace; its menu also lists **Rapid 2 (legacy)**. Workspaces launches the editor for that dataset type: the GTFS-Pathways editor is a modified Rapid experience distinct from the main OSW Rapid editor. The map shows the selected workspace's data, not the global OSM planet. If you are working through a Tasking project, select a task and choose **Map a Task** instead. Verify the selected workspace before editing.
 
 **What you can edit**
 
@@ -95,7 +95,7 @@ Open the workspace from the Dashboard and select **Rapid Editor**. Workspaces la
 - **Not automatic publication** — Saving in Rapid or JOSM does not release data to partners until your export/TDEI workflow completes.
 - **Not live sync with TDEI** — Editing does not track a newer TDEI version unless you deliberately open a fresh workspace from that release.
 - **Not identical to editing public OSM** — The private workspace graph is separate from the global OSM database.
-- **Not guaranteed stability of every editor build** — Newer Rapid versions may have had defects during internal testing; prefer documented stable editor choices for production work.
+- **Not guaranteed stability of every editor build** — Any editor build can have defects; if Rapid 3 misbehaves for a task, Rapid 2 is still available as the legacy choice, and the issue should be reported.
 
 ## How To Use This
 
@@ -119,13 +119,13 @@ Open the workspace from the Dashboard and select **Rapid Editor**. Workspaces la
 
 ## Example
 
-A jurisdiction opens a Bremerton OS-CONNECT workspace in Rapid 2. A planner loads a city sidewalk GeoJSON as a **reference layer** and sees a newly built segment missing from OS-CONNECT. They draw the new sidewalk, connect it to the graph, and tag curb ramps at intersections. A manager uses **Review** to inspect yesterday's changeset, checks editor and source metadata, and approves the batch for export to TDEI. The public OS-CONNECT release does not change until that export and release process completes.
+A jurisdiction opens a Bremerton OS-CONNECT workspace in Rapid. A planner loads a city sidewalk GeoJSON as a **reference layer** and sees a newly built segment missing from OS-CONNECT. They draw the new sidewalk, connect it to the graph, and tag curb ramps at intersections. A manager uses **Review** to inspect yesterday's changeset, checks editor and source metadata, and approves the batch for export to TDEI. The public OS-CONNECT release does not change until that export and release process completes.
 
 ## Assistant Guidance
 
 - Clarify **editor choice** (Rapid vs JOSM vs ScoutRoute) and **role** (field vs desktop vs manager).
 - Separate **reference overlay** from **authoritative ingest** (TDEI jobs vs in-map reconciliation).
-- Do not promise **Rapid 3** or **drag-to-merge reference data** without checking current release notes.
+- Describe **Rapid 3** as the default editor for OSW workspaces and **Rapid 2** as the legacy choice. Do not promise **drag-to-merge reference data** without checking current release notes.
 - For "is this ADA compliant," redirect to [ADA compliance boundaries](../../cross-platform/concept/ada-compliance-boundaries.md) and abstain on legal proof.
 - If the user describes attribute experiments on walksheds or routing outcomes, note that **Walksheds** and **AccessMap** consume released network data — they are downstream of workspace editing and export, not the same in-browser edit surface.
 - Point procedural detail to [Workspaces overview](../../../workspaces/index.md) and editor manuals; avoid inventing tag keys or UI labels.

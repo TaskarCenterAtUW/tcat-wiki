@@ -33,7 +33,7 @@ tags:
 
 ## Short Answer
 
-Use the workspace export function or current export utility to save workspace data locally without sending it to TDEI.
+Use **Download** on the workspace's **Export Workspace** page to save a `.zip` file without sending it to TDEI: OSW data for an OSW workspace, or a GTFS Pathways CSV archive for a GTFS-Pathways workspace. For an `.osm` file, use the Workspaces Export Script or the API steps in the [Workspace Export Guide](../../../workspaces/tutorial/workspace-export.md).
 
 ## Significance
 
@@ -41,7 +41,7 @@ Local export supports developer inspection and use in other tools.
 
 ## What This Means
 
-Choose the desired output format and preserve the workspace source and version.
+Choose the desired output format and preserve the workspace source and version. **Download** may take a minute to prepare; when the file is ready, the button changes to **Save**.
 
 ## What This Does Not Mean
 
@@ -53,7 +53,7 @@ Use the current utility instructions and protect any private data.
 
 ## Example
 
-A developer exports a workspace as OSM to inspect it in another editor.
+A developer runs the Workspaces Export Script to save a workspace as an `.osm` file and inspect it in another editor.
 
 ## Assistant Guidance
 

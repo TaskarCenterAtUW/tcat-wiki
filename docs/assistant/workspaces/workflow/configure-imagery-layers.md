@@ -85,11 +85,12 @@ Procedural detail and screenshots: [Workspace Settings](../../../workspaces/user
 
 **Relationship to other editing surfaces**
 
-| Surface                    | Imagery source                                                                                                       |
-| :------------------------- | :------------------------------------------------------------------------------------------------------------------- |
-| AVIV ScoutRoute            | Workspace **Imagery JSON Definition**                                                                                |
-| Rapid / JOSM in Workspaces | Editor basemap controls (OSM-style); not driven by the same Settings JSON                                            |
-| Reference GeoJSON in Rapid | Separate overlay for comparison — not basemap tiles ([edit workflow](edit-accessibility-features-in-a-workspace.md)) |
+| Surface                         | Imagery source                                                                                                       |
+| :------------------------------ | :------------------------------------------------------------------------------------------------------------------- |
+| AVIV ScoutRoute                 | Workspace **Imagery JSON Definition**                                                                                |
+| Rapid / JOSM in Workspaces      | Editor basemap controls (OSM-style); not driven by the workspace Settings JSON                                       |
+| Rapid in a Tasking project task | The project's own **Imagery JSON Definition** (one imagery object), added and selected as the background             |
+| Reference GeoJSON in Rapid      | Separate overlay for comparison — not basemap tiles ([edit workflow](edit-accessibility-features-in-a-workspace.md)) |
 
 Basemaps are **context for human mapping**: you move sidewalk or crossing geometry against the background; the basemap does not auto-create network features.
 
@@ -97,7 +98,7 @@ Basemaps are **context for human mapping**: you move sidewalk or crossing geomet
 
 - **Not a dataset import** — Imagery JSON does not replace TDEI ingest of sidewalks or curb ramps.
 - **Not automatic feature extraction** — New pavement visible on aerials still requires manual digitizing and tagging.
-- **Not guaranteed in Rapid** — Saving imagery JSON does not by itself change which layers appear inside embedded Rapid until product behavior says otherwise; confirm with current release notes.
+- **Not used by Rapid on the workspace edit page** — Saving imagery JSON in Workspace Settings does not change which layers appear when Rapid is opened from the Dashboard. A Tasking project's own **Imagery JSON Definition** is separate: Workspaces adds it to Rapid and selects it as the background when a task in that project is opened.
 - **Not proof of conditions** — A clear aerial does not document ADA compliance, slope, or tactile paving without field verification and attributes.
 - **Not vector tile styling** — Custom imagery list is for raster tile templates, not MapLibre style JSON.
 
@@ -127,7 +128,7 @@ A city loads a workspace from the latest OS-CONNECT TDEI release. The project le
 ## Assistant Guidance
 
 - Direct users to [Workspace Settings](../../../workspaces/user-manual/settings/index.md) for UI labels and save steps.
-- Emphasize **ScoutRoute** as the primary consumer of Imagery JSON unless product docs state otherwise for Rapid.
+- Emphasize **ScoutRoute** as the consumer of the workspace Settings Imagery JSON. For a Rapid background in Tasking work, point to the project's own imagery setting ([Edit a project](../../../workspaces/user-manual/projects/edit.md)).
 - If asked for "imagery URL only," note the workshop gap (paste full JSON today; URL support may ship later — confirm with TCAT).
 - Warn against pasting GitHub **web** links instead of raw JSON content for any Settings JSON field.
 - For "can I use our ArcGIS tile server," abstain on auth/CORS specifics; suggest a small test workspace and staff verification.

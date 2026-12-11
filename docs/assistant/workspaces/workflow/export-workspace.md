@@ -47,6 +47,8 @@ Export is the boundary between sandbox editing and downstream dataset workflows.
 
 Confirm the workspace ID, source lineage, edits, target format, project group, and review status. Export locally or to TDEI according to the approved workflow.
 
+The **Export Workspace** page offers **Upload to TDEI** and **Download**. **Download** prepares a `.zip` file: for an OSW workspace, the workspace data converted to OSW; for a GTFS-Pathways workspace, a GTFS Pathways CSV archive. It does not produce an `.osm` file. To get the workspace as `.osm`, use the Workspaces Export Script or the Workspaces API steps in the [Workspace Export Guide](../../../workspaces/tutorial/workspace-export.md).
+
 ## What This Does Not Mean
 
 An export is not automatically a validated or published release.
@@ -57,11 +59,11 @@ Complete human review, preserve the workspace and source identifiers, validate t
 
 ## Example
 
-A manager reviews a workspace, exports an `.osm` representation for inspection, then separately exports an approved dataset to TDEI.
+A manager reviews a workspace, exports an `.osm` file for inspection with the Workspaces Export Script, then separately uploads the approved dataset to TDEI from the **Export Workspace** page.
 
 ## Assistant Guidance
 
-Ask whether the user wants a local OSM export or a TDEI publication workflow. Do not request API keys in chat.
+Ask whether the user wants a local file (an OSW or GTFS Pathways `.zip` from **Download**, or an `.osm` file from the export script) or a TDEI publication workflow. Do not request API keys in chat.
 
 ## Related Concepts
 
