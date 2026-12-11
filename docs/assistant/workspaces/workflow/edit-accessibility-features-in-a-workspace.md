@@ -5,7 +5,7 @@ slug: edit-accessibility-features-in-a-workspace
 doc_type: workflow
 questions:
     - How do I edit accessibility features in a workspace?
-    - How do I open my Workspace data in RapiD?
+    - How do I open my Workspace data in Rapid?
 audiences:
     - planner
     - jurisdiction
@@ -22,7 +22,7 @@ topics:
 risk_level: medium
 authority_level: provisional
 publication_status: draft
-last_reviewed: 2026-11-24
+last_reviewed: 2026-12-11
 retrieval_priority: medium
 assistant_behavior:
     allow_inference: false
@@ -50,11 +50,11 @@ tags:
 
 ## Short Answer
 
-After a workspace exists, edit pedestrian and accessibility features using OSM-compatible editors connected to Workspaces — typically **Rapid** (web), **JOSM** (desktop), or **AVIV ScoutRoute** (mobile). You can adjust **geometry** (for example sidewalk alignment), change **attributes/tags** (surface, crossings, curb ramps, connectivity), and add or update features in the OpenSidewalks-oriented network. Edits stay in the workspace sandbox until review and export; they do not automatically update TDEI, OS-CONNECT, or public OpenStreetMap.
+After a workspace exists, edit pedestrian and accessibility features using OSM-compatible editors connected to Workspaces — typically **Rapid** (web), **JOSM** (desktop), or **AVIV ScoutRoute** (mobile). You can adjust **geometry** (for example sidewalk alignment), change **attributes/tags** (surface, crossings, curb ramps), and add or update features in the OpenSidewalks-oriented network. Edits stay in the workspace sandbox until review and export; they do not automatically update TDEI, OS-CONNECT, or OpenStreetMap.
 
 ## Significance
 
-Workspaces is where per-feature stewardship happens. TDEI handles whole-dataset operations; Workspaces is aimed at GIS staff, contractors, and reviewers who need an OSM-familiar map to fix sidewalks, crossings, ramps, and related paths before the next release. Using the same editing patterns as OpenStreetMap lowers training cost and supports coordinated field-to-office workflows (mobile capture, desktop/web correction, manager review).
+Workspaces is where per-feature stewardship happens. TDEI handles whole-dataset operations; Workspaces is aimed at GIS staff, contractors, and reviewers who need a map to fix sidewalks, crossings, ramps, and related paths before the next release. Using the same editing patterns as OpenStreetMap lowers training cost and supports coordinated field-to-office workflows (mobile capture, desktop/web correction, manager review).
 
 ## What This Means
 

@@ -21,7 +21,7 @@ topics:
 risk_level: low
 authority_level: provisional
 publication_status: draft
-last_reviewed: 2026-11-24
+last_reviewed: 2026-12-11
 retrieval_priority: medium
 assistant_behavior:
     allow_inference: false
@@ -49,7 +49,7 @@ The editor choice affects onboarding, precision, field collection, and collabora
 
 ## What This Means
 
-Use the OSW Rapid editor for supported browser-based OSW feature edits and the Pathways-specific Rapid editor for GTFS-Pathways data. For OSW workspaces, Workspaces opens Rapid 3 by default and lists **Rapid 2 (legacy)** in the editor button's menu for users who need the earlier version. Workspaces opens the Pathways editor with a route containing `datatype=pathways&editor=rapid3`; select the editor from the workspace rather than substituting the main OSW editor. Use AVIV ScoutRoute for configured field questions and JOSM only with the documented desktop connection.
+Use the OSW Rapid editor for supported browser-based OSW feature edits and the Pathways-specific Rapid editor for GTFS-Pathways data. For OSW workspaces, Workspaces opens **Rapid 3** by default and lists **Rapid 2 (legacy)** in the editor button's menu for users who need the earlier version. Workspaces opens the Pathways editor with a route containing `datatype=pathways&editor=rapid3`; select the editor from the workspace rather than substituting the main OSW editor. Use AVIV ScoutRoute for configured field questions and JOSM only with the documented desktop connection.
 
 ## What This Does Not Mean
 

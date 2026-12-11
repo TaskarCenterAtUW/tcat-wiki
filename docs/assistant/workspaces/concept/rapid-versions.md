@@ -1,10 +1,12 @@
 ---
 uid: 03dd0763-74cb-4850-aefd-0ac01f4e4920
-title: What is RAPID 2 versus RAPID 3?
+title: What is Rapid 2 versus Rapid 3?
 slug: rapid-versions
 doc_type: concept
 questions:
-    - What is RAPID 2 versus RAPID 3?
+    - What is Rapid 2 versus Rapid 3?
+    - What is the difference between Rapid 2 and Rapid 3?
+    - Should I use Rapid 2 or Rapid 3?
 audiences:
     - planner
     - jurisdiction
@@ -20,7 +22,7 @@ topics:
 risk_level: low
 authority_level: provisional
 publication_status: draft
-last_reviewed: 2026-08-28
+last_reviewed: 2026-12-11
 retrieval_priority: medium
 assistant_behavior:
     allow_inference: false
@@ -36,7 +38,7 @@ tags:
 
 <!-- @format -->
 
-# What is RAPID 2 versus RAPID 3?
+# What is Rapid 2 versus Rapid 3?
 
 ## Short Answer
 
@@ -54,7 +56,7 @@ For a GTFS-Pathways workspace, Rapid 3 loads GTFS Pathways presets in place of t
 
 ## What This Does Not Mean
 
-A feature documented for one Rapid version is not automatically available in the other, and neither version validates accessibility or publishes edits to TDEI, OS-CONNECT, or OpenStreetMap. Rapid 2 being listed as legacy does not mean it has been removed from Workspaces.
+A feature documented for one Rapid version is not automatically available in the other, and neither version validates on-the-ground accessibility or publishes edits to TDEI, OS-CONNECT, or OpenStreetMap. Rapid 2 being listed as legacy does not mean it has been removed from Workspaces.
 
 ## How To Use This
 

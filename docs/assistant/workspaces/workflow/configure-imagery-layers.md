@@ -18,9 +18,9 @@ topics:
     - configuration
     - aviv-scoutroute
 risk_level: medium
-authority_level: provisional
+authority_level: explanatory
 publication_status: draft
-last_reviewed: 2026-05-22
+last_reviewed: 2026-12-11
 retrieval_priority: medium
 assistant_behavior:
     allow_inference: false
@@ -43,7 +43,7 @@ tags:
 
 ## Short Answer
 
-In **Workspace Settings**, paste or drag-and-drop a **Custom Imagery Definition** (JSON) into **Imagery JSON Definition**, then **Save**. That list defines which **raster basemap layers** field contributors can switch among in **AVIV ScoutRoute** for that workspace. The JSON points to tile URLs — it does not upload imagery into TDEI or OS-CONNECT. The workspace must be **published for external apps** for ScoutRoute to use the configuration.
+In **Workspace Settings**, paste or drag-and-drop a **Custom Imagery Definition** (JSON) into **Imagery JSON Definition**, then **Save**. That list defines which **raster basemap layers** field contributors can switch among in **AVIV ScoutRoute** for that workspace. The JSON points to tile URLs — it does not upload imagery into TDEI or OS-CONNECT. The workspace must be **published for external apps** for AVIV ScoutRoute to use the configuration.
 
 ## Significance
 
@@ -64,24 +64,24 @@ Procedural detail and screenshots: [Workspace Settings](../../../workspaces/user
 
 - The definition is a **list of basemap options** (names + tile template URLs), following the [AVIV ScoutRoute Custom Imagery schema](https://raw.githubusercontent.com/TaskarCenterAtUW/asr-imagery-list/refs/heads/main/schema/schema.json).
 - Example structure: [asr-imagery-list example](https://raw.githubusercontent.com/TaskarCenterAtUW/asr-imagery-list/refs/heads/main/examples/example.json).
-- demos included a minimal list using **standard OSM raster basemaps**; jurisdictions can add orthophotos or other **raster tile** sources they are licensed to use.
+- Examples included a minimal list using **standard OSM raster basemaps**; jurisdictions can add orthophotos or other **raster tile** sources they are licensed to use.
 - **Raster tiles only** for custom imagery (image tiles, not vector style JSON). Vector vs raster distinction matters for OSM editing elsewhere, but custom workspace imagery is for **background visualization**, not selectable map objects.
 
 **Who sees which layers**
 
-- Layers appear in ScoutRoute's **imagery layer control** (map interface). Available backgrounds depend on what was configured for **that workspace** (see [AVIV ScoutRoute](../../../aviv-scoutroute/index.md) user manual).
-- Configure **Publish this Workspace for external apps** in the same Settings area so ScoutRoute can access the workspace.
+- Layers appear in AVIV ScoutRoute's **imagery layer control** (map interface). Available backgrounds depend on what was configured for **that workspace** (see [AVIV ScoutRoute](../../../aviv-scoutroute/index.md) user manual).
+- Configure **Publish this Workspace for external apps** in the same Settings area so AVIV ScoutRoute can access the workspace.
 
 **Paste vs URL (product gap)**
 
 - **Quest definitions** can be pasted in full or loaded from an external URL.
-- **Custom imagery** must be pasted **in full** in the Imagery JSON box; a **custom imagery URL** (is a planned UX improvement). Do not tell users they can point Settings at a GitHub HTML page instead of raw JSON — invalid JSON can break workspace configuration (similar lesson raised for quest URLs).
+- **Custom imagery** must be pasted **in full** in the Imagery JSON box. Do not tell users they can point Settings at a GitHub HTML page instead of raw JSON — invalid JSON can break workspace configuration.
 
 **Licensing and access**
 
 - Teams may self-host definitions in their own repos or paste project-specific JSON.
-- Tile endpoints must be reachable by client apps; confirm whether URLs require API keys, VPN, or referer restrictions with your provider and TCAT support.
-- Prefer sources you have rights to redistribute to field volunteers.
+- Tile endpoints must be reachable by client apps; confirm whether URLs require API keys, VPN, or referer restrictions with your provider, project group point of contact, or TCAT support.
+- Use sources you have rights to redistribute to field volunteers.
 
 **Relationship to other editing surfaces**
 
@@ -107,11 +107,11 @@ Basemaps are **context for human mapping**: you move sidewalk or crossing geomet
 **Recommended flow**
 
 1. [Create or open a workspace](create-a-workspace-from-tdei.md) for the jurisdiction and dataset version.
-2. Draft imagery JSON using the schema and an example from [asr-imagery-list](https://github.com/TaskarCenterAtUW/asr-imagery-list) (or your agency's fork).
+2. Draft imagery JSON using the schema and an example from [asr-imagery-list](https://github.com/TaskarCenterAtUW/asr-imagery-list).
 3. Paste or drag-and-drop into **Imagery JSON Definition** → **Save**.
-4. Enable **Publish this Workspace for external apps** if ScoutRoute teams should map now.
+4. Enable **Publish this Workspace for external apps** if AVIV ScoutRoute teams should map now.
 5. Optionally configure **AVIV ScoutRoute Long Form Quest Definitions** in the same External Apps section (separate JSON).
-6. Have a field tester open ScoutRoute, switch basemaps, and confirm tiles load over the workspace extent.
+6. Have a field tester open AVIV ScoutRoute, switch basemaps, and confirm tiles load over the workspace extent.
 7. Proceed to [editing](edit-accessibility-features-in-a-workspace.md) in Rapid/JOSM for geometry QA using appropriate editor basemaps plus reference layers.
 
 **Practical tips**
@@ -119,7 +119,7 @@ Basemaps are **context for human mapping**: you move sidewalk or crossing geomet
 - Start with one reliable layer (for example ESRI/USGS or OSM standard tiles) before adding many experimental endpoints.
 - Label layers clearly in JSON so volunteers pick the intended year or source.
 - If tiles fail to load, check HTTPS, CORS, API keys, and that the URL is a **tile template** (`{z}/{x}/{y}`), not a static image of the whole city.
-- Re-save Settings after edits; ScoutRoute picks up the saved definition for that workspace.
+- Re-save Settings after edits; AVIV ScoutRoute picks up the saved definition for that workspace.
 
 ## Example
 
@@ -128,11 +128,11 @@ A city loads a workspace from the latest OS-CONNECT TDEI release. The project le
 ## Assistant Guidance
 
 - Direct users to [Workspace Settings](../../../workspaces/user-manual/settings/index.md) for UI labels and save steps.
-- Emphasize **ScoutRoute** as the consumer of the workspace Settings Imagery JSON. For a Rapid background in Tasking work, point to the project's own imagery setting ([Edit a project](../../../workspaces/user-manual/projects/edit.md)).
+- Emphasize **AVIV ScoutRoute** as the consumer of the workspace Settings Imagery JSON. For a Rapid background in Tasking work, point to the project's own imagery setting ([Edit a project](../../../workspaces/user-manual/projects/edit.md)).
 - If asked for "imagery URL only," note the workshop gap (paste full JSON today; URL support may ship later — confirm with TCAT).
 - Warn against pasting GitHub **web** links instead of raw JSON content for any Settings JSON field.
-- For "can I use our ArcGIS tile server," abstain on auth/CORS specifics; suggest a small test workspace and staff verification.
-- Pair with [imagery layers concept](../concept/imagery-layers.md) _(stub)_ when authored.
+- For "Can I use our ArcGIS tile server," abstain on auth/CORS specifics; suggest a small test workspace and staff verification.
+- Pair with [imagery layers concept](../concept/imagery-layers.md) when authored.
 
 ## Related Concepts
 
