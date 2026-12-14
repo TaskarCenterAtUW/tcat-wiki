@@ -24,6 +24,9 @@ _For a list of all guides on the TCAT Wiki, refer to the [Guides List](../../../
 2. Use **Status** to filter for **Ready for validation**
 3. Select a task ID or its area on the map
 4. Read the project's **Instructions** tab before reviewing the mapping
+5. **Select** **Validate Task** to open the task in the editor
+
+In an OSW workspace, **Validate Task** opens the task in Rapid 3 by default. To review in Rapid 2 instead, open the menu beside **Validate Task** and select **Rapid 2 (legacy)**.
 
 When **Review Required** is enabled for a project, validator review is required before tasks can be completed. Projects can assign users the **Validator** role; ask the project lead if you are unsure whether you are assigned to review tasks.
 

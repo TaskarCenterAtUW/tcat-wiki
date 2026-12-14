@@ -6,6 +6,13 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/) and [Conventional Commits](https://www.conventionalcommits.org/).
 
+## v17.8.3 (2026-12-11)
+
+### Changed
+
+- **Wiki**: Updated Workspaces guides for Rapid 3 as the default editor, with Rapid 2 as the legacy option
+    - Details: _Covers the Dashboard, Contribute to a Project, Validate for a Project, Review, and Workspaces overview pages_
+
 ## v17.8.2 (2026-12-11)
 
 ### Fixed

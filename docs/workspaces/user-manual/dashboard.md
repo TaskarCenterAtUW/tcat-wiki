@@ -80,6 +80,8 @@ The available actions depend on the workspace status and your role. The dashboar
 - Open **Rapid Editor**
 - Open the workspace actions menu
 
+For an OSW workspace, **Rapid Editor** is a split button. Select **Rapid Editor** to open the workspace in Rapid 3, or open its menu and select **Rapid 2 (legacy)** to use Rapid 2. The menu lists **Rapid 3 (default)** first. GTFS-Pathways and GTFS-Flex workspaces show a single editor button with no version choice.
+
 When a workspace is still setting up, workspace actions may be disabled until setup finishes.
 
 Open **More workspace actions** to access:
