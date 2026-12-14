@@ -166,6 +166,10 @@ Tool for analyzing pedestrian infrastructure and access to amenities.
 
 Browser-based interface for exploring public project groups, released datasets, and mapped features.
 
+#### [TDEI Performance Dashboard](performance-dashboard/index.md)
+
+Public dashboard of TDEI usage, dataset totals, and application metrics.
+
 ---
 
 ### Guides
