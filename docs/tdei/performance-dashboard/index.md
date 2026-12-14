@@ -39,6 +39,9 @@ This section shows how the TDEI platform is used.
 | **Monthly Downloads** | Dataset downloads per month for the last six months, including the current month                |
 | **Total API Calls**   | Total number of calls to the TDEI API, followed by a scrollable list of calls for each endpoint |
 
+![System Usage Metrics with user, service, dataset transfer, monthly download, and API call cards](../../resources/images/tdei/performance-dashboard/01-system-usage-metrics-light.avif#only-light)
+![System Usage Metrics with user, service, dataset transfer, monthly download, and API call cards](../../resources/images/tdei/performance-dashboard/01-system-usage-metrics-dark.avif#only-dark)
+
 ---
 
 ### Data Metrics
@@ -65,6 +68,9 @@ The **Flex Stats** and **Pathways Stats** cards show the number of **Datasets** 
 
 This part shows one card for each service in the **US DOT ITS4US** project group. Each card shows the region's name, its number of datasets, and their total size.
 
+![Data Metrics with OSW totals, Flex and Pathways statistics, and regional dataset totals](../../resources/images/tdei/performance-dashboard/02-data-metrics-light.avif#only-light)
+![Data Metrics with OSW totals, Flex and Pathways statistics, and regional dataset totals](../../resources/images/tdei/performance-dashboard/02-data-metrics-dark.avif#only-dark)
+
 ---
 
 ### TDEI Metrics
@@ -80,6 +86,9 @@ This section shows key performance indicators for applications that use TDEI dat
 | **Satisfaction Rates by Category**     | User satisfaction ratings for [AccessMap](../../accessmap/index.md), [Audiom](https://www.audiom.net/), and [Walksheds](../../walksheds/index.md)                                                                 |
 | **Route Coverage %**                   | Percent of origin-destination pairs successfully routed for pedestrians without mobility constraints. Each pair is an apartment building in the covered area and the nearest critical service within half a mile. |
 | **Wheelchair Validation %**            | Percent of the same origin-destination pairs successfully routed for wheelchair users                                                                                                                             |
+
+![TDEI Metrics with trip, configuration, satisfaction, route coverage, and wheelchair validation measures](../../resources/images/tdei/performance-dashboard/03-tdei-metrics-light.avif#only-light)
+![TDEI Metrics with trip, configuration, satisfaction, route coverage, and wheelchair validation measures](../../resources/images/tdei/performance-dashboard/03-tdei-metrics-dark.avif#only-dark)
 
 ---
 
