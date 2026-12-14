@@ -70,7 +70,7 @@ The review panel refreshes to reflect the filters you selected.
 
 1. **Select** a changeset in the review list
 2. Review the selected changeset's location and affected features on the map
-3. Use **Edit Here** when you need to open the editing view for the selected area
+3. Use **Edit Here** when you need to open the editing view for the selected area. In an OSW workspace, **Edit Here** opens Rapid 3; to use Rapid 2, open its menu and select **Rapid 2 (legacy)**
 4. Select the information button to open the changeset details
 5. Select the discussion button to view or add discussion
 
