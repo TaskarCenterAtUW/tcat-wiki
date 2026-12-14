@@ -1204,6 +1204,7 @@ nav = [
                 {"Feature Inspection and Feedback" = "tdei/data-viewer/user-manual/feature-inspection-and-feedback.md"}
             ]}
         ]},
+        {"Performance Dashboard" = [ "tdei/performance-dashboard/index.md" ]},
         {"Portal" = [
             "tdei/portal/index.md",
             {"User Manual" = [
