@@ -6,6 +6,44 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/) and [Conventional Commits](https://www.conventionalcommits.org/).
 
+## v17.9.0 (2026-12-14)
+
+### Added
+
+- **Wiki**: Added TDEI Performance Dashboard page
+    - Details: _Explains each section and card on metrics.tdei.us, and links the page from the TDEI overview_
+
+## v17.8.3 (2026-12-11)
+
+### Changed
+
+- **Wiki**: Updated Workspaces guides for Rapid 3 as the default editor, with Rapid 2 as the legacy option
+    - Details: _Covers the Dashboard, Contribute to a Project, Validate for a Project, Review, and Workspaces overview pages_
+
+## v17.8.2 (2026-12-11)
+
+### Fixed
+
+- **Wiki**: Updated outdated Workspaces knowledge base articles on editors, imagery, and export
+    - Details: _Rapid 3 is now the default editor for OSW workspaces with Rapid 2 as legacy, Project imagery sets the Rapid background, and Download produces a `.zip` rather than an `.osm` file_
+- **Wiki**: Fixed the download button name in the Workspaces export guide
+
+## v17.8.1 (2026-12-10)
+
+### Fixed
+
+- **Core**: Fixed stale paths and options in agent guidance
+    - Details: _Corrected the walksheds folder, stylesheet path, and `run-utils.ps1` options in AGENTS.md, and removed the nonexistent `export_rag.py` reference from the assistant schema_
+- **Core**: Removed unused `tdei-walkshed` title mapping from navigation generator
+
+## v17.8.0 (2026-12-08)
+
+### Changed
+
+- **Wiki**: Updated assistant knowledge base articles
+- **Wiki**: Updated Download OS-CONNECT tutorial
+- **Core**: Upgraded Zensical to v0.1.6
+
 ## v17.7.0 (2026-12-02)
 
 ### Changed

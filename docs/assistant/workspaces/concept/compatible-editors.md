@@ -21,7 +21,7 @@ topics:
 risk_level: low
 authority_level: provisional
 publication_status: draft
-last_reviewed: 2026-11-24
+last_reviewed: 2026-12-11
 retrieval_priority: medium
 assistant_behavior:
     allow_inference: false
@@ -49,7 +49,7 @@ Editor compatibility determines which users can edit, which fields and workflows
 
 ## What This Means
 
-Rapid and iD are related: Rapid extends iD, and Workspaces embeds modified Rapid editors. Use the OSW editor for OSW data; the Pathways editor is a separate modified Rapid experience, and Workspaces routes it with `datatype=pathways&editor=rapid3`. AVIV ScoutRoute presents configured questions about selected features and commits submitted answers to the workspace through changesets. AVIV access and quest definitions must be configured for the workspace.
+Rapid and iD are related: Rapid extends iD, and Workspaces embeds modified Rapid editors. Use the OSW editor for OSW data; Workspaces opens OSW workspaces in Rapid 3 by default and offers Rapid 2 as a legacy choice in the editor button's menu; the Pathways editor is a separate modified Rapid experience, and Workspaces routes it with `datatype=pathways&editor=rapid3`. AVIV ScoutRoute presents configured questions about selected features and commits submitted answers to the workspace through changesets. AVIV access and quest definitions must be configured for the workspace.
 
 ## What This Does Not Mean
 

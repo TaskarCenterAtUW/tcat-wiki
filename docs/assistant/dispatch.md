@@ -28,7 +28,7 @@ topics:
 risk_level: low
 authority_level: official
 publication_status: draft
-last_reviewed: 2026-11-25
+last_reviewed: 2026-12-11
 retrieval_priority: high
 assistant_behavior:
     allow_inference: false
@@ -109,8 +109,8 @@ This page should be fetched fresh rather than cached aggressively; its registry 
 
 | Authority level | Count | Meaning |
 | :-------------- | ----: | :------ |
-| `provisional` | 668 | Early or limited-confidence guidance |
-| `explanatory` | 156 | Established explanation without formal policy authority |
+| `provisional` | 666 | Early or limited-confidence guidance |
+| `explanatory` | 158 | Established explanation without formal policy authority |
 | `official` | 2 | Formally endorsed organizational guidance |
 
 ## Registry
@@ -1303,7 +1303,7 @@ Base: `assistant/workspaces/workflow/`
 | :-- | :--- | :-------------- | :----------------- |
 | `4a67f7be-0bcb-42bb-a559-414137cc6789` | `choose-editor.md` | provisional | draft |
 | `104ba052-d073-4edc-9e3c-b6f3077a4fc3` | `configure-app-enabled-workspace.md` | provisional | draft |
-| `bbdf5d6a-a9ee-4a83-a0e7-3a3c65d149a4` | `configure-imagery-layers.md` | provisional | draft |
+| `bbdf5d6a-a9ee-4a83-a0e7-3a3c65d149a4` | `configure-imagery-layers.md` | explanatory | draft |
 | `18a7a7a8-e0b3-4b61-ba74-eb57506b261b` | `create-a-workspace-from-tdei.md` | provisional | draft |
 | `9e396bd0-b847-4f5a-9d77-48d8acc76153` | `create-workspace-from-osm.md` | provisional | draft |
 | `f3c427a3-f360-4bfe-a808-981bd74208f4` | `create-workspace-from-tdei-dataset.md` | provisional | draft |
@@ -1311,7 +1311,7 @@ Base: `assistant/workspaces/workflow/`
 | `299c33bf-9f17-4b43-a5e9-91cf8b24ff82` | `create-workspace.md` | provisional | draft |
 | `0a1a84b6-b514-4aa8-855d-d51fe906df54` | `edit-accessibility-features-in-a-workspace.md` | provisional | draft |
 | `e82a23a4-e888-4999-9454-3b870772536f` | `export-workspace-edits-to-tdei.md` | provisional | draft |
-| `e6537f55-e706-4a85-bcfe-d3f11da10a17` | `export-workspace-locally.md` | provisional | draft |
+| `e6537f55-e706-4a85-bcfe-d3f11da10a17` | `export-workspace-locally.md` | explanatory | draft |
 | `7693f966-2c3d-4712-b725-5484d75073fa` | `export-workspace-to-tdei.md` | provisional | draft |
 | `9afa9a04-a794-4066-967f-6a67dc64286d` | `export-workspace.md` | provisional | draft |
 | `8ef7fda7-b7bc-46ce-96c6-c2fe01eb0cc9` | `import-external-geojson-for-reference.md` | provisional | draft |

@@ -34,6 +34,8 @@ The selected task remains highlighted on the map, and the task table shows its s
 ![Project Tasks tab showing a selected task area and Ready for validation status](../../../resources/images/workspaces/user-manual/09-projects/13-contribute/02-task-area-light.avif#only-light)
 ![Project Tasks tab showing a selected task area and Ready for validation status](../../../resources/images/workspaces/user-manual/09-projects/13-contribute/02-task-area-dark.avif#only-dark)
 
+In an OSW workspace, **Map a Task** is a split button. Select **Map a Task** to open the task in Rapid 3, or open its menu and select **Rapid 2 (legacy)** to map the task in Rapid 2. In a GTFS-Pathways workspace, tasks open in Rapid 3; in a GTFS-Flex workspace, they open in the Pathways editor.
+
 Selecting **Map a Task** opens the mapping editor. Use the mapping editor to make and save edits, then return to the task panel:
 
 1. Review the task status and remaining lock time

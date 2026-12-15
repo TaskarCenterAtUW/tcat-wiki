@@ -31,6 +31,8 @@ Selecting **Report Issue** opens a form associated with the dataset and inspecte
 
 **Cancel** closes the form without submitting. **Submit Feedback** is the report submission control.
 
+After submission, the report appears on the TDEI Portal's [Feedback page](../../portal/user-manual/feedback.md) for the dataset's project group. It also appears as a **Feedback** item in the review list of every open Workspaces workspace created from the same TDEI dataset. If multiple such workspaces are open, the report appears in each. Include **Feedback** in the workspace review filters and refresh the list to display submitted reports; see the [Workspace Review manual](../../../workspaces/user-manual/review.md).
+
 ![TDEI Data Viewer Report Issue form showing dataset context and the required fields](../../../resources/images/tdei/data-viewer/user-manual/04-feature-inspection-and-feedback/report-issue-form-light.avif#only-light)
 ![TDEI Data Viewer Report Issue form showing dataset context and the required fields](../../../resources/images/tdei/data-viewer/user-manual/04-feature-inspection-and-feedback/report-issue-form-dark.avif#only-dark)
 

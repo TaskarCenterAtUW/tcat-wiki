@@ -89,7 +89,7 @@ Select the **Filter** button to narrow down the dataset list. You can filter by:
 
 ### Step 5: Choose Format and Download
 
-1. In the **OSW Dataset Download** dialog, use the **Select Format** dropdown to choose your preferred file format (defaults to OSW)
+1. In the **OSW Dataset Download** dialog, use the **Select Format** dropdown to choose `OSM` (OpenStreetMap) or `OSW` (OpenSidewalks) as the download format; `OSW` is selected by default.
 
 2. Select **Download** to save the dataset to your computer
 

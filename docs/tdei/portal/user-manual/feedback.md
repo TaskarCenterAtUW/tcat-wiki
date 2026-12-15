@@ -22,6 +22,8 @@ _For a list of all guides on the TCAT Wiki, refer to the [Guides List](../../../
 
 The **Feedback** page lets Points of Contact view and manage feedback that has been submitted against datasets in their project group.
 
+Reports submitted for a dataset through the [TDEI Data Viewer](../../data-viewer/user-manual/feature-inspection-and-feedback.md) appear here. The same report also appears as a **Feedback** item in the review list of every open workspace created from that TDEI dataset, so it may be visible in more than one workspace. In Workspaces, include **Feedback** in the review filters and refresh the list; see the [Workspace Review manual](../../../workspaces/user-manual/review.md).
+
 ![Feedback page](../../../resources/images/tdei/portal/user-manual/feedback/feedback-light.png#only-light)
 ![Feedback page](../../../resources/images/tdei/portal/user-manual/feedback/feedback-dark.png#only-dark)
 

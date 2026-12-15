@@ -29,6 +29,8 @@ AVIV ScoutRoute (formerly called [GoInfoGame](https://tcat.cs.washington.edu/goi
 
 [Rapid](https://rapideditor.org/) is an extended version of the OpenStreetMap iD editor. A modified version of Rapid is embedded in Workspaces and can be used to edit data in open workspaces.
 
+Workspaces opens OSW and GTFS-Pathways workspaces in Rapid 3 by default. For OSW workspaces, Rapid 2 remains available as a legacy option wherever Workspaces offers an editor choice.
+
 ---
 
 ### Guides

@@ -61,7 +61,7 @@ tags:
 
 # Assistant Knowledge Base article schema
 
-This document is the authoring contract for [`docs/assistant/`](../assistant/index.md) pages that feed `utilities/export_rag.py` and future indexing pipelines. Product manuals elsewhere in `docs/` keep their existing conventions; only assistant-layer pages must follow this schema end-to-end.
+This document is the authoring contract for [`docs/assistant/`](../assistant/index.md) pages that feed the agent Markdown layer built by `utilities/build_site.py` and the OS-CONNECT chatbot corpus ingest. Product manuals elsewhere in `docs/` keep their existing conventions; only assistant-layer pages must follow this schema end-to-end.
 
 ## Design goals
 

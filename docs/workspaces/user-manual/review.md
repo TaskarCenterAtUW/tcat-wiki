@@ -41,7 +41,7 @@ Replace `{workspace-id}` with the workspace's ID and `{changeset-id}` with the c
 The review list can contain these item types:
 
 - **Changeset** — a group of edits uploaded together. Each item can show its changeset number, review status, date, editor, comment, and counts of created, modified, and deleted elements.
-- **Feedback** — feedback items appear in the list when **Feedback** is included in the review filters.
+- **Feedback** — reports submitted through the TDEI Data Viewer for the TDEI dataset used to create a workspace appear as feedback items in its review list. If multiple open workspaces were created from that dataset, the report appears in each. Include **Feedback** in the review filters to display these items; see the [TDEI Data Viewer feedback guidance](../../tdei/data-viewer/user-manual/feature-inspection-and-feedback.md).
 - **Note** — a workspace note with its note number, date, comment, and author.
 
 Select an item to focus it on the map. The selected item is highlighted in the list, and its controls appear over the map.
@@ -70,7 +70,7 @@ The review panel refreshes to reflect the filters you selected.
 
 1. **Select** a changeset in the review list
 2. Review the selected changeset's location and affected features on the map
-3. Use **Edit Here** when you need to open the editing view for the selected area
+3. Use **Edit Here** when you need to open the editing view for the selected area. In an OSW workspace, **Edit Here** opens Rapid 3; to use Rapid 2, open its menu and select **Rapid 2 (legacy)**
 4. Select the information button to open the changeset details
 5. Select the discussion button to view or add discussion
 

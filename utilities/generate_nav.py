@@ -32,7 +32,6 @@ TITLE_MAP = {
     "aviv-scoutroute": "AVIV ScoutRoute",
     "accessmap": "AccessMap",
     "walksheds": "Walksheds",
-    "tdei-walkshed": "TDEI Walkshed",
     "tdei-workspaces": "TDEI Workspaces",
     "opensidewalks": "OpenSidewalks",
     "tdei-core": "TDEI Core",

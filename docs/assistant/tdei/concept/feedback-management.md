@@ -5,6 +5,7 @@ slug: feedback-management
 doc_type: concept
 questions:
     - How is TDEI dataset feedback managed?
+    - Where do reports submitted through the TDEI Data Viewer appear?
 audiences:
     - jurisdiction
     - planner
@@ -17,13 +18,17 @@ topics:
 risk_level: medium
 authority_level: provisional
 publication_status: draft
-last_reviewed: 2026-07-22
+last_reviewed: 2026-12-08
 retrieval_priority: medium
 assistant_behavior:
     allow_inference: false
     requires_citation: true
     abstain_if_missing_context: true
-related_pages: []
+related_pages:
+    - tdei/data-viewer/user-manual/feature-inspection-and-feedback.md
+    - tdei/portal/user-manual/feedback.md
+    - workspaces/user-manual/review.md
+    - assistant/workspaces/workflow/review-workspace-edits.md
 tags:
     - Assistant
 ---
@@ -34,7 +39,7 @@ tags:
 
 ## Short Answer
 
-Project-group points of contact can review feedback submitted against datasets in their group. The feedback view can summarize open, overdue, and completed work and filter by dataset.
+Project-group points of contact can review dataset feedback in the TDEI Portal. Reports submitted through the TDEI Data Viewer also appear as **Feedback** items in the review lists of all open Workspaces created from the same TDEI dataset.
 
 ## Significance
 
@@ -42,24 +47,25 @@ A managed feedback queue connects user reports with dataset stewardship. It prov
 
 ## What This Means
 
-Review the report, investigate the relevant data, and communicate or apply a correction through the appropriate workflow. The dashboard is an operational aid.
+Data Viewer reports are associated with their TDEI dataset. They appear in the Portal's feedback view and in the review lists of all open Workspaces created from that dataset. In Workspaces, include **Feedback** in the review filters and refresh the list to display reports.
 
 ## What This Does Not Mean
 
-Submitting feedback does not automatically correct the dataset or guarantee a response time. Permissions and review decisions remain with the responsible team.
+Submitting feedback does not automatically correct the dataset or guarantee a response time. Permissions and review decisions remain with the responsible team. A report appearing in several workspace lists does not establish that resolution or status changes in one workspace are synchronized to the others.
 
 ## How To Use This
 
-Use the dataset filter and status information to prioritize work. Local feedback may identify missing or incorrect features. Record the correction or explanation after review.
+Use the dataset filter and status information in the Portal to prioritize work. In Workspaces, select the **Feedback** review filter and refresh the list to check for reports about the workspace's source dataset. Record the correction or explanation after review.
 
 ## Example
 
-A point of contact filters feedback for one dataset, investigates a reported curb-ramp issue, and follows up after the dataset is updated.
+A point of contact filters Portal feedback for one dataset and investigates a reported curb-ramp issue. Because two open Workspaces were created from that dataset, the same report also appears in both workspace review lists.
 
 ## Assistant Guidance
 
-Ask whether the user is a project-group point of contact. Do not promise that feedback will be resolved by a specific date.
+Explain that Data Viewer reports appear in the Portal and in every open Workspaces workspace created from the same TDEI dataset. Do not infer that a resolution or status change propagates between workspace lists, and do not promise a correction or response timeline. Refer to the [Portal feedback manual](../../../tdei/portal/user-manual/feedback.md), [Data Viewer report guidance](../../../tdei/data-viewer/user-manual/feature-inspection-and-feedback.md), and [Workspace Review manual](../../../workspaces/user-manual/review.md).
 
 ## Related Concepts
 
 - [How can I submit feedback about an AccessMap feature?](../../accessmap/concept/feature-feedback.md)
+- [How do I review workspace edits?](../../workspaces/workflow/review-workspace-edits.md)
