@@ -43,7 +43,7 @@ tags:
 
 ## Short Answer
 
-An update to an OS-CONNECT dataset does not directly update OpenStreetMap (OSM), TDEI, or every downstream product. The [viewer feedback manual](../../../os-connect/data-viewer/user-manual/feedback.md) explains how to submit an issue but does not document how reports are reviewed, how changes are incorporated into source data or a release, or when downstream products refresh.
+An update to an OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) dataset does not directly update OpenStreetMap (OSM), Transportation Data Exchange Initiative (TDEI), or every downstream product. The [viewer feedback manual](../../../os-connect/data-viewer/user-manual/feedback.md) explains how to submit an issue but does not document how reports are reviewed, how changes are incorporated into source data or a release, or when downstream products refresh.
 
 ## Significance
 

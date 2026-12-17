@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-Documented improvement areas include making maintenance, correction tracking, validation, follow-up, and release propagation more explicit and dependable. Exact priorities depend on the current OS-CONNECT operating process.
+Documented improvement areas include making maintenance, correction tracking, validation, follow-up, and release propagation more explicit and dependable. Exact priorities depend on the current OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) operating process.
 
 ## Significance
 

@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-If a dataset appears mislabeled or the download is not the expected file, stop using it for analysis, preserve the file and metadata, compare its contents with the portal listing, and report the discrepancy through the current TDEI support path.
+If a dataset appears mislabeled or the download is not the expected file, stop using it for analysis, preserve the file and metadata, compare its contents with the portal listing, and report the discrepancy through the current Transportation Data Exchange Initiative (TDEI) support path.
 
 ## Significance
 
@@ -61,7 +61,7 @@ Keep the original file, screenshots or identifiers, and the exact steps that pro
 
 ## Example
 
-An analyst expects an OSW release for one jurisdiction but receives a file with a different scope. The analyst preserves the download, checks its metadata, and reports the mismatch before analysis.
+An analyst expects an OpenSidewalks (OSW) release for one jurisdiction but receives a file with a different scope. The analyst preserves the download, checks its metadata, and reports the mismatch before analysis.
 
 ## Assistant Guidance
 

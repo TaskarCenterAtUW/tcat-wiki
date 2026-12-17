@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-Project groups organize members, roles, datasets, workspaces, referrals, and project activity in TDEI. The exact operations and permissions depend on the current portal configuration.
+Project groups organize members, roles, datasets, workspaces, referrals, and project activity in Transportation Data Exchange Initiative (TDEI). The exact operations and permissions depend on the current portal configuration.
 
 ## Significance
 

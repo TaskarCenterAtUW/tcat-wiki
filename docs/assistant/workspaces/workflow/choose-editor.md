@@ -41,7 +41,7 @@ tags:
 
 ## Short Answer
 
-Choose the editor by dataset type and task. Workspaces uses a modified Rapid editor for OSW datasets and a different modified Rapid editor for GTFS-Pathways datasets. Rapid is an extended version of iD; standalone iD is not a separate documented Workspaces option. AVIV ScoutRoute is for configured mobile quest contributions, and JOSM is a supported desktop workflow when set up as documented.
+Choose the editor by dataset type and task. Workspaces uses a modified Rapid editor for OpenSidewalks (OSW) datasets and a different modified Rapid editor for General Transit Feed Specification, Pathways Extension (GTFS-Pathways) datasets. Rapid is an extended version of iD; standalone iD is not a separate documented Workspaces option. Accessibility Verification, Improved Validation (AVIV) ScoutRoute is for configured mobile quest contributions, and Java OpenStreetMap Editor (JOSM) is a supported desktop workflow when set up as documented.
 
 ## Significance
 

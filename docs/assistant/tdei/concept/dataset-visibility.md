@@ -47,7 +47,7 @@ Visibility determines who can inspect, download, or use a dataset. It should be 
 
 ## What This Means
 
-Use **My Project Datasets** for data within the active project group and **All Released Datasets** for public releases. A source or baseline dataset can remain within the project group while completed or derived versions are prepared. The Portal manual describes the first view as datasets belonging to the active project group and the second as public releases across TDEI.
+Use **My Project Datasets** for data within the active project group and **All Released Datasets** for public releases. A source or baseline dataset can remain within the project group while completed or derived versions are prepared. The Portal manual describes the first view as datasets belonging to the active project group and the second as public releases across Transportation Data Exchange Initiative (TDEI).
 
 ## What This Does Not Mean
 

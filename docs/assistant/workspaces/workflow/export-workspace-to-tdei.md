@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-Open the workspace's **Export** action, choose **Upload to TDEI**, select **Start**, and follow the prompts to upload the workspace as a new TDEI dataset. A TDEI **POC** or **osw_data_generator** role in at least one project group is required. Verify the resulting dataset in TDEI; upload does not by itself release it publicly.
+Open the workspace's **Export** action, choose **Upload to TDEI**, select **Start**, and follow the prompts to upload the workspace as a new Transportation Data Exchange Initiative (TDEI) dataset. A TDEI **POC** or **osw_data_generator** role in at least one project group is required. Verify the resulting dataset in TDEI; upload does not by itself release it publicly.
 
 ## Significance
 

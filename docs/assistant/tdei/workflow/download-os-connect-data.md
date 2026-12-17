@@ -37,7 +37,7 @@ tags:
 
 ## Short Answer
 
-Authorized users obtain OS-CONNECT exports through the TDEI Portal and its documented download flows, including tutorials in this wiki. Exact steps depend on account permissions and dataset offerings for your organization.
+Authorized users obtain OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) exports through the Transportation Data Exchange Initiative (TDEI) Portal and its documented download flows, including tutorials in this wiki. Exact steps depend on account permissions and dataset offerings for your organization.
 
 ## Significance
 
@@ -58,11 +58,11 @@ Always point to the current portal tutorial: [Download OS-CONNECT Data from the 
 
 ## Example
 
-A city GIS analyst receives credentials, confirms their project group membership, then follows the tutorial to pull a bbox-filtered export for a planning study.
+A city Geographic Information System (GIS) analyst receives credentials, confirms their project group membership, then follows the tutorial to pull a bbox-filtered export for a planning study.
 
 ## Assistant Guidance
 
-Do not invent URLs or API shapes. Cite the tutorial and abstain if the user's entitlement status is unknown.
+Do not invent URLs or Application Programming Interface (API) shapes. Cite the tutorial and abstain if the user's entitlement status is unknown.
 
 ## Related Concepts
 

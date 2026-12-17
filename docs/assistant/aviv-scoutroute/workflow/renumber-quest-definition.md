@@ -52,7 +52,7 @@ Reordering through the Creator can reduce manual ID editing and help preserve co
 2. Move the element up or down to its intended position. If needed, move it away and back to its original position to trigger the update.
 3. Review the new question IDs in the definition.
 4. Check that answer dependencies refer to the remapped question IDs.
-5. Use the validation result and JSON preview to inspect the complete definition before exporting it.
+5. Use the validation result and JavaScript Object Notation (JSON) preview to inspect the complete definition before exporting it.
 
 The Creator updates the numbering associated with elements that are changed. Elements that are not changed may retain their existing numbering.
 

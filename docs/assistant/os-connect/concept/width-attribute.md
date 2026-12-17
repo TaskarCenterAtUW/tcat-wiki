@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-The OS-CONNECT Data Viewer describes `width` as the width of the selected feature in meters when that attribute is present. This explains the viewer popup field; it does not by itself establish the OpenSidewalks schema definition for every dataset or version.
+The OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) Data Viewer describes `width` as the width of the selected feature in meters when that attribute is present. This explains the viewer popup field; it does not by itself establish the OpenSidewalks schema definition for every dataset or version.
 
 ## Significance
 
@@ -50,7 +50,7 @@ The Data Viewer presents `width` in meters and gives `1.5` as an example. Its po
 
 ## What This Does Not Mean
 
-An absent `width` value does not prove that the feature has no width or fails an accessibility requirement. A recorded width does not by itself establish ADA compliance, usability for every person, or the width of an adjacent feature.
+An absent `width` value does not prove that the feature has no width or fails an accessibility requirement. A recorded width does not by itself establish Americans with Disabilities Act (ADA) compliance, usability for every person, or the width of an adjacent feature.
 
 ## How To Use This
 

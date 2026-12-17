@@ -64,7 +64,7 @@ A city converts sidewalk inventory data into OpenSidewalks features so a downstr
 
 ## Assistant Guidance
 
-Ask whether the user means the initiative, the schema, an OSM mapping project, or a TDEI dataset.
+Ask whether the user means the initiative, the schema, an OSM mapping project, or a Transportation Data Exchange Initiative (TDEI) dataset.
 
 ## Related Concepts
 

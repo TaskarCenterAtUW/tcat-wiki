@@ -43,7 +43,7 @@ tags:
 
 ## Short Answer
 
-A walkshed is calculated by traversing a pedestrian network from an origin location under a selected mobility profile and maximum travel cost. Walksheds uses the selected TDEI dataset to build the routing graph, then evaluates connected network edges until the cost limit is reached.
+A walkshed is calculated by traversing a pedestrian network from an origin location under a selected mobility profile and maximum travel cost. Walksheds uses the selected Transportation Data Exchange Initiative (TDEI) dataset to build the routing graph, then evaluates connected network edges until the cost limit is reached.
 
 The result shows modeled reachability. It is not a direct measurement of every person's travel experience or a guarantee that every location inside a displayed boundary is accessible.
 

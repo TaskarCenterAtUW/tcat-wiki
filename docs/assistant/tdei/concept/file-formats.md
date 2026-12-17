@@ -35,7 +35,7 @@ tags:
 
 ## Short Answer
 
-The Portal lists `OSW`, `Flex`, and `Pathways` as dataset types, while individual jobs accept specific file formats. The current job guides list `.zip` for OSW, GTFS-Flex, and GTFS-Pathways validation; OSW-to-OSM conversion also uses `.zip`, while OSM-to-OSW conversion accepts `.pbf`, `.osm`, or `.xml`. Accepted formats depend on the job and selected options.
+The Portal lists `OSW`, `Flex`, and `Pathways` as dataset types, while individual jobs accept specific file formats. The current job guides list `.zip` for OpenSidewalks (OSW), General Transit Feed Specification, Flex Extension (GTFS-Flex), and General Transit Feed Specification, Pathways Extension (GTFS-Pathways) validation; OSW-to-OSM conversion also uses `.zip`, while OSM-to-OSW conversion accepts `.pbf`, `.osm`, or `.xml`. Accepted formats depend on the job and selected options.
 
 ## Significance
 
@@ -43,7 +43,7 @@ A dataset or service type is not the same as a file extension. Matching the job'
 
 ## What This Means
 
-The current Portal job guides document `.zip` for OSW, GTFS-Flex, and GTFS-Pathways validation and OSW conversion; `.pbf`, `.osm`, or `.xml` for OSM input to OSW conversion; and `.geojson` for an optional intersection-polygon input to the IXN quality-metric job. The Portal's OSW dataset example shows a download-format dropdown that defaults to OSW; inspect the selected dataset's dialog for the choices available to that dataset.
+The current Portal job guides document `.zip` for OSW, GTFS-Flex, and GTFS-Pathways validation and OSW conversion; `.pbf`, `.osm`, or `.xml` for OpenStreetMap (OSM) input to OSW conversion; and `.geojson` for an optional intersection-polygon input to the IXN quality-metric job. The Portal's OSW dataset example shows a download-format dropdown that defaults to OSW; inspect the selected dataset's dialog for the choices available to that dataset.
 
 ## What This Does Not Mean
 

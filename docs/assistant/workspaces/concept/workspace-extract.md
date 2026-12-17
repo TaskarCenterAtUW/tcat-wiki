@@ -46,7 +46,7 @@ Smaller extracts make jurisdictional or project-specific work easier to coordina
 
 ## What This Means
 
-Create or open a workspace for the relevant geographic and data scope. Apply edits and review mobile contributions there; use TDEI to store and manage the resulting dataset version after export. A workspace extract can support project reports, but it can diverge from later source updates.
+Create or open a workspace for the relevant geographic and data scope. Apply edits and review mobile contributions there; use Transportation Data Exchange Initiative (TDEI) to store and manage the resulting dataset version after export. A workspace extract can support project reports, but it can diverge from later source updates.
 
 ## What This Does Not Mean
 

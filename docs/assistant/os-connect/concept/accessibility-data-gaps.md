@@ -50,7 +50,7 @@ Gaps may include unmapped sidewalks or crossings, disconnected geometry, missing
 
 ## What This Does Not Mean
 
-An incomplete field or network does not prove that infrastructure is absent or inaccessible. A complete-looking map does not establish ADA compliance, current usability, or equal experience for every traveler.
+An incomplete field or network does not prove that infrastructure is absent or inaccessible. A complete-looking map does not establish Americans with Disabilities Act (ADA) compliance, current usability, or equal experience for every traveler.
 
 ## How To Use This
 

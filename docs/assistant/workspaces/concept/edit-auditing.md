@@ -50,7 +50,7 @@ An audit trail helps managers verify process compliance, investigate discrepanci
 
 ## What This Means
 
-Define the audit scope, identify the workspace and source release, inspect the relevant records, compare before and after states, document findings, and preserve unresolved questions. The API reference also documents project- and task-level Tasking audit endpoints with paginated events, including event type, actor, time, and details.
+Define the audit scope, identify the workspace and source release, inspect the relevant records, compare before and after states, document findings, and preserve unresolved questions. The Application Programming Interface (API) reference also documents project- and task-level Tasking audit endpoints with paginated events, including event type, actor, time, and details.
 
 ## What This Does Not Mean
 

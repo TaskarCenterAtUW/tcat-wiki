@@ -53,7 +53,7 @@ Local groups can add capacity and lived experience to pedestrian mapping. Clear 
 
 ## What This Does Not Mean
 
-Participation by a local mapping group does not automatically make its data authoritative or accepted by an agency. OpenSidewalks, OSM, and a local group's project are not necessarily the same dataset.
+Participation by a local mapping group does not automatically make its data authoritative or accepted by an agency. OpenSidewalks, OpenStreetMap (OSM), and a local group's project are not necessarily the same dataset.
 
 ## How To Use This
 

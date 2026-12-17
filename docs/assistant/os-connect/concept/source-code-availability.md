@@ -34,7 +34,7 @@ related_pages:
 
 ## Short Answer
 
-Not applicable to OS-CONNECT itself: it is Washington State's connected pedestrian network dataset, not software, and has no one-to-one source-code repository. The OS-CONNECT Viewer and embedded Chatbot are separate products whose source code is not publicly available on GitHub.
+Not applicable to OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) itself: it is Washington State's connected pedestrian network dataset, not software, and has no one-to-one source-code repository. The OS-CONNECT Viewer and embedded Chatbot are separate products whose source code is not publicly available on GitHub.
 
 ## Significance
 

@@ -49,7 +49,7 @@ tags:
 
 A **source dataset** is the stewarded input. A **derivative dataset** is an output created by transforming, filtering, joining, editing, or validating that source.
 
-A source may remain within its project group while a derivative is reviewed for release. TDEI storage or processing does not automatically make either dataset public.
+A source may remain within its project group while a derivative is reviewed for release. Transportation Data Exchange Initiative (TDEI) storage or processing does not automatically make either dataset public.
 
 ## Significance
 

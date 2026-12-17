@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-Yes. OS-CONNECT can support early screening or planning by identifying mapped pedestrian-network features for further investigation. It is not by itself an ADA inventory or transition plan, and it does not establish compliance.
+Yes. OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) can support early screening or planning by identifying mapped pedestrian-network features for further investigation. It is not by itself an Americans with Disabilities Act (ADA) inventory or transition plan, and it does not establish compliance.
 
 ## Significance
 

@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-Edits should be exported back to TDEI when the workspace work has met the project's review, quality, governance, and publication criteria and the responsible manager has confirmed the target and timing.
+Edits should be exported back to Transportation Data Exchange Initiative (TDEI) when the workspace work has met the project's review, quality, governance, and publication criteria and the responsible manager has confirmed the target and timing.
 
 ## Significance
 

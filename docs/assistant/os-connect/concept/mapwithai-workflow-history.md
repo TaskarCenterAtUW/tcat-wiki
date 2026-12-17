@@ -48,7 +48,7 @@ Historical workflows can explain how earlier mapping efforts were organized, but
 ## What This Means
 
 - Identify the date, project, tool, and data format described by the older instructions.
-- Compare each step with current OpenSidewalks, OSM, and Tasking Manager guidance.
+- Compare each step with current OpenSidewalks, OpenStreetMap (OSM), and Tasking Manager guidance.
 - Confirm current ownership, review, and handoff before starting a new project.
 
 ## What This Does Not Mean

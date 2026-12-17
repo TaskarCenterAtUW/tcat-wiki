@@ -40,11 +40,11 @@ tags:
 
 ## Short Answer
 
-An OSW download contains the files and metadata defined by the applicable OpenSidewalks dataset release. It commonly represents pedestrian-network entities and their relationships, but the exact file set depends on the release and format documentation.
+An OpenSidewalks (OSW) download contains the files and metadata defined by the applicable OpenSidewalks dataset release. It commonly represents pedestrian-network entities and their relationships, but the exact file set depends on the release and format documentation.
 
 ## Significance
 
-Knowing the contents helps users choose the right file for GIS, routing, or validation and prevents assumptions based on a different OSW version.
+Knowing the contents helps users choose the right file for Geographic Information System (GIS), routing, or validation and prevents assumptions based on a different OSW version.
 
 ## What This Means
 
@@ -54,7 +54,7 @@ Knowing the contents helps users choose the right file for GIS, routing, or vali
 
 ## What This Does Not Mean
 
-Every OSW download does not necessarily contain the same files, and file presence does not prove that a layer is complete or populated. An OSW download is not automatically an OSM database export.
+Every OSW download does not necessarily contain the same files, and file presence does not prove that a layer is complete or populated. An OSW download is not automatically an OpenStreetMap (OSM) database export.
 
 ## How To Use This
 

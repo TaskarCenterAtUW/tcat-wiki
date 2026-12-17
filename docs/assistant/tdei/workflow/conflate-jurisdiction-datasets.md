@@ -58,7 +58,7 @@ Test by jurisdiction first and document the selected source, geometry, attribute
 
 ## Example
 
-A partner OpenSidewalks dataset is merged with OS-CONNECT using a spatial join to control which attributes survive.
+A partner OpenSidewalks dataset is merged with OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) using a spatial join to control which attributes survive.
 
 ## Assistant Guidance
 

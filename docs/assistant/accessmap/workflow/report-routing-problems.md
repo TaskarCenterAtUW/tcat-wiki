@@ -41,11 +41,11 @@ Use AccessMap's feature or direction-step feedback form to report a mapped probl
 
 ## Significance
 
-Feedback helps TCAT assess data quality and guide future corrections to pedestrian network information.
+Feedback helps Taskar Center for Accessible Technology (TCAT) assess data quality and guide future corrections to pedestrian network information.
 
 ## What This Means
 
-For a feature, open its details popup and select **Share Feedback**. Report that the feature is somewhere else, has inaccurate information, or is missing. For a route step, open **Directions**, select **Share Feedback** on the direction card, and report inaccurate GPS, inaccurate path information, or missing information.
+For a feature, open its details popup and select **Share Feedback**. Report that the feature is somewhere else, has inaccurate information, or is missing. For a route step, open **Directions**, select **Share Feedback** on the direction card, and report inaccurate Global Positioning System (GPS), inaccurate path information, or missing information.
 
 ## What This Does Not Mean
 

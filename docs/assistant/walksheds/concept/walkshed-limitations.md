@@ -50,7 +50,7 @@ Review the source, date, coverage, profile, travel limit, network construction, 
 
 ## What This Does Not Mean
 
-A walkshed does not certify accessibility, safety, equity, ADA compliance, or current conditions. It does not represent every person's route or experience.
+A walkshed does not certify accessibility, safety, equity, Americans with Disabilities Act (ADA) compliance, or current conditions. It does not represent every person's route or experience.
 
 ## How To Use This
 

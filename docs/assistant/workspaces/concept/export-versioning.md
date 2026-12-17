@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-Export versioning records how an exported workspace result relates to its source dataset, workspace state, changesets, processing, and resulting TDEI dataset or release. The exact identifier and version fields depend on the current workflow.
+Export versioning records how an exported workspace result relates to its source dataset, workspace state, changesets, processing, and resulting Transportation Data Exchange Initiative (TDEI) dataset or release. The exact identifier and version fields depend on the current workflow.
 
 ## Significance
 

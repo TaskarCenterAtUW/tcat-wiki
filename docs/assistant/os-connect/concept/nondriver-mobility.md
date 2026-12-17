@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT can support freedom of movement for nondrivers by providing pedestrian-network information that helps people and organizations understand routes, connections, barriers, and access to important destinations.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) can support freedom of movement for nondrivers by providing pedestrian-network information that helps people and organizations understand routes, connections, barriers, and access to important destinations.
 
 ## Significance
 

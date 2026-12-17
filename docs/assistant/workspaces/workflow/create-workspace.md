@@ -5,6 +5,8 @@ slug: create-workspace
 doc_type: workflow
 questions:
     - How do I create a workspace?
+    - What roles do I need to create a workspace?
+    - Why can't I create a workspace?
 audiences:
     - planner
     - jurisdiction
@@ -30,6 +32,7 @@ related_pages:
     - assistant/workspaces/index.md
     - assistant/workspaces/concept/workspace-creation-methods.md
     - assistant/workspaces/concept/workspace-creation-mechanics.md
+    - assistant/workspaces/concept/project-group-and-workspace-roles.md
 tags:
     - Assistant
 ---
@@ -48,6 +51,8 @@ A consistent creation preflight protects lineage and prevents teams from editing
 
 ## What This Means
 
+To create a workspace, you need one of these Transportation Data Exchange Initiative (TDEI) roles in the selected project group: Point of Contact (POC), or the data generator role for the workspace's dataset type, such as `osw_data_generator` for OpenSidewalks. The **Project Group** list shows only groups where you hold one of these roles, and **Create Workspace** appears in the navigation bar only when you hold one in at least one project group. The TDEI admin role alone does not allow workspace creation.
+
 Check permissions, source format, dataset scope, title, project group, and current environment before submitting. The duplicate-title warning checks the selected project group but does not block creation; creation can continue if the availability check fails.
 
 ## What This Does Not Mean
@@ -64,9 +69,10 @@ A team chooses **From File** for a prepared dataset, creates the workspace, wait
 
 ## Assistant Guidance
 
-Cite the relevant creation method and abstain when the source or environment is unspecified.
+Cite the relevant creation method and abstain when the source or environment is unspecified. When someone cannot create a workspace, ask whether **Create Workspace** appears in their navigation bar and which roles they hold in the project group. A project group's Point of Contact assigns roles on the TDEI Portal **Members** page ([TDEI Portal Members manual](../../../tdei/portal/user-manual/members.md)).
 
 ## Related Concepts
 
  - [What are the workspace creation methods?](../concept/workspace-creation-methods.md)
  - [What happens during creation?](../concept/workspace-creation-mechanics.md)
+ - [How do TDEI project group roles differ from Workspaces roles?](../concept/project-group-and-workspace-roles.md)

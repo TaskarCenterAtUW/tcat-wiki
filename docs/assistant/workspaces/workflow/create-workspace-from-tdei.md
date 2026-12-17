@@ -53,7 +53,7 @@ The workflow creates a controlled copy and establishes the lineage needed for la
 
 1. Open **Create Workspace** and select **Create From TDEI**.
 2. Enter a **Workspace Title** and select the intended **Project Group**.
-3. Select the TDEI dataset and review its available details and map preview.
+3. Select the Transportation Data Exchange Initiative (TDEI) dataset and review its available details and map preview.
 4. Select **Create Workspace** and wait while Workspaces initializes the copy.
 5. On the Dashboard, verify the workspace, its source TDEI dataset ID, and the available version information before editing.
 

@@ -55,7 +55,7 @@ A Quest Definition can declare a custom icon by giving it a name and URL, then e
 
 If the same icon should be usable in both contexts, the Quest Definition author must add the custom icon twice: once configured for quest icons and once configured for feature-preset icons. The author then selects the corresponding copy in each definition entry. The Quest Definition Creator validates whether each selected icon is enabled for the context where it is used.
 
-The current Quest Definition Creator interface lists the same custom-icon hints for both contexts: use an SVG file under `0.5 MB`, square, and approximately `96 px x 96 px`. This replaces older guidance that gave feature-preset icons a separate `28 px x 28 px` target. Verify the current interface before publishing a definition.
+The current Quest Definition Creator interface lists the same custom-icon hints for both contexts: use a Scalable Vector Graphics (SVG) file under `0.5 MB`, square, and approximately `96 px x 96 px`. This replaces older guidance that gave feature-preset icons a separate `28 px x 28 px` target. Verify the current interface before publishing a definition.
 
 ## What This Does Not Mean
 

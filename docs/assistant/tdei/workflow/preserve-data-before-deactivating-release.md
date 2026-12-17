@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-The TDEI Portal has no reversible un-release action: deactivating a released dataset deletes it. To retain the data, first upload a copy of the currently released dataset with a new version number and verify that the uploaded copy contains the same dataset. Only after verifying the copy should you deactivate (delete) the released dataset.
+The Transportation Data Exchange Initiative (TDEI) Portal has no reversible un-release action: deactivating a released dataset deletes it. To retain the data, first upload a copy of the currently released dataset with a new version number and verify that the uploaded copy contains the same dataset. Only after verifying the copy should you deactivate (delete) the released dataset.
 
 ## Significance
 

@@ -47,7 +47,7 @@ Naming the intended users helps teams design useful permissions, training, revie
 
 ## What This Means
 
-Jurisdictions steward data, contributors collect or suggest edits, reviewers check changes, and developers or GIS staff support technical integration.
+Jurisdictions steward data, contributors collect or suggest edits, reviewers check changes, and developers or Geographic Information System (GIS) staff support technical integration.
 
 ## What This Does Not Mean
 

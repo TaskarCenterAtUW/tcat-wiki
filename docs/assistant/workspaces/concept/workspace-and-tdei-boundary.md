@@ -36,11 +36,11 @@ tags:
 
 ## Short Answer
 
-TDEI manages whole datasets, metadata, jobs, and releases; Workspaces supports feature-level editing and review of a selected copy.
+Transportation Data Exchange Initiative (TDEI) manages whole datasets, metadata, jobs, and releases; Workspaces supports feature-level editing and review of a selected copy.
 
 ## Significance
 
-The distinction helps users choose the right tool for inventory management or GIS editing.
+The distinction helps users choose the right tool for inventory management or Geographic Information System (GIS) editing.
 
 ## What This Means
 

@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-Installing AVIV ScoutRoute does not necessarily provide a local workspace or quests. A new mapper needs access to a configured project group and an available workspace.
+Installing Accessibility Verification, Improved Validation (AVIV) ScoutRoute does not necessarily provide a local workspace or quests. A new mapper needs access to a configured project group and an available workspace.
 
 ## Significance
 

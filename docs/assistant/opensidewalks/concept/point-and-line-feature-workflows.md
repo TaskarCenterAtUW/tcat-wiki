@@ -55,7 +55,7 @@ A point observation does not create the line network around it, and a point data
 
 ## How To Use This
 
-Choose the editor based on geometry, GPS accuracy, and review requirements.
+Choose the editor based on geometry, Global Positioning System (GPS) accuracy, and review requirements.
 
 ## Example
 

@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-The Flex Validate job checks a GTFS-Flex dataset using the TDEI processing system.
+The Flex Validate job checks a General Transit Feed Specification, Flex Extension (GTFS-Flex) dataset using the Transportation Data Exchange Initiative (TDEI) processing system.
 
 ## Significance
 

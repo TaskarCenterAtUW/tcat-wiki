@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-AI can help screen pedestrian-network data and organize candidate locations for infrastructure review. It should support, not replace, documented agency criteria, field verification, community input, engineering judgment, budgeting, and legal review.
+Artificial Intelligence (AI) can help screen pedestrian-network data and organize candidate locations for infrastructure review. It should support, not replace, documented agency criteria, field verification, community input, engineering judgment, budgeting, and legal review.
 
 ## Significance
 

@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-New sidewalk mappers should use the current project instructions, OpenSidewalks or OSM documentation, editor guidance, and any available TCAT or community training sessions. The correct materials depend on the mapping tool, schema, area, and intended use.
+New sidewalk mappers should use the current project instructions, OpenSidewalks or OpenStreetMap (OSM) documentation, editor guidance, and any available Taskar Center for Accessible Technology (TCAT) or community training sessions. The correct materials depend on the mapping tool, schema, area, and intended use.
 
 ## Significance
 

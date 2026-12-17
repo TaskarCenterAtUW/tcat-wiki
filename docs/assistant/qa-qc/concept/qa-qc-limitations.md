@@ -46,7 +46,7 @@ tags:
 
 ## Short Answer
 
-The QA/QC analysis for OS-CONNECT has several important limitations. Imagery vintage and dataset release vary by report, so users must check report provenance before interpreting the analysis as current. The completeness metrics measure how well pedestrian network elements are tagged against OS-CONNECT schema requirements — not whether those elements meet ADA accessibility standards. Walkshed metrics may be calculated only from points of interest (POIs), not from all possible origin locations, so users should verify the report's methodology before treating them as a comprehensive accessibility map.
+The Quality Assurance and Quality Control (QA/QC) analysis for OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) has several important limitations. Imagery vintage and dataset release vary by report, so users must check report provenance before interpreting the analysis as current. The completeness metrics measure how well pedestrian network elements are tagged against OS-CONNECT schema requirements — not whether those elements meet Americans with Disabilities Act (ADA) accessibility standards. Walkshed metrics may be calculated only from points of interest (POIs), not from all possible origin locations, so users should verify the report's methodology before treating them as a comprehensive accessibility map.
 
 ## Significance
 

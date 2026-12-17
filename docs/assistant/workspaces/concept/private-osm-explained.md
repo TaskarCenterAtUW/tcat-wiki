@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-"Private OSM" in a Workspaces context means an OSM-like editing and data environment restricted to a project or workspace audience rather than the public OpenStreetMap database.
+"Private OpenStreetMap (OSM)" in a Workspaces context means an OSM-like editing and data environment restricted to a project or workspace audience rather than the public OpenStreetMap database.
 
 ## Significance
 
@@ -47,7 +47,7 @@ The model allows familiar editing concepts while supporting project-specific pri
 
 ## What This Means
 
-Check workspace visibility, users and roles, source data, API or editor connection, changesets, and export settings. Treat private workspace data as governed by its configuration and terms.
+Check workspace visibility, users and roles, source data, Application Programming Interface (API) or editor connection, changesets, and export settings. Treat private workspace data as governed by its configuration and terms.
 
 ## What This Does Not Mean
 
@@ -59,7 +59,7 @@ Use the workspace's current access and publication documentation, protect sensit
 
 ## Example
 
-A team edits pedestrian features in a private workspace and reviews changesets before deciding whether to export a result to TDEI.
+A team edits pedestrian features in a private workspace and reviews changesets before deciding whether to export a result to Transportation Data Exchange Initiative (TDEI).
 
 ## Assistant Guidance
 

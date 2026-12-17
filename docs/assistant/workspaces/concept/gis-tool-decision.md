@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-Use external GIS tools when the work requires agency-specific analysis, authoritative operational records, advanced geoprocessing, large-data management, cartography, or workflows not supported by Workspaces. Use Workspaces when collaborative feature editing and review are the primary need.
+Use external Geographic Information System (GIS) tools when the work requires agency-specific analysis, authoritative operational records, advanced geoprocessing, large-data management, cartography, or workflows not supported by Workspaces. Use Workspaces when collaborative feature editing and review are the primary need.
 
 ## Significance
 

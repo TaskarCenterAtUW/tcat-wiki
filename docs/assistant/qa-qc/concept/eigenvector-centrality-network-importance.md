@@ -52,7 +52,7 @@ The metric does not by itself establish demand, safety, or priority.
 
 ## How To Use This
 
-Compare it with POIs, local knowledge, and other centrality metrics.
+Compare it with Points of Interest (POIs), local knowledge, and other centrality metrics.
 
 ## Example
 

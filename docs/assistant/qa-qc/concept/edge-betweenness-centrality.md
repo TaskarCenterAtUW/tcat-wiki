@@ -53,7 +53,7 @@ It does not measure actual demand, condition, or safety by itself.
 
 ## How To Use This
 
-Compare it with POIs, connectivity, data quality, and field evidence.
+Compare it with Points of Interest (POIs), connectivity, data quality, and field evidence.
 
 ## Example
 

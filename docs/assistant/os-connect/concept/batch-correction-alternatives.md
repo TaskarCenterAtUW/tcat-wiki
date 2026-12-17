@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-An agency can ask whether several known corrections may be submitted together instead of reported one at a time. The appropriate method depends on the current OS-CONNECT intake process, the evidence, and the structure of the proposed changes.
+An agency can ask whether several known corrections may be submitted together instead of reported one at a time. The appropriate method depends on the current OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) intake process, the evidence, and the structure of the proposed changes.
 
 ## Significance
 
@@ -55,7 +55,7 @@ Batching can reduce repetitive reporting for a coordinated set of known issues w
 
 - A batch submission does not guarantee acceptance or publication of every correction.
 - Batch submission does not bypass validation, review, attribution, or release controls.
-- A batch does not automatically update OpenStreetMap, TDEI, or downstream products.
+- A batch does not automatically update OpenStreetMap, Transportation Data Exchange Initiative (TDEI), or downstream products.
 
 ## How To Use This
 

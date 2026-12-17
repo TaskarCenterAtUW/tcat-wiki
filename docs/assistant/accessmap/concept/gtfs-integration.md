@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-AccessMap may use transit-related data with pedestrian routing when the current integration supports the relevant GTFS feed, stops, or pathway information. Confirm the exact feed, version, and supported files before assuming a connection.
+AccessMap may use transit-related data with pedestrian routing when the current integration supports the relevant General Transit Feed Specification (GTFS) feed, stops, or pathway information. Confirm the exact feed, version, and supported files before assuming a connection.
 
 ## Significance
 
@@ -53,7 +53,7 @@ Transit stops and pedestrian access are related but different data layers. Clear
 
 ## What This Does Not Mean
 
-GTFS integration does not guarantee accessible transfers, current schedules, station-internal pathways, or route usability. A GTFS feed is not automatically synchronized with OS-CONNECT or OpenStreetMap.
+GTFS integration does not guarantee accessible transfers, current schedules, station-internal pathways, or route usability. A GTFS feed is not automatically synchronized with OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) or OpenStreetMap.
 
 ## How To Use This
 

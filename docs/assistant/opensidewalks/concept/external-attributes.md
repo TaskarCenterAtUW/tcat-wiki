@@ -74,7 +74,7 @@ For local conflation, a pre-release dataset could retain `ext:sidewalk_end=yes` 
 
 ## Assistant Guidance
 
-Treat this as provisional guidance. Do not invent `ext:` keys or claim consumer support without a cited schema or product source. For release questions, use the current dataset documentation and related TDEI lineage guidance.
+Treat this as provisional guidance. Do not invent `ext:` keys or claim consumer support without a cited schema or product source. For release questions, use the current dataset documentation and related Transportation Data Exchange Initiative (TDEI) lineage guidance.
 
 ## Related Concepts
 

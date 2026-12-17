@@ -49,7 +49,7 @@ Custom Points allow useful non-routable features such as bus stops and kiosks to
 
 ## What This Means
 
-Place longitude before latitude, preserve source identifiers and descriptions in `ext:` properties, add dataset metadata, and confirm that IDs are unique across the complete dataset. GTFS `stop_lon` and `stop_lat` already use the expected WGS-84 coordinate order when valid.
+Place longitude before latitude, preserve source identifiers and descriptions in `ext:` properties, add dataset metadata, and confirm that IDs are unique across the complete dataset. General Transit Feed Specification (GTFS) `stop_lon` and `stop_lat` already use the expected WGS-84 coordinate order when valid.
 
 ## What This Does Not Mean
 

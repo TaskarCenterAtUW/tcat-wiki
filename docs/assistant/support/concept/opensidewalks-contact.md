@@ -49,7 +49,7 @@ Use the current OpenSidewalks documentation or mapping guidance for documented q
 
 ## Significance
 
-Clear routing helps mappers find current technical or community guidance without confusing OpenSidewalks standards with OS-CONNECT or TDEI support.
+Clear routing helps mappers find current technical or community guidance without confusing OpenSidewalks standards with OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) or Transportation Data Exchange Initiative (TDEI) support.
 
 ## What This Means
 

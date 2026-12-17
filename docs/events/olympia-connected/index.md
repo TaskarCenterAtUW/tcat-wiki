@@ -31,7 +31,7 @@ tm_geographic_coverage: "" # Human-readable description of area covered (e.g. "D
 
 ## Olympia, Connected
 
-The **Olympia, Connected: Mapping for Mobility in OpenStreetMap** event is an in-person mapping event led by [MaptimeSEA](https://maptimesea.github.io/) in coordination with the [Taskar Center for Accessible Technology](https://tcat.cs.washington.edu/) (TCAT) to focus on improving pedestrian infrastructure and accessibility data in **Olympia, WA**.
+The **Olympia, Connected: Mapping for Mobility in OpenStreetMap** event is an in-person mapping event led by [MaptimeSEA](https://maptimeseattle.org/) in coordination with the [Taskar Center for Accessible Technology](https://tcat.cs.washington.edu/) (TCAT) to focus on improving pedestrian infrastructure and accessibility data in **Olympia, WA**.
 
 ### Resources
 
@@ -67,7 +67,7 @@ OpenStreetMap (OSM) is the world's largest open-source map database, created by 
 
 We'll use the Rapid editor, a user-friendly, web-based tool that runs right in your browser - no downloads or installations required! We'll work through tasks using a project on the OSM US Tasking Manager, allowing us to collaborate effectively and make sure we're covering the area with a coordinated, systematic approach. The Taskar Center for Accessible Technology (TCAT) at the University of Washington is co-hosting this event as part of our ongoing work to improve pedestrian accessibility data.
 
-**Organizers:** [MaptimeSEA](https://maptimesea.github.io/), [TCAT](https://tcat.cs.washington.edu/)
+**Organizers:** [MaptimeSEA](https://maptimeseattle.org/), [TCAT](https://tcat.cs.washington.edu/)
 
 #### Agenda
 

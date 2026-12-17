@@ -37,7 +37,7 @@ tags:
 
 ## Short Answer
 
-Use OS-CONNECT snapshots and QA/QC views to understand modeled pedestrian network coverage and prioritize data improvements that inform transition planning conversations. Pair every analytic step with professional ADA assessment where required.
+Use OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) snapshots and Quality Assurance and Quality Control (QA/QC) views to understand modeled pedestrian network coverage and prioritize data improvements that inform transition planning conversations. Pair every analytic step with professional Americans with Disabilities Act (ADA) assessment where required.
 
 ## Significance
 
@@ -57,7 +57,7 @@ Agencies want defensible prioritization. A workflow that separates data insight 
 
 ## How To Use This
 
-Assign a GIS lead for metrics and a program lead for facility realities. Revisit when the dataset version changes.
+Assign a Geographic Information System (GIS) lead for metrics and a program lead for facility realities. Revisit when the dataset version changes.
 
 ## Example
 

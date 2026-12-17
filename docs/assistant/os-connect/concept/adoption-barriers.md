@@ -62,7 +62,7 @@ An agency can view a pedestrian dataset but lacks a maintenance owner and a docu
 
 ## Assistant Guidance
 
-Ask what adoption means, for whom, and for which decision. Avoid claiming that OS-CONNECT solves an agency's workflow or resource barriers without evidence.
+Ask what adoption means, for whom, and for which decision. Avoid claiming that OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) solves an agency's workflow or resource barriers without evidence.
 
 ## Related Concepts
 

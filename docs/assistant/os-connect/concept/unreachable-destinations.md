@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-Destinations may be unreachable in an OS-CONNECT analysis because the network is disconnected, a crossing or connection is missing, barriers or restrictions apply, the destination is outside the travel limit, or the destination or access point is not represented correctly.
+Destinations may be unreachable in an OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) analysis because the network is disconnected, a crossing or connection is missing, barriers or restrictions apply, the destination is outside the travel limit, or the destination or access point is not represented correctly.
 
 ## Significance
 

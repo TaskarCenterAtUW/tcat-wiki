@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-When OS-CONNECT data become outdated, the release may no longer represent current geometry, attributes, barriers, construction, or access conditions. Users should identify the release date, check current local sources, and report important discrepancies.
+When OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) data become outdated, the release may no longer represent current geometry, attributes, barriers, construction, or access conditions. Users should identify the release date, check current local sources, and report important discrepancies.
 
 ## Significance
 

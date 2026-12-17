@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT can support Safe Routes to School by helping screen pedestrian connections, crossings, barriers, and access to schools for selected routes and destinations. It is an input to safety and accessibility planning, not a safety certification.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) can support Safe Routes to School by helping screen pedestrian connections, crossings, barriers, and access to schools for selected routes and destinations. It is an input to safety and accessibility planning, not a safety certification.
 
 ## Significance
 

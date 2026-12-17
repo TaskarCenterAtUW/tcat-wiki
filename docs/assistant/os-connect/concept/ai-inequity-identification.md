@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-AI can help screen datasets for possible differences in pedestrian coverage, modeled access, or reported barriers, but it cannot determine accessibility inequity automatically. Any finding depends on the data, comparison, assumptions, and community context.
+Artificial Intelligence (AI) can help screen datasets for possible differences in pedestrian coverage, modeled access, or reported barriers, but it cannot determine accessibility inequity automatically. Any finding depends on the data, comparison, assumptions, and community context.
 
 ## Significance
 

@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-Technical GIS staff can use Workspaces to inspect and edit supported pedestrian data, coordinate source and schema information, review changesets, validate imports or exports, and manage the boundary between local GIS and shared datasets.
+Technical Geographic Information System (GIS) staff can use Workspaces to inspect and edit supported pedestrian data, coordinate source and schema information, review changesets, validate imports or exports, and manage the boundary between local GIS and shared datasets.
 
 ## Significance
 

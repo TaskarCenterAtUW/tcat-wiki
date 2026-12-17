@@ -48,7 +48,7 @@ A field can be present on every dataset feature without proving that every real-
 
 ## What This Does Not Mean
 
-Presence is not a count of real-world infrastructure and is not ADA compliance.
+Presence is not a count of real-world infrastructure and is not Americans with Disabilities Act (ADA) compliance.
 
 ## How To Use This
 

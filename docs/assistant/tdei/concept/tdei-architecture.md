@@ -40,15 +40,15 @@ tags:
 
 ## Short Answer
 
-TDEI connects data-producing tools, a core exchange layer, and data-consuming applications across the transportation-data lifecycle.
+Transportation Data Exchange Initiative (TDEI) connects data-producing tools, a core exchange layer, and data-consuming applications across the transportation-data lifecycle.
 
 ## Significance
 
-The architecture clarifies where collection, editing, validation, publication, APIs, and consumption occur.
+The architecture clarifies where collection, editing, validation, publication, Application Programming Interfaces (APIs), and consumption occur.
 
 ## What This Means
 
-Tools such as AVIV ScoutRoute, Rapid, Prophet, and iOSPointMapper feed TDEI Core. Core services include ingestion, validation, schema and metadata handling, versioning and lineage, quality checks, access control, publishing, catalog functions, APIs, and SDKs. Applications such as OS-CONNECT, AccessMap, and Walksheds consume resulting data.
+Tools such as Accessibility Verification, Improved Validation (AVIV) ScoutRoute, Rapid, Prophet, and iOSPointMapper feed TDEI Core. Core services include ingestion, validation, schema and metadata handling, versioning and lineage, quality checks, access control, publishing, catalog functions, APIs, and Software Development Kits (SDKs). Applications such as OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT), AccessMap, and Walksheds consume resulting data.
 
 ## What This Does Not Mean
 

@@ -53,7 +53,7 @@ An accessible transit trip depends on both service information and the physical 
 
 ## What This Does Not Mean
 
-Integration does not make either source complete or current, and a connected model does not guarantee a usable transfer. GTFS Pathways and general pedestrian data are not interchangeable.
+Integration does not make either source complete or current, and a connected model does not guarantee a usable transfer. General Transit Feed Specification (GTFS) Pathways and general pedestrian data are not interchangeable.
 
 ## How To Use This
 

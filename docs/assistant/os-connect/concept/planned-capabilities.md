@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-Future OS-CONNECT capabilities should be described only from a current, verified roadmap, project announcement, or release plan. Do not treat possible improvements, integrations, coverage, or analysis features as current until documented.
+Future OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) capabilities should be described only from a current, verified roadmap, project announcement, or release plan. Do not treat possible improvements, integrations, coverage, or analysis features as current until documented.
 
 ## Significance
 

@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-Saying that OS-CONNECT uses the OpenSidewalks schema means that its data are structured according to the documented OpenSidewalks model for representing pedestrian features and attributes, subject to the specific release and implementation.
+Saying that OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) uses the OpenSidewalks schema means that its data are structured according to the documented OpenSidewalks model for representing pedestrian features and attributes, subject to the specific release and implementation.
 
 ## Significance
 

@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-Use the OS-CONNECT Data Viewer **Inspect** and **Report Issue** controls to report missing, inaccurate, or misaligned pedestrian data.
+Use the OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) Data Viewer **Inspect** and **Report Issue** controls to report missing, inaccurate, or misaligned pedestrian data.
 
 ## Significance
 

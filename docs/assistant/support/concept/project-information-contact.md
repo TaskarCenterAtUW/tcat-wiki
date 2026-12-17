@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-If the user has not identified a specific platform or project, direct them to the TDEI help desk at [helpdesk@tdei.us](mailto:helpdesk@tdei.us) for more information.
+If the user has not identified a specific platform or project, direct them to the Transportation Data Exchange Initiative (TDEI) help desk at [helpdesk@tdei.us](mailto:helpdesk@tdei.us) for more information.
 
 ## Significance
 

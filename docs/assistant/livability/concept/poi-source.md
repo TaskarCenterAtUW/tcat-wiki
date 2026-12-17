@@ -52,7 +52,7 @@ POI provenance affects whether an analysis is timely, comparable, and appropriat
 
 ## What This Does Not Mean
 
-The presence of a POI in LivAbility does not prove that the place is open, accessible, safe, or verified by TCAT. A POI layer is not a substitute for local or field validation.
+The presence of a POI in LivAbility does not prove that the place is open, accessible, safe, or verified by Taskar Center for Accessible Technology (TCAT). A POI layer is not a substitute for local or field validation.
 
 ## How To Use This
 

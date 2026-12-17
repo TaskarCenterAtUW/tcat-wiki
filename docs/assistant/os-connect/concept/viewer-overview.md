@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-The OS-CONNECT Data Viewer is a web map for exploring rendered OS-CONNECT pedestrian network data, dataset boundaries, feature attributes, QA/QC reports, and issue-reporting tools.
+The OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) Data Viewer is a web map for exploring rendered OS-CONNECT pedestrian network data, dataset boundaries, feature attributes, Quality Assurance and Quality Control (QA/QC) reports, and issue-reporting tools.
 
 ## Significance
 
@@ -58,7 +58,7 @@ Use the viewer to locate a dataset, inspect its metadata and features, and repor
 
 ## Example
 
-A community member searches for a jurisdiction, opens a boundary popup, copies its TDEI dataset ID, and inspects a crossing at high zoom.
+A community member searches for a jurisdiction, opens a boundary popup, copies its Transportation Data Exchange Initiative (TDEI) dataset ID, and inspects a crossing at high zoom.
 
 ## Assistant Guidance
 

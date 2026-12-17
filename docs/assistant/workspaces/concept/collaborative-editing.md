@@ -51,7 +51,7 @@ Define the work area and roles, use supported editors, record sources and dates,
 
 ## What This Does Not Mean
 
-Collaboration does not make every edit correct or every contributor an authority. Workspace changes are not automatically public, exported to TDEI, or published to OpenStreetMap.
+Collaboration does not make every edit correct or every contributor an authority. Workspace changes are not automatically public, exported to Transportation Data Exchange Initiative (TDEI), or published to OpenStreetMap.
 
 ## How To Use This
 

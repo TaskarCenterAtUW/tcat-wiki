@@ -57,7 +57,7 @@ The **Custom** choice allows the user to work with adjustable settings rather th
 
 ## What This Does Not Mean
 
-A profile name is not a clinical classification and does not represent every person who uses a wheelchair, cane, or walking route. LivAbility profiles are not established here as equivalent to profiles in other TCAT products. A route modeled under a profile still depends on data coverage, model assumptions, and current local conditions.
+A profile name is not a clinical classification and does not represent every person who uses a wheelchair, cane, or walking route. LivAbility profiles are not established here as equivalent to profiles in other Taskar Center for Accessible Technology (TCAT) products. A route modeled under a profile still depends on data coverage, model assumptions, and current local conditions.
 
 ## How To Use This
 

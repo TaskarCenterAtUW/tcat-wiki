@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-Workspaces can support Rapid for web editing, JOSM for desktop editing, and AVIV ScoutRoute for targeted mobile contributions.
+Workspaces can support Rapid for web editing, Java OpenStreetMap Editor (JOSM) for desktop editing, and Accessibility Verification, Improved Validation (AVIV) ScoutRoute for targeted mobile contributions.
 
 ## Significance
 
@@ -59,7 +59,7 @@ Confirm the workspace or Tasking Manager endpoint, supported editor version, per
 
 ## Example
 
-A manager reviews in Workspaces, a GIS editor uses Rapid, and a field contributor answers AVIV ScoutRoute quests.
+A manager reviews in Workspaces, a Geographic Information System (GIS) editor uses Rapid, and a field contributor answers AVIV ScoutRoute quests.
 
 ## Assistant Guidance
 

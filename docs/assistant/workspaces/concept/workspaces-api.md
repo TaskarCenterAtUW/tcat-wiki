@@ -53,7 +53,7 @@ tags:
 
 ## Short Answer
 
-The Workspaces Swagger UI publishes an OpenAPI 3.1.0 specification for API version `0.1.0`. It documents versioned APIs for workspace records and settings, teams and roles, Tasking projects and tasks, audit events, jobs, and changesets, as well as OSM capability routes. This article summarizes the published contract; deployment availability and runtime behavior can vary.
+The Workspaces Swagger User Interface (UI) publishes an OpenAPI 3.1.0 specification for Application Programming Interface (API) version `0.1.0`. It documents versioned APIs for workspace records and settings, teams and roles, Tasking projects and tasks, audit events, jobs, and changesets, as well as OpenStreetMap (OSM) capability routes. This article summarizes the published contract; deployment availability and runtime behavior can vary.
 
 ## Significance
 
@@ -119,7 +119,7 @@ Tasking routes are nested under `/api/v1/workspaces/{workspace_id}/tasking/proje
 | `PUT`  | `/api/v1/workspaces/{workspace_id}/changesets/{changeset_id}/resolve` | Resolve a changeset                       |
 | `GET`  | `/api/0.6/capabilities`                                               | Get OSM API capabilities                  |
 | `GET`  | `/api/capabilities`                                                   | Get capabilities                          |
-| `GET`  | `/api/capabilities.json`                                              | Get capabilities as JSON                  |
+| `GET`  | `/api/capabilities.json`                                              | Get capabilities as JavaScript Object Notation (JSON)                  |
 | `GET`  | `/workspace/{workspace_id}/api/0.6/capabilities`                      | Get workspace-scoped OSM API capabilities |
 | `GET`  | `/workspace/{workspace_id}/api/capabilities`                          | Get workspace-scoped capabilities         |
 | `GET`  | `/workspace/{workspace_id}/api/capabilities.json`                     | Get workspace-scoped capabilities as JSON |
@@ -135,7 +135,7 @@ The specification also lists `GET`, `PUT`, `POST`, `DELETE`, and `PATCH` catch-a
 
 ### Responses and request details
 
-The OpenAPI operation defines each endpoint's response codes, response schema, parameters, and request-body schema. Many operations also document `422` validation responses. Use the operation entry for exact details rather than assuming every endpoint has the same response shape. A dedicated workspace export or TDEI publish route is not listed in this API specification.
+The OpenAPI operation defines each endpoint's response codes, response schema, parameters, and request-body schema. Many operations also document `422` validation responses. Use the operation entry for exact details rather than assuming every endpoint has the same response shape. A dedicated workspace export or Transportation Data Exchange Initiative (TDEI) publish route is not listed in this API specification.
 
 ## What This Does Not Mean
 

@@ -50,7 +50,7 @@ Freshness affects route interpretation, especially when construction, new infras
 - Compare the release information with the date of the observed condition.
 - Report stale or incorrect data through the current feedback path.
 
-OS-CONNECT source-data changes and AccessMap updates are separate steps. An OS-CONNECT dataset may be re-released after a reported issue is corrected or jurisdictional data is incorporated, but AccessMap may need a separate update to use that version. No guaranteed propagation time is defined.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) source-data changes and AccessMap updates are separate steps. An OS-CONNECT dataset may be re-released after a reported issue is corrected or jurisdictional data is incorporated, but AccessMap may need a separate update to use that version. No guaranteed propagation time is defined.
 
 ## What This Does Not Mean
 

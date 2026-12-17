@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-Search for a project group using the current Workspaces or TDEI interface, confirm the group name and identifier, and verify membership or invitation requirements before using it to create or manage a workspace.
+Search for a project group using the current Workspaces or Transportation Data Exchange Initiative (TDEI) interface, confirm the group name and identifier, and verify membership or invitation requirements before using it to create or manage a workspace.
 
 ## Significance
 

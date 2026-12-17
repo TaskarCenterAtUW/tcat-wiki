@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-The Pathways Validate job checks a GTFS-Pathways dataset using the TDEI processing system.
+The Pathways Validate job checks a General Transit Feed Specification, Pathways Extension (GTFS-Pathways) dataset using the Transportation Data Exchange Initiative (TDEI) processing system.
 
 ## Significance
 

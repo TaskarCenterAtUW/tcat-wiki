@@ -35,7 +35,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT collection history should be described from the documented sources, processing steps, imagery or other inputs, validation activities, and release metadata for the dataset in question. Methods and coverage can vary across releases or areas.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) collection history should be described from the documented sources, processing steps, imagery or other inputs, validation activities, and release metadata for the dataset in question. Methods and coverage can vary across releases or areas.
 
 ## Significance
 

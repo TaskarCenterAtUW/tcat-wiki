@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT was created to address fragmented, inconsistent, and difficult-to-use pedestrian-network information by supporting a connected, structured, and more interoperable view of pedestrian infrastructure.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) was created to address fragmented, inconsistent, and difficult-to-use pedestrian-network information by supporting a connected, structured, and more interoperable view of pedestrian infrastructure.
 
 ## Significance
 

@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-The OS-CONNECT update cadence is release- and workflow-dependent. Check the current dataset metadata, release notes, or published maintenance information for the exact area and version rather than assuming a universal schedule.
+The OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) update cadence is release- and workflow-dependent. Check the current dataset metadata, release notes, or published maintenance information for the exact area and version rather than assuming a universal schedule.
 
 ## Significance
 

@@ -35,11 +35,11 @@ tags:
 
 ## Short Answer
 
-The TDEI Portal is the web application for accounts, project groups, datasets, services, jobs, and feedback related to TDEI-hosted data. Start with account registration, then explore datasets and jobs as described in the user manual.
+The Transportation Data Exchange Initiative (TDEI) Portal is the web application for accounts, project groups, datasets, services, jobs, and feedback related to TDEI-hosted data. Start with account registration, then explore datasets and jobs as described in the user manual.
 
 ## Significance
 
-Many OS-CONNECT and workflow questions are actually portal navigation questions.
+Many OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) and workflow questions are actually portal navigation questions.
 
 ## What This Means
 
@@ -49,7 +49,7 @@ Portal access depends on the active project group and assigned role. The current
 
 - The Portal is not an anonymous upload endpoint for every data type; upload and management actions require an account and the applicable project-group permissions.
 - This overview does not provide exact, version-specific instructions for every screen. Use the current manual for click-by-click guidance.
-- Portal guidance is not a substitute for raw API documentation when the user means programmatic access.
+- Portal guidance is not a substitute for raw Application Programming Interface (API) documentation when the user means programmatic access.
 
 ## How To Use This
 

@@ -52,7 +52,7 @@ Patients, visitors, and staff may have time-sensitive access needs. Modeled rout
 
 ## What This Does Not Mean
 
-An AccessMap route is not a medical-access guarantee, facility audit, emergency instruction, or ADA determination. It may omit indoor, restricted, or temporary paths.
+An AccessMap route is not a medical-access guarantee, facility audit, emergency instruction, or Americans with Disabilities Act (ADA) determination. It may omit indoor, restricted, or temporary paths.
 
 ## How To Use This
 

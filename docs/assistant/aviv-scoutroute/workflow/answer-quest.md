@@ -42,7 +42,7 @@ Open a quest at the observed feature, answer each configured question, review th
 
 ## Significance
 
-Accurate field observations improve the quality of the project data collected through AVIV ScoutRoute.
+Accurate field observations improve the quality of the project data collected through Accessibility Verification, Improved Validation (AVIV) ScoutRoute.
 
 ## What This Means
 

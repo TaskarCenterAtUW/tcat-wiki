@@ -48,7 +48,7 @@ Review project-required, baseline graph, additional accessibility, and condition
 
 ## What This Does Not Mean
 
-Completeness measures presence in the dataset, not real-world prevalence, correctness, currency, field accuracy, ADA compliance, or whether every additional accessibility field is populated.
+Completeness measures presence in the dataset, not real-world prevalence, correctness, currency, field accuracy, Americans with Disabilities Act (ADA) compliance, or whether every additional accessibility field is populated.
 
 ## How To Use This
 

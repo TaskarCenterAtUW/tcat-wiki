@@ -46,11 +46,11 @@ tags:
 
 ## Short Answer
 
-Use the current TDEI Portal documentation for documented questions about accounts, project groups, datasets, jobs, releases, and downloads. For unresolved issues, use the most specific documented support path; if it does not resolve a TDEI support question, contact the TDEI help desk at [helpdesk@tdei.us](mailto:helpdesk@tdei.us) as the final fallback. Use Office Hours when the question is appropriate for collaborative discussion.
+Use the current Transportation Data Exchange Initiative (TDEI) Portal documentation for documented questions about accounts, project groups, datasets, jobs, releases, and downloads. For unresolved issues, use the most specific documented support path; if it does not resolve a TDEI support question, contact the TDEI help desk at [helpdesk@tdei.us](mailto:helpdesk@tdei.us) as the final fallback. Use Office Hours when the question is appropriate for collaborative discussion.
 
 ## Significance
 
-Clear routing helps partners distinguish portal support from OS-CONNECT data stewardship, product support, and local agency responsibilities.
+Clear routing helps partners distinguish portal support from OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) data stewardship, product support, and local agency responsibilities.
 
 ## What This Means
 

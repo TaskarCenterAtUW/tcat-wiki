@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-A project completeness standard identifies the fields required for a feature to count as complete for that project. It is not an ADA compliance standard.
+A project completeness standard identifies the fields required for a feature to count as complete for that project. It is not an Americans with Disabilities Act (ADA) compliance standard.
 
 ## Significance
 
@@ -46,7 +46,7 @@ It separates graph readiness from optional accessibility detail.
 
 A feature can meet the standard while additional reported fields remain absent.
 
-In the QA/QC report, required fields may be labeled **Required for OS Connect**. This label refers to the project's baseline for feature completeness, not every useful accessibility or local field. Additional fields can support accessibility analysis, QA/QC, or local interpretation without determining whether a feature meets the project standard.
+In the Quality Assurance and Quality Control (QA/QC) report, required fields may be labeled **Required for OS Connect**. This label refers to the project's baseline for feature completeness, not every useful accessibility or local field. Additional fields can support accessibility analysis, QA/QC, or local interpretation without determining whether a feature meets the project standard.
 
 ## What This Does Not Mean
 

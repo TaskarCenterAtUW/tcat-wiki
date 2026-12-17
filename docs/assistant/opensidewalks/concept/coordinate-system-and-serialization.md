@@ -42,11 +42,11 @@ OpenSidewalks uses WGS-84 longitude and latitude in decimal degrees for GeoJSON 
 
 ## Significance
 
-Consistent spatial representation supports exchange between GIS, graph, validation, and routing tools.
+Consistent spatial representation supports exchange between Geographic Information System (GIS), graph, validation, and routing tools.
 
 ## What This Means
 
-OpenSidewalks GeoJSON follows RFC 7946 and does not include a `crs` member. Source datasets in another coordinate system must be reprojected to WGS-84 before conversion. OpenSidewalks data can also be serialized into tabular, graph, and database formats supported by the schema ecosystem.
+OpenSidewalks GeoJSON follows Request for Comments (RFC) 7946 and does not include a `crs` member. Source datasets in another coordinate system must be reprojected to WGS-84 before conversion. OpenSidewalks data can also be serialized into tabular, graph, and database formats supported by the schema ecosystem.
 
 ## What This Does Not Mean
 
@@ -54,7 +54,7 @@ Coordinate order and reference system are not optional details. A file that cont
 
 ## How To Use This
 
-Confirm the source CRS, reproject when necessary, and verify that GeoJSON coordinates are `[longitude, latitude]` before validation.
+Confirm the source Coordinate Reference System (CRS), reproject when necessary, and verify that GeoJSON coordinates are `[longitude, latitude]` before validation.
 
 ## Example
 

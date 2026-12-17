@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-A TDEI dataset identifier is the value used to distinguish a dataset from other datasets in the portal and related workflows. It supports retrieval, lineage, citation, release comparison, and communication about the exact source being used.
+A Transportation Data Exchange Initiative (TDEI) dataset identifier is the value used to distinguish a dataset from other datasets in the portal and related workflows. It supports retrieval, lineage, citation, release comparison, and communication about the exact source being used.
 
 ## Significance
 
@@ -58,7 +58,7 @@ Copy the identifier from the exact portal record, preserve it in project notes a
 
 ## Example
 
-A planner records the TDEI dataset identifier and release before importing an OSW download so that a later analysis can be reproduced and compared.
+A planner records the TDEI dataset identifier and release before importing an OpenSidewalks (OSW) download so that a later analysis can be reproduced and compared.
 
 ## Assistant Guidance
 

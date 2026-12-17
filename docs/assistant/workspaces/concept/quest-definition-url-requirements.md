@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-The URL should point directly to the raw JSON quest-definition file, not to a repository page or HTML view.
+The URL should point directly to the raw JavaScript Object Notation (JSON) quest-definition file, not to a repository page or Hypertext Markup Language (HTML) view.
 
 ## Significance
 

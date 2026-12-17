@@ -53,7 +53,7 @@ Understanding limits helps users make responsible decisions and helps agencies i
 
 ## What This Does Not Mean
 
-The presence of a route does not prove accessibility, safety, ADA compliance, or current physical availability. No route does not prove that walking is impossible.
+The presence of a route does not prove accessibility, safety, Americans with Disabilities Act (ADA) compliance, or current physical availability. No route does not prove that walking is impossible.
 
 ## How To Use This
 

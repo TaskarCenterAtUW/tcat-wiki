@@ -45,7 +45,7 @@ The assistant knowledge base and linked product manuals on this public wiki are 
 
 ## Significance
 
-Prevents accidental indexing of sensitive material and sets expectations for what RAG pipelines may ingest.
+Prevents accidental indexing of sensitive material and sets expectations for what Retrieval-Augmented Generation (RAG) pipelines may ingest.
 
 ## What This Means
 

@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-Community-mapped sidewalk data can be considered for an agency workflow when its scope, provenance, mapping conventions, attributes, version, licensing, and review status are documented. The intended use and the agency's own requirements should determine the level of validation required; TCAT can provide the data and examples of possible uses but does not define an authoritative workflow for every agency.
+Community-mapped sidewalk data can be considered for an agency workflow when its scope, provenance, mapping conventions, attributes, version, licensing, and review status are documented. The intended use and the agency's own requirements should determine the level of validation required; Taskar Center for Accessible Technology (TCAT) can provide the data and examples of possible uses but does not define an authoritative workflow for every agency.
 
 ## Significance
 

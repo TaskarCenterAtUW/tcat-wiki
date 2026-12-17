@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-Agencies can use OS-CONNECT in planning when known errors are documented, bounded, and considered in the analysis. They should identify affected areas, validate important findings locally, and avoid presenting the output as complete or error-free.
+Agencies can use OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) in planning when known errors are documented, bounded, and considered in the analysis. They should identify affected areas, validate important findings locally, and avoid presenting the output as complete or error-free.
 
 ## Significance
 

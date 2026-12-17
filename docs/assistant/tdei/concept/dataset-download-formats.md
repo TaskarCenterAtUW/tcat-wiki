@@ -35,7 +35,7 @@ tags:
 
 ## Short Answer
 
-For applicable OpenSidewalks datasets, the download dialog may offer OSW and OSM formats. The available choices depend on the dataset and current portal configuration.
+For applicable OpenSidewalks datasets, the download dialog may offer OSW and OpenStreetMap (OSM) formats. The available choices depend on the dataset and current portal configuration.
 
 ## Significance
 
@@ -47,7 +47,7 @@ Choose the format from the dataset's download dialog and review the result in th
 
 ## What This Does Not Mean
 
-Choosing OSM or OSW does not change the source dataset in TDEI. It creates a downloaded representation.
+Choosing OSM or OSW does not change the source dataset in Transportation Data Exchange Initiative (TDEI). It creates a downloaded representation.
 
 ## How To Use This
 
@@ -55,7 +55,7 @@ Confirm the dataset type and intended consumer before downloading. Preserve the 
 
 ## Example
 
-A user downloads an OS-CONNECT dataset as OSW for schema-aware processing or as OSM for a compatible editing workflow.
+A user downloads an OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) dataset as OSW for schema-aware processing or as OSM for a compatible editing workflow.
 
 ## Assistant Guidance
 

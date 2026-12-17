@@ -41,7 +41,7 @@ tags:
 
 ## Short Answer
 
-Workspaces changeset review examines edits already committed to a workspace. AVIV ScoutRoute submissions use that same changeset review workflow; automatic flagging can mark contributor changesets for attention but does not delay submission. The separate Tasking-project **Review Required** setting gates task completion on validator review. Export to TDEI is a further, separate step.
+Workspaces changeset review examines edits already committed to a workspace. Accessibility Verification, Improved Validation (AVIV) ScoutRoute submissions use that same changeset review workflow; automatic flagging can mark contributor changesets for attention but does not delay submission. The separate Tasking-project **Review Required** setting gates task completion on validator review. Export to Transportation Data Exchange Initiative (TDEI) is a further, separate step.
 
 ## Significance
 

@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-Raw JSON links may be required when the consuming application needs to fetch and parse the imagery definition itself rather than receive a rendered webpage or an indirect link. The exact requirement depends on the current application and schema.
+Raw JavaScript Object Notation (JSON) links may be required when the consuming application needs to fetch and parse the imagery definition itself rather than receive a rendered webpage or an indirect link. The exact requirement depends on the current application and schema.
 
 ## Significance
 

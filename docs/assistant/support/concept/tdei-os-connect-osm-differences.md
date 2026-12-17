@@ -44,7 +44,7 @@ tags:
 
 ## Short Answer
 
-TDEI is role management and data exchange infrastructure, OpenSidewalks is a pedestrian-data schema and mapping effort, OpenStreetMap is a global collaborative geospatial database, and OS-CONNECT is a published connected pedestrian infrastructure dataset for Washington state.
+Transportation Data Exchange Initiative (TDEI) is role management and data exchange infrastructure, OpenSidewalks is a pedestrian-data schema and mapping effort, OpenStreetMap is a global collaborative geospatial database, and OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) is a published connected pedestrian infrastructure dataset for Washington state.
 
 ## Significance
 
@@ -56,7 +56,7 @@ OS-CONNECT may use OSM or other inputs, and its releases may be represented with
 
 ## What This Does Not Mean
 
-OS-CONNECT is not automatically the same as the live OSM database or an official accessibility or ADA certification.
+OS-CONNECT is not automatically the same as the live OSM database or an official accessibility or Americans with Disabilities Act (ADA) certification.
 
 ## How To Use This
 

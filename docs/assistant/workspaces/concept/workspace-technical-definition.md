@@ -45,7 +45,7 @@ tags:
 
 ## Short Answer
 
-A workspace is a web-based, controlled editing environment for a selected pedestrian or accessibility dataset. Technically, it combines a dataset copy, workspace identity and metadata, access controls, editing tools, and workflows for review and export. The API specification models workspace records and related workspace-scoped resources; it describes API contracts, not every user-interface behavior or permission.
+A workspace is a web-based, controlled editing environment for a selected pedestrian or accessibility dataset. Technically, it combines a dataset copy, workspace identity and metadata, access controls, editing tools, and workflows for review and export. The Application Programming Interface (API) specification models workspace records and related workspace-scoped resources; it describes API contracts, not every user-interface behavior or permission.
 
 ## Significance
 
@@ -58,13 +58,13 @@ The [Workspaces API reference](https://api.workspaces.sidewalks.washington.edu/d
 - Workspace operations for listing, creating (including from a file), retrieving, updating, deleting, checking names, and retrieving a bounding box.
 - Workspace-scoped team and member-role operations, imagery settings, long-quest settings, and job records.
 - Tasking projects, areas of interest, project roles, tasks, task locks and submissions, feedback, and project or task audit events. See [Tasking projects and tasks](tasking-projects-and-tasks.md).
-- Changeset augmented-diff and resolution operations, plus OSM capability-document paths. See [OSM API emulation](osm-api-emulation.md).
+- Changeset augmented-diff and resolution operations, plus OpenStreetMap (OSM) capability-document paths. See [OSM API emulation](osm-api-emulation.md).
 
 Use documented interfaces and APIs for workspace settings. Follow the [workspace export workflow](../workflow/export-workspace-to-tdei.md) for downstream release; this API specification does not list a dedicated export or publish endpoint.
 
 ## What This Does Not Mean
 
-A workspace is not automatically a public dataset, a GIS replacement, or a synchronized source database. The API specification does not define every role permission, UI availability, or publication outcome.
+A workspace is not automatically a public dataset, a Geographic Information System (GIS) replacement, or a synchronized source database. The API specification does not define every role permission, User Interface (UI) availability, or publication outcome.
 
 ## How To Use This
 

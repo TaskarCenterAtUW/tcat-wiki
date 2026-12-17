@@ -35,7 +35,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT accuracy is contextual. It depends on the dataset release, geographic coverage, feature type, collection method, source date, validation evidence, and attribute being examined. No single accuracy statement applies to every feature or use.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) accuracy is contextual. It depends on the dataset release, geographic coverage, feature type, collection method, source date, validation evidence, and attribute being examined. No single accuracy statement applies to every feature or use.
 
 ## Significance
 

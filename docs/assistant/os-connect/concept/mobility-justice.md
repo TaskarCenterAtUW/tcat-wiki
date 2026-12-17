@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT can support mobility justice by making pedestrian conditions, access gaps, and community-identified barriers more visible for discussion, validation, and action by responsible organizations. The dataset is a tool for accountability, not justice by itself.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) can support mobility justice by making pedestrian conditions, access gaps, and community-identified barriers more visible for discussion, validation, and action by responsible organizations. The dataset is a tool for accountability, not justice by itself.
 
 ## Significance
 

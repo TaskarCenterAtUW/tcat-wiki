@@ -57,7 +57,7 @@ Designing a conditional follow-up quest is a sequence of decisions, not a single
 
 ## What This Does Not Mean
 
-Adding a conditional follow-up quest does not by itself solve role or time-allocation problems, and it is not a substitute for clear question wording. A `quest_answer_dependency` array does not offer a choice between its conditions: if any one condition in the array fails, the follow-up stays hidden, regardless of whether the other conditions match. A conditional design is also not verified until it has been tested on the target app, because the Creator's JSON Preview does not exercise the app's own rendering and evaluation logic.
+Adding a conditional follow-up quest does not by itself solve role or time-allocation problems, and it is not a substitute for clear question wording. A `quest_answer_dependency` array does not offer a choice between its conditions: if any one condition in the array fails, the follow-up stays hidden, regardless of whether the other conditions match. A conditional design is also not verified until it has been tested on the target app, because the Creator's JavaScript Object Notation (JSON) Preview does not exercise the app's own rendering and evaluation logic.
 
 ## How To Use This
 

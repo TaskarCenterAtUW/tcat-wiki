@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-Agencies can offer sidewalk, curb-ramp, or related pedestrian data for consideration in an OS-CONNECT workflow. The data must be reviewed for scope, provenance, format, quality, and compatibility before it is treated as part of a released dataset.
+Agencies can offer sidewalk, curb-ramp, or related pedestrian data for consideration in an OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) workflow. The data must be reviewed for scope, provenance, format, quality, and compatibility before it is treated as part of a released dataset.
 
 ## Significance
 
@@ -48,7 +48,7 @@ Agency data can add local detail or help identify gaps in a broader inventory. A
 ## What This Means
 
 - Describe the source, geographic coverage, date, licensing, schema, and intended use.
-- Ask the current OS-CONNECT or TDEI steward how to submit the data.
+- Ask the current OS-CONNECT or Transportation Data Exchange Initiative (TDEI) steward how to submit the data.
 - Expect review, validation, reconciliation, and release decisions before public use.
 
 ## What This Does Not Mean

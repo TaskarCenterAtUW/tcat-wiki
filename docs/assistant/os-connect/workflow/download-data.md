@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-Use the selected dataset's boundary popup to open the TDEI Portal download page. The viewer manual also says **About this Viewer** provides download instructions.
+Use the selected dataset's boundary popup to open the Transportation Data Exchange Initiative (TDEI) Portal download page. The viewer manual also says **About this Viewer** provides download instructions.
 
 ## Significance
 

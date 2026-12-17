@@ -58,7 +58,7 @@ Record the reference source, confirm that it is displayed as an overlay, and avo
 
 ## Example
 
-A city sidewalk GeoJSON is loaded over an OS-CONNECT workspace to inspect differences.
+A city sidewalk GeoJSON is loaded over an OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) workspace to inspect differences.
 
 ## Assistant Guidance
 

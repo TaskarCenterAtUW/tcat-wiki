@@ -52,7 +52,7 @@ Confirm the feature and schema, change only supported geometry or fields, preser
 
 ## What This Does Not Mean
 
-An edit type is not a guarantee that the resulting feature is correct, accessible, or publishable. Workspaces edits do not automatically update TDEI, OpenStreetMap, or downstream products.
+An edit type is not a guarantee that the resulting feature is correct, accessible, or publishable. Workspaces edits do not automatically update Transportation Data Exchange Initiative (TDEI), OpenStreetMap, or downstream products.
 
 ## How To Use This
 

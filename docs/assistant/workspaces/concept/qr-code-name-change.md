@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-No. Changing the name of an existing TDEI Portal referral code does not change the referral code itself. The invite URL and QR code remain usable, so existing links and printed QR codes continue to work.
+No. Changing the name of an existing Transportation Data Exchange Initiative (TDEI) Portal referral code does not change the referral code itself. The invite URL and QR code remain usable, so existing links and printed QR codes continue to work.
 
 ## Significance
 

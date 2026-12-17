@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT does not define a dedicated sidewalk-to-street-name tag. In OpenStreetMap, use the current project or community guidance; `street:name` is increasingly used for the associated street, while `is_sidepath:of:name` remains in use. Keep the sidewalk as its own pedestrian geometry and verify the convention for the intended schema or consumer before editing.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) does not define a dedicated sidewalk-to-street-name tag. In OpenStreetMap, use the current project or community guidance; `street:name` is increasingly used for the associated street, while `is_sidepath:of:name` remains in use. Keep the sidewalk as its own pedestrian geometry and verify the convention for the intended schema or consumer before editing.
 
 ## Significance
 

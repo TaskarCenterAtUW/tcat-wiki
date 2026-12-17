@@ -37,7 +37,7 @@ tags:
 
 ## Short Answer
 
-Attend a weekly TCAT Office Hours meeting and make the request to set up AccessMap support for your region. Be prepared to identify a decent-quality pedestrian network data source for the location, either from OpenStreetMap (OSM) or in a local data portal dataset.
+Attend a weekly Taskar Center for Accessible Technology (TCAT) Office Hours meeting and make the request to set up AccessMap support for your region. Be prepared to identify a decent-quality pedestrian network data source for the location, either from OpenStreetMap (OSM) or in a local data portal dataset.
 
 ## Significance
 

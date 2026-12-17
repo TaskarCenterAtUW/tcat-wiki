@@ -41,7 +41,7 @@ tags:
 
 ## Short Answer
 
-OpenSidewalks validation is available through the `python-osw-validation` library and an OSW validation job in the TDEI Portal, according to the current documentation.
+OpenSidewalks validation is available through the `python-osw-validation` library and an OSW validation job in the Transportation Data Exchange Initiative (TDEI) Portal, according to the current documentation.
 
 ## Significance
 

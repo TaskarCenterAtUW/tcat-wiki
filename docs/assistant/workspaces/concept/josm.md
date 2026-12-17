@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-JOSM, the Java OpenStreetMap Editor, is a desktop editor used for detailed OpenStreetMap work and supported Workspaces workflows where the connection, permissions, and data format are configured appropriately.
+Java OpenStreetMap Editor (JOSM), the Java OpenStreetMap Editor, is a desktop editor used for detailed OpenStreetMap work and supported Workspaces workflows where the connection, permissions, and data format are configured appropriately.
 
 ## Significance
 
@@ -52,7 +52,7 @@ Check the current Workspaces connection instructions, editor version, authentica
 
 ## What This Does Not Mean
 
-JOSM edits are not automatically published to OpenStreetMap, TDEI, or OS-CONNECT in every workflow. Editor validation does not replace local or field evidence.
+JOSM edits are not automatically published to OpenStreetMap, Transportation Data Exchange Initiative (TDEI), or OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) in every workflow. Editor validation does not replace local or field evidence.
 
 ## How To Use This
 
@@ -60,7 +60,7 @@ Use JOSM for supported tasks, preserve source and changeset context, validate ed
 
 ## Example
 
-A GIS contributor uses JOSM for detailed geometry work in a configured workspace, records the source, and submits the changes for review before export.
+A Geographic Information System (GIS) contributor uses JOSM for detailed geometry work in a configured workspace, records the source, and submits the changes for review before export.
 
 ## Assistant Guidance
 

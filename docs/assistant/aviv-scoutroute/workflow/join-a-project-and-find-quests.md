@@ -43,7 +43,7 @@ tags:
 
 ## Short Answer
 
-AVIV ScoutRoute shows available quests through project-group membership and app-enabled workspaces. Downloading the app alone may not provide a local project to survey.
+Accessibility Verification, Improved Validation (AVIV) ScoutRoute shows available quests through project-group membership and app-enabled workspaces. Downloading the app alone may not provide a local project to survey.
 
 ## Significance
 
@@ -51,7 +51,7 @@ New contributors need both an account path and an available workspace. Without t
 
 ## What This Means
 
-Register or sign in to TDEI, join the specified project group, then open AVIV ScoutRoute and select an available app-enabled workspace. A referral link or QR code can add a new account to the appropriate project group. On Android, location must be enabled for the app to fetch nearby workspaces. In the workspace list, use **Filter by Project Group** and the search control to find an available workspace.
+Register or sign in to Transportation Data Exchange Initiative (TDEI), join the specified project group, then open AVIV ScoutRoute and select an available app-enabled workspace. A referral link or QR code can add a new account to the appropriate project group. On Android, location must be enabled for the app to fetch nearby workspaces. In the workspace list, use **Filter by Project Group** and the search control to find an available workspace.
 
 ## What This Does Not Mean
 

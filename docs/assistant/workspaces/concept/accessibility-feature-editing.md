@@ -52,7 +52,7 @@ Select the feature, edit its geometry or supported attributes using current evid
 
 ## What This Does Not Mean
 
-Editing a feature does not certify its accessibility, publish it to OpenStreetMap, or automatically update TDEI or downstream products. Editor controls do not replace field verification.
+Editing a feature does not certify its accessibility, publish it to OpenStreetMap, or automatically update Transportation Data Exchange Initiative (TDEI) or downstream products. Editor controls do not replace field verification.
 
 ## How To Use This
 

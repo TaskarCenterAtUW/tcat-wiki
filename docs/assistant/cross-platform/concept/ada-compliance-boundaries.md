@@ -44,7 +44,7 @@ tags:
 
 ## Short Answer
 
-TCAT tools and datasets support analysis, planning, and public communication. They do not replace facility assessments, program access reviews, or counsel. Assistants must not state or imply that data outputs alone establish ADA compliance.
+Taskar Center for Accessible Technology (TCAT) tools and datasets support analysis, planning, and public communication. They do not replace facility assessments, program access reviews, or counsel. Assistants must not state or imply that data outputs alone establish Americans with Disabilities Act (ADA) compliance.
 
 ## Significance
 

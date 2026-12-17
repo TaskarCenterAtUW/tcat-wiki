@@ -42,7 +42,7 @@ tags:
 
 ## Short Answer
 
-Rapid 2 and Rapid 3 are two versions of the Rapid editor that Workspaces embeds. For OpenSidewalks (OSW) workspaces, Workspaces opens Rapid 3 by default and keeps Rapid 2 available as a legacy choice. GTFS-Pathways workspaces open in Rapid 3 with GTFS Pathways presets, and flex workspaces open in the separate Pathways editor; neither offers a version choice.
+Rapid 2 and Rapid 3 are two versions of the Rapid editor that Workspaces embeds. For OpenSidewalks (OSW) workspaces, Workspaces opens Rapid 3 by default and keeps Rapid 2 available as a legacy choice. General Transit Feed Specification, Pathways Extension (GTFS-Pathways) workspaces open in Rapid 3 with General Transit Feed Specification (GTFS) Pathways presets, and flex workspaces open in the separate Pathways editor; neither offers a version choice.
 
 ## Significance
 
@@ -52,11 +52,11 @@ Version distinctions matter when following instructions, comparing screenshots, 
 
 For an OSW workspace, the editor buttons in Workspaces (for example **Rapid Editor** on the Dashboard, **Edit Here** in Review, and **Map a Task** or **Validate Task** in a Tasking project) open Rapid 3. Their menus list **Rapid 3 (default)** first and **Rapid 2 (legacy)** second, so a user can still open the same workspace or task in Rapid 2.
 
-For a GTFS-Pathways workspace, Rapid 3 loads GTFS Pathways presets in place of the OSM presets and shows a level panel beside the editor. Where Rapid 3 is not available, Workspaces falls back to the Pathways editor.
+For a GTFS-Pathways workspace, Rapid 3 loads GTFS Pathways presets in place of the OpenStreetMap (OSM) presets and shows a level panel beside the editor. Where Rapid 3 is not available, Workspaces falls back to the Pathways editor.
 
 ## What This Does Not Mean
 
-A feature documented for one Rapid version is not automatically available in the other, and neither version validates on-the-ground accessibility or publishes edits to TDEI, OS-CONNECT, or OpenStreetMap. Rapid 2 being listed as legacy does not mean it has been removed from Workspaces.
+A feature documented for one Rapid version is not automatically available in the other, and neither version validates on-the-ground accessibility or publishes edits to Transportation Data Exchange Initiative (TDEI), OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT), or OpenStreetMap. Rapid 2 being listed as legacy does not mean it has been removed from Workspaces.
 
 ## How To Use This
 

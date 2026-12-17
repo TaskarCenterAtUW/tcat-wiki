@@ -37,7 +37,7 @@ tags:
 
 ## Short Answer
 
-The IXN quality metric indicates how many usable crossing movements an intersection's mapped network supports.
+The Intersection (IXN) quality metric indicates how many usable crossing movements an intersection's mapped network supports.
 
 ## Significance
 

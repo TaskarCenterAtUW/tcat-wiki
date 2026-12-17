@@ -38,11 +38,11 @@ tags:
 
 ## Short Answer
 
-The coordinate system for an OS-CONNECT dataset depends on the specific release and format. Check the dataset metadata or export documentation rather than assuming that every download uses the same coordinate reference system.
+The coordinate system for an OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) dataset depends on the specific release and format. Check the dataset metadata or export documentation rather than assuming that every download uses the same coordinate reference system.
 
 ## Significance
 
-Correct coordinate interpretation is necessary for display, spatial joins, measurements, and conversion between GIS formats. A mismatch can make valid features appear displaced or produce incorrect distances and areas.
+Correct coordinate interpretation is necessary for display, spatial joins, measurements, and conversion between Geographic Information System (GIS) formats. A mismatch can make valid features appear displaced or produce incorrect distances and areas.
 
 ## What This Means
 

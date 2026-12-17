@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-Planners should validate OS-CONNECT data against the exact release, source metadata, local authoritative records, imagery, field observations, and community knowledge that fit the intended decision.
+Planners should validate OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) data against the exact release, source metadata, local authoritative records, imagery, field observations, and community knowledge that fit the intended decision.
 
 ## Significance
 

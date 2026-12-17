@@ -38,7 +38,7 @@ Yes. Public repositories are available for both the [AVIV ScoutRoute Android app
 
 ## Significance
 
-These repositories provide public code for different AVIV ScoutRoute app code.
+These repositories provide public code for different Accessibility Verification, Improved Validation (AVIV) ScoutRoute app code.
 
 ## What This Means
 

@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT can improve accessibility indirectly by helping people and organizations see, analyze, validate, and prioritize information about pedestrian infrastructure. The data do not improve a physical condition until an appropriate organization uses verified findings to make a change.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) can improve accessibility indirectly by helping people and organizations see, analyze, validate, and prioritize information about pedestrian infrastructure. The data do not improve a physical condition until an appropriate organization uses verified findings to make a change.
 
 ## Significance
 

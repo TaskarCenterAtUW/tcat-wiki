@@ -46,7 +46,7 @@ A national system would need to remain useful across different laws, agencies, e
 
 ## What This Means
 
-Plan for shared definitions and APIs, source and lineage records, uncertainty, rural and urban coverage, updates and temporary conditions, community participation, quality measurement, governance, funding, and user support.
+Plan for shared definitions and Application Programming Interfaces (APIs), source and lineage records, uncertainty, rural and urban coverage, updates and temporary conditions, community participation, quality measurement, governance, funding, and user support.
 
 ## What This Does Not Mean
 

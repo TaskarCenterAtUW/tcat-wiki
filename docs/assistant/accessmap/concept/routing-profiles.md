@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-AccessMap routing profiles represent different accessibility considerations for route calculation. The current documented profiles include Manual wheelchair, Powered wheelchair, Support cane, BLV, and Custom. Names and settings remain version-sensitive, so users should consult the current AccessMap documentation before relying on a specific option.
+AccessMap routing profiles represent different accessibility considerations for route calculation. The current documented profiles include Manual wheelchair, Powered wheelchair, Support cane, Blind and Low-Vision (BLV), and Custom. Names and settings remain version-sensitive, so users should consult the current AccessMap documentation before relying on a specific option.
 
 ## Significance
 

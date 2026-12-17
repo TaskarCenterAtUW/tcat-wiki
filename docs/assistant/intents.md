@@ -70,13 +70,13 @@ This section catalogs named retrieval intents — patterns of user queries that 
 
 ## Significance
 
-Support staff ask operational questions in the moment and may phrase similar questions in many different ways. Intents bundle the right question pages (ecosystem, downloads, corrections, GTFS Pathways, OSM tagging, Mappy Hours) for grounded replies.
+Support staff ask operational questions in the moment and may phrase similar questions in many different ways. Intents bundle the right question pages (ecosystem, downloads, corrections, General Transit Feed Specification (GTFS) Pathways, OpenStreetMap (OSM) tagging, Mappy Hours) for grounded replies.
 
 ## Intent catalog
 
 ### `explain-ecosystem`
 
-**Example query:** A partner is confused about TDEI, OS-CONNECT, OpenSidewalks, and OSM. Give a short explanation of how they relate.
+**Example query:** A partner is confused about Transportation Data Exchange Initiative (TDEI), OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT), OpenSidewalks, and OSM. Give a short explanation of how they relate.
 
 **Retrieve these pages:**
 
@@ -247,7 +247,7 @@ Support staff ask operational questions in the moment and may phrase similar que
 
 ### `support-event-accessibility`
 
-**Example query:** How can OS-CONNECT support FIFA or major-event accessibility planning?
+**Example query:** How can OS-CONNECT support Fédération Internationale de Football Association (FIFA) or major-event accessibility planning?
 
 **Retrieve these pages:**
 
@@ -263,7 +263,7 @@ Support staff ask operational questions in the moment and may phrase similar que
 
 ### `explain-community-mapping-pathways`
 
-**Example query:** A local mapping group wants to restart sidewalk mapping. What support can TCAT offer?
+**Example query:** A local mapping group wants to restart sidewalk mapping. What support can Taskar Center for Accessible Technology (TCAT) offer?
 
 **Retrieve these pages:**
 
@@ -279,7 +279,7 @@ Support staff ask operational questions in the moment and may phrase similar que
 
 ### `explain-workspaces-api`
 
-**Example query:** Which Workspaces API endpoints create a workspace, manage teams and roles, or work with Tasking projects and tasks?
+**Example query:** Which Workspaces Application Programming Interface (API) endpoints create a workspace, manage teams and roles, or work with Tasking projects and tasks?
 
 **Retrieve these pages:**
 

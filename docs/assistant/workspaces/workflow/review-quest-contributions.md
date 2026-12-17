@@ -6,6 +6,7 @@ doc_type: workflow
 questions:
     - How do I review AVIV ScoutRoute contributions in Workspaces?
     - What does it mean for AVIV ScoutRoute to be configured for review?
+    - How do I mark AVIV ScoutRoute quest answers that need review as reviewed in Workspaces?
 audiences:
     - jurisdiction
     - planner
@@ -40,7 +41,7 @@ tags:
 
 ## Short Answer
 
-AVIV ScoutRoute answers are committed to the workspace through changesets when submitted. If **Auto-flag contributor changesets for review** is enabled in **Workspace Settings → General**, contributor changesets are flagged in the review queue; this flag does not delay submission.
+Accessibility Verification, Improved Validation (AVIV) ScoutRoute answers are committed to the workspace through changesets when submitted. If **Auto-flag contributor changesets for review** is enabled in **Workspace Settings → General**, contributor changesets are flagged in the review queue; this flag does not delay submission.
 
 ## Significance
 

@@ -35,7 +35,7 @@ tags:
 
 ## Short Answer
 
-The repository identifies WayKeeper as a TCAT assistant-knowledge-base topic, but it does not currently provide authoritative product material sufficient to define WayKeeper's purpose, capabilities, supported users, or release status. A complete concept definition requires primary product evidence.
+The repository identifies WayKeeper as a Taskar Center for Accessible Technology (TCAT) assistant-knowledge-base topic, but it does not currently provide authoritative product material sufficient to define WayKeeper's purpose, capabilities, supported users, or release status. A complete concept definition requires primary product evidence.
 
 ## Significance
 

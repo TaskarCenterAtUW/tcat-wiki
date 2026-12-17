@@ -42,7 +42,7 @@ tags:
 
 ## Short Answer
 
-TDEI lists dataset types as OSW, Flex (GTFS-Flex), and Pathways (GTFS-Pathways); the Workspaces creation API's `WorkspaceCreate` schema lists `osw`, `pathways`, and `flex`. The current Workspaces manual documents OpenSidewalks and GTFS Pathways for blank and file-based creation; it does not document Flex for those methods.
+Transportation Data Exchange Initiative (TDEI) lists dataset types as OpenSidewalks (OSW), Flex (General Transit Feed Specification, Flex Extension, or GTFS-Flex), and Pathways (General Transit Feed Specification, Pathways Extension, or GTFS-Pathways); the `WorkspaceCreate` schema of the Workspaces creation Application Programming Interface (API) lists `osw`, `pathways`, and `flex`. The current Workspaces manual documents OpenSidewalks and GTFS Pathways for blank and file-based creation; it does not document Flex for those methods.
 
 ## Significance
 
@@ -50,7 +50,7 @@ The source type and creation method determine what data can be loaded and what l
 
 ## What This Means
 
-For a TDEI import, choose from the datasets available in the current **Create From TDEI** form and verify the displayed type. For blank creation or file upload, use only the types documented for that form: OpenSidewalks and GTFS Pathways in the current manual. The API's type values do not establish that every type is supported by every UI creation method.
+For a TDEI import, choose from the datasets available in the current **Create From TDEI** form and verify the displayed type. For blank creation or file upload, use only the types documented for that form: OpenSidewalks and GTFS Pathways in the current manual. The API's type values do not establish that every type is supported by every User Interface (UI) creation method.
 
 ## What This Does Not Mean
 

@@ -75,7 +75,7 @@ This means: `Visible only if: (Q101 == "value_a" OR Q101 == "value_b") AND (Q102
 
 ## Assistant Guidance
 
-Distinguish the two levels of combination clearly: OR only applies to multiple values within one condition's `required_value`; AND applies between separate conditions in a `quest_answer_dependency` array. Do not describe an array of conditions as offering an "either/or" choice between conditions. Point to the [Quests user manual](../../../aviv-scoutroute/quests/creator/user-manual/quests.md) for the Quest Definition Creator UI steps that produce this JSON.
+Distinguish the two levels of combination clearly: OR only applies to multiple values within one condition's `required_value`; AND applies between separate conditions in a `quest_answer_dependency` array. Do not describe an array of conditions as offering an "either/or" choice between conditions. Point to the [Quests user manual](../../../aviv-scoutroute/quests/creator/user-manual/quests.md) for the Quest Definition Creator User Interface (UI) steps that produce this JavaScript Object Notation (JSON).
 
 ## Related Concepts
 

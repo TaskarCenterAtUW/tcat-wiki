@@ -42,7 +42,7 @@ tags:
 
 ## Short Answer
 
-A TDEI project group is an organizational unit that associates people and datasets with project work. A workspace is created within a project group; the Workspaces Dashboard lets a user select a group and shows the workspaces associated with that group.
+A Transportation Data Exchange Initiative (TDEI) project group is an organizational unit that associates people and datasets with project work. A workspace is created within a project group; the Workspaces Dashboard lets a user select a group and shows the workspaces associated with that group.
 
 ## Significance
 

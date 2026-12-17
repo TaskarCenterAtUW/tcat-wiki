@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-Use SliceOSM to download a selected area, convert the OSM PBF through a TDEI conversion job, then create a workspace from the resulting OSW file.
+Use SliceOSM to download a selected area, convert the OpenStreetMap (OSM) Protocolbuffer Binary Format (PBF) through a Transportation Data Exchange Initiative (TDEI) conversion job, then create a workspace from the resulting OpenSidewalks (OSW) file.
 
 ## Significance
 

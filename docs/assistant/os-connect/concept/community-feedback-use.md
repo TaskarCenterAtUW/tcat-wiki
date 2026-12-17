@@ -50,7 +50,7 @@ Collect location-specific observations, protect privacy, classify reports consis
 
 ## What This Does Not Mean
 
-Feedback does not automatically establish a fact, represent every resident, or require a particular project. Recording feedback does not by itself update OS-CONNECT or satisfy legal engagement requirements.
+Feedback does not automatically establish a fact, represent every resident, or require a particular project. Recording feedback does not by itself update OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) or satisfy legal engagement requirements.
 
 ## How To Use This
 

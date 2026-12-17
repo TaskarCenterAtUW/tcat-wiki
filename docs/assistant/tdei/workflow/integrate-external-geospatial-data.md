@@ -47,7 +47,7 @@ tags:
 
 ## Short Answer
 
-A typical integration workflow is to prepare the partner data in a supported geospatial format, identify the OpenSidewalks edges and nodes when applicable, validate and upload the result to TDEI, run the required TDEI processing job, and inspect the output before using or releasing it.
+A typical integration workflow is to prepare the partner data in a supported geospatial format, identify the OpenSidewalks edges and nodes when applicable, validate and upload the result to Transportation Data Exchange Initiative (TDEI), run the required TDEI processing job, and inspect the output before using or releasing it.
 
 The exact job names, fields, permissions, and interface may change. Use the current TDEI manual and dataset requirements for operational instructions. The current Portal upload tutorial verifies an OSW upload job as **Completed** before treating the uploaded dataset as ready.
 
@@ -62,7 +62,7 @@ This workflow gives a jurisdiction a controlled path from an existing geodatabas
 3. Preserve partner-specific fields with the `ext:` convention where appropriate, then validate the complete dataset.
 4. Upload the prepared dataset to TDEI with the required account and project-group permissions. The Portal Members guide identifies the `osw_data_generator` role as able to publish OSW datasets for a project group; confirm the current role requirement for the specific operation.
 5. Create the applicable TDEI job, such as a union or join, using the relevant dataset identifiers.
-6. Review, download, and inspect the job output in suitable GIS tooling before further processing.
+6. Review, download, and inspect the job output in suitable Geographic Information System (GIS) tooling before further processing.
 7. Re-upload a reviewed output or open it in Workspaces when collaborative editing is needed.
 8. Treat publication as a separate review and release decision.
 

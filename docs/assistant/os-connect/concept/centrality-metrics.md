@@ -56,7 +56,7 @@ Centrality is not a direct measure of observed trips, preference, condition, saf
 
 ## How To Use This
 
-Review maps, histograms, geometry, attributes, and local knowledge together. Use high betweenness to investigate potential critical links and unusual distributions to prioritize QA.
+Review maps, histograms, geometry, attributes, and local knowledge together. Use high betweenness to investigate potential critical links and unusual distributions to prioritize Quality Assurance (QA).
 
 ## Example
 

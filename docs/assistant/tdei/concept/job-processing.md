@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-TDEI jobs submit dataset operations such as validation, conversion, filtering, spatial joins, unions, and quality calculations for asynchronous processing.
+Transportation Data Exchange Initiative (TDEI) jobs submit dataset operations such as validation, conversion, filtering, spatial joins, unions, and quality calculations for asynchronous processing.
 
 ## Significance
 
@@ -58,7 +58,7 @@ Record the job type, dataset IDs, input files, job ID, status, and result. Use t
 
 ## Example
 
-A producer creates an OSW validation job, records its job ID, waits for completion, and downloads the result or error details.
+A producer creates an OpenSidewalks (OSW) validation job, records its job ID, waits for completion, and downloads the result or error details.
 
 ## Assistant Guidance
 

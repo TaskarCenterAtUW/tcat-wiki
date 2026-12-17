@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-Other states can consider lessons from OS-CONNECT such as using shared pedestrian-data structures, documenting provenance and uncertainty, combining automated collection with human and community validation, and planning stewardship beyond initial data collection. Each state must adapt the approach to its laws, agencies, data, and communities.
+Other states can consider lessons from OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) such as using shared pedestrian-data structures, documenting provenance and uncertainty, combining automated collection with human and community validation, and planning stewardship beyond initial data collection. Each state must adapt the approach to its laws, agencies, data, and communities.
 
 ## Significance
 

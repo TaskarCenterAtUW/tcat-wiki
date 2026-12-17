@@ -63,7 +63,7 @@ An intersection connected to several well-connected intersections can have a hig
 
 ## Assistant Guidance
 
-Explain higher values as stronger connection to important parts of the modeled network. Do not describe the metric as a count of direction choices, a measure of observed trips, or proof that a location should receive priority. Cite the relevant QA/QC Report when answering from this page.
+Explain higher values as stronger connection to important parts of the modeled network. Do not describe the metric as a count of direction choices, a measure of observed trips, or proof that a location should receive priority. Cite the relevant Quality Assurance and Quality Control (QA/QC) Report when answering from this page.
 
 ## Related Concepts
 

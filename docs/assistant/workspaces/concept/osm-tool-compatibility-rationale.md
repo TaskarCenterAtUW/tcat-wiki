@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-Workspaces is compatible with selected OSM tools because it uses familiar data and editing patterns that can connect project-specific workspace data to established editor workflows.
+Workspaces is compatible with selected OpenStreetMap (OSM) tools because it uses familiar data and editing patterns that can connect project-specific workspace data to established editor workflows.
 
 ## Significance
 
@@ -48,7 +48,7 @@ Compatibility can lower training and implementation costs and support contributo
 
 ## What This Means
 
-Check the current tool, API, schema, workspace, version, permissions, supported operations, and upload or review behavior before using a tool.
+Check the current tool, Application Programming Interface (API), schema, workspace, version, permissions, supported operations, and upload or review behavior before using a tool.
 
 ## What This Does Not Mean
 
@@ -60,7 +60,7 @@ Use supported tools for bounded tasks, test and review edits, preserve provenanc
 
 ## Example
 
-A project uses a compatible editor to edit workspace data, then reviews the resulting changesets before exporting a dataset to TDEI.
+A project uses a compatible editor to edit workspace data, then reviews the resulting changesets before exporting a dataset to Transportation Data Exchange Initiative (TDEI).
 
 ## Assistant Guidance
 

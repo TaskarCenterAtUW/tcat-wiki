@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-During export, reviewed workspace data are prepared and transferred or made available through the documented TDEI workflow. The process may include validation, job processing, creation of a dataset or release, and status or error reporting.
+During export, reviewed workspace data are prepared and transferred or made available through the documented Transportation Data Exchange Initiative (TDEI) workflow. The process may include validation, job processing, creation of a dataset or release, and status or error reporting.
 
 ## Significance
 

@@ -38,7 +38,7 @@ Yes. The upstream [Rapid editor](https://github.com/meta/Rapid) and [Workspaces 
 
 ## Significance
 
-The public repositories let developers inspect Rapid and the TCAT Workspaces integration separately.
+The public repositories let developers inspect Rapid and the Taskar Center for Accessible Technology (TCAT) Workspaces integration separately.
 
 ## What This Means
 

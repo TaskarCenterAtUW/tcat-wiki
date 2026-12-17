@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-The OSW Validate job checks an attached OSW dataset against the applicable validation rules. The documented upload format is `.zip`.
+The OpenSidewalks (OSW) Validate job checks an attached OSW dataset against the applicable validation rules. The documented upload format is `.zip`.
 
 ## Significance
 

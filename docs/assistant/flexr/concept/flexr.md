@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-FleXR is a TCAT research project that lets people use their own custom input systems — instead of standard head-mounted displays and hand controllers — to access Extended Reality (XR) applications. It is built as a plugin for A-Frame, a WebXR framework, so it can be added to new and existing XR applications.
+FleXR is a Taskar Center for Accessible Technology (TCAT) research project that lets people use their own custom input systems — instead of standard head-mounted displays and hand controllers — to access Extended Reality (XR) applications. It is built as a plugin for A-Frame, a WebXR framework, so it can be added to new and existing XR applications.
 
 ## Significance
 

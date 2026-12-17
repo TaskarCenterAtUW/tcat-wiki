@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-A TDEI service belongs to a project group and identifies a data service type such as OSW, Flex, or Pathways. Points of Contact can create, edit, or deactivate services.
+A Transportation Data Exchange Initiative (TDEI) service belongs to a project group and identifies a data service type such as OpenSidewalks (OSW), Flex, or Pathways. Points of Contact can create, edit, or deactivate services.
 
 ## Significance
 

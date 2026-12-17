@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-Private OSM describes the OpenStreetMap-like editing model used by Workspaces for a controlled dataset. It supports familiar OSM-compatible tools and concepts without making the workspace a public OpenStreetMap database.
+Private OpenStreetMap (OSM) describes the OpenStreetMap-like editing model used by Workspaces for a controlled dataset. It supports familiar OSM-compatible tools and concepts without making the workspace a public OpenStreetMap database.
 
 ## Significance
 

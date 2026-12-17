@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-Select the correct TDEI project group and released dataset, choose Open in Workspaces, verify the source version and target group, name the copy, and create it.
+Select the correct Transportation Data Exchange Initiative (TDEI) project group and released dataset, choose Open in Workspaces, verify the source version and target group, name the copy, and create it.
 
 ## Significance
 
@@ -56,7 +56,7 @@ Confirm dataset name, scope, version, project group, and intended publication pa
 
 ## Example
 
-A team opens the latest Olympia City dataset as a test workspace in its WSDOT project group.
+A team opens the latest Olympia City dataset as a test workspace in its Washington State Department of Transportation (WSDOT) project group.
 
 ## Assistant Guidance
 

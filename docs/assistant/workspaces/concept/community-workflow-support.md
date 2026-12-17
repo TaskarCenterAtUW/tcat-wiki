@@ -52,7 +52,7 @@ Define the project area, access roles, data source, task instructions, supported
 
 ## What This Does Not Mean
 
-A community workflow does not guarantee access for every participant, correctness of every contribution, or automatic publication to TDEI or OpenStreetMap.
+A community workflow does not guarantee access for every participant, correctness of every contribution, or automatic publication to Transportation Data Exchange Initiative (TDEI) or OpenStreetMap.
 
 ## How To Use This
 

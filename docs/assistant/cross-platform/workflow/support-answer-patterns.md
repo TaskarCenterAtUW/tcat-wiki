@@ -47,7 +47,7 @@ Five reusable response structures for helpline and Question Board replies. Pair 
 
 ## Significance
 
-Operational questions need consistent tone, explicit uncertainty, and clear next steps. Patterns reduce over-promising and help RAG systems return structured drafts instead of unstructured prose.
+Operational questions need consistent tone, explicit uncertainty, and clear next steps. Patterns reduce over-promising and help Retrieval-Augmented Generation (RAG) systems return structured drafts instead of unstructured prose.
 
 ## What This Means
 

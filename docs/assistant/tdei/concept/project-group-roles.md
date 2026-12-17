@@ -35,7 +35,7 @@ tags:
 
 ## Short Answer
 
-A project group can include standard members, a point of contact, and format-specific data-generator roles such as OpenSidewalks, GTFS Pathways, or GTFS-Flex. Users may hold more than one role.
+A project group can include standard members, a point of contact, and format-specific data-generator roles such as OpenSidewalks, General Transit Feed Specification (GTFS) Pathways, or General Transit Feed Specification, Flex Extension (GTFS-Flex). Users may hold more than one role.
 
 ## Significance
 

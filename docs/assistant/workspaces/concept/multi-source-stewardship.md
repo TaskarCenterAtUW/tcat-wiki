@@ -45,7 +45,7 @@ tags:
 
 Workspaces supports collaborative stewardship by allowing teams to bring together multiple sources of pedestrian, accessibility, imagery, and operational data in a sandboxed editing environment.
 
-This means users do not need to rely only on manual feature-by-feature editing. They can use supporting datasets, machine-generated outputs, imagery layers, jurisdictional GIS records, audit data, and community-collected information to guide review, correction, and enrichment.
+This means users do not need to rely only on manual feature-by-feature editing. They can use supporting datasets, machine-generated outputs, imagery layers, jurisdictional Geographic Information System (GIS) records, audit data, and community-collected information to guide review, correction, and enrichment.
 
 ## Significance
 
@@ -97,7 +97,7 @@ Multi-source stewardship does not mean:
 - imported records should be accepted without review,
 - Workspaces automatically resolves conflicts between datasets,
 - all imported layers are suitable for publication,
-- all changes are immediately pushed to TDEI or OS-CONNECT,
+- all changes are immediately pushed to Transportation Data Exchange Initiative (TDEI) or OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT),
 - or that workspace data reflects current field conditions without validation.
 
 Imported or referenced sources should be treated according to their provenance, freshness, quality, and intended use.
@@ -124,8 +124,8 @@ This workflow is especially useful for:
 - community validation campaigns,
 - transit stop access review,
 - Safe Routes to School analysis,
-- ADA transition planning support,
-- and imagery-assisted QA/QC.
+- Americans with Disabilities Act (ADA) transition planning support,
+- and imagery-assisted Quality Assurance and Quality Control (QA/QC).
 
 ## Example
 

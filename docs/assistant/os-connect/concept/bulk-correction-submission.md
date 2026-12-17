@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-An agency can ask about submitting coordinated corrections or priority areas for review instead of treating every issue as isolated. The appropriate method depends on the evidence, data structure, and current OS-CONNECT intake process.
+An agency can ask about submitting coordinated corrections or priority areas for review instead of treating every issue as isolated. The appropriate method depends on the evidence, data structure, and current OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) intake process.
 
 ## Significance
 

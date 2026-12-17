@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-Question sections organize a QA/QC report around inventory, attribute coverage, accessibility islands, intersection traversability, network importance, and bottleneck hotspots.
+Question sections organize a Quality Assurance and Quality Control (QA/QC) report around inventory, attribute coverage, accessibility islands, intersection traversability, network importance, and bottleneck hotspots.
 
 ## Significance
 
@@ -52,7 +52,7 @@ The question navigation groups report content into six practical tasks:
 
 1. **What is in this dataset and how complete is the inventory for this jurisdiction?** Section 2 summarizes sources, area, and mapped objects.
 2. **Which attributes are strong vs missing?** Section 3 compares feature completeness with the project's required, graph, and additional fields.
-3. **Where are accessibility islands and disconnected destinations?** Section 4 presents islands, walksheds, and POI density.
+3. **Where are accessibility islands and disconnected destinations?** Section 4 presents islands, walksheds, and Point of Interest (POI) density.
 4. **How easy are intersections to cross (traversability)?** Section 5.2 presents the intersection-quality metric.
 5. **Which places matter most for network flow (traversability and centrality)?** Section 5 presents citywide connectivity metrics, including degree and centrality.
 6. **Where are the highest-priority bottleneck hotspots?** Section 6 combines route dependence and traversability into a ranked review list.

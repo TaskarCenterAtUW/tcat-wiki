@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT can support Vision Zero by helping identify pedestrian-network gaps, crossings, barriers, and access to destinations for screening and further safety investigation.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) can support Vision Zero by helping identify pedestrian-network gaps, crossings, barriers, and access to destinations for screening and further safety investigation.
 
 ## Significance
 

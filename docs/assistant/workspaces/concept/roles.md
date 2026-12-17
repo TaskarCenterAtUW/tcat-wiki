@@ -42,7 +42,7 @@ tags:
 
 ## Short Answer
 
-Workspaces documents workspace-scoped roles and separate Tasking project-scoped roles. The API schema uses `lead`, `validator`, and `contributor` for both role types, but does not define the permissions attached to those labels. TDEI Project Group roles are a separate layer.
+Workspaces documents workspace-scoped roles and separate Tasking project-scoped roles. The Application Programming Interface (API) schema uses `lead`, `validator`, and `contributor` for both role types, but does not define the permissions attached to those labels. Transportation Data Exchange Initiative (TDEI) Project Group roles are a separate layer.
 
 ## Significance
 

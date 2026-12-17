@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-A project group is an organizational context in TDEI used to associate users, datasets, workspaces, and project activity according to the platform's current access model.
+A project group is an organizational context in Transportation Data Exchange Initiative (TDEI) used to associate users, datasets, workspaces, and project activity according to the platform's current access model.
 
 ## Significance
 

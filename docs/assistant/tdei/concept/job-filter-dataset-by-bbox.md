@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-The Filter Dataset By BBox job extracts a subgraph or dataset area within a specified bounding box.
+The Filter Dataset By Bounding Box (BBox) job extracts a subgraph or dataset area within a specified bounding box.
 
 ## Significance
 
@@ -60,7 +60,7 @@ A developer extracts one city block from a larger pedestrian network for a test 
 
 ## Assistant Guidance
 
-Ask for the bbox coordinate order, CRS, and intended downstream use.
+Ask for the bbox coordinate order, Coordinate Reference System (CRS), and intended downstream use.
 
 ## Related Concepts
 

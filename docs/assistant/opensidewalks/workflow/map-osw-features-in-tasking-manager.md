@@ -43,7 +43,7 @@ tags:
 
 ## Short Answer
 
-Join the OpenSidewalks mapper team, choose a project and task, open the task in Rapid or iD, map crossings, curbs, sidewalks, and connectors, then save the OSM edits and submit the task status.
+Join the OpenSidewalks mapper team, choose a project and task, open the task in Rapid or iD, map crossings, curbs, sidewalks, and connectors, then save the OpenStreetMap (OSM) edits and submit the task status.
 
 ## Significance
 
@@ -71,7 +71,7 @@ A mapper opens a Rapid task, traces a crossing to the road centerline, adds lowe
 
 ## Assistant Guidance
 
-Ask for the project, editor, task status, and feature type. Treat UI labels, imagery availability, and project instructions as current-context requirements.
+Ask for the project, editor, task status, and feature type. Treat User Interface (UI) labels, imagery availability, and project instructions as current-context requirements.
 
 ## Related Concepts
 

@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-Dataset lineage in TDEI describes the relationship between a source dataset, a workspace or derivative, its edits, and later releases. It helps users trace where data came from and which transformations or review steps occurred.
+Dataset lineage in Transportation Data Exchange Initiative (TDEI) describes the relationship between a source dataset, a workspace or derivative, its edits, and later releases. It helps users trace where data came from and which transformations or review steps occurred.
 
 ## Significance
 

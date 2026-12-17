@@ -47,7 +47,7 @@ Create, configure, review, and publish the workspace as one project lifecycle.
 
 ## What This Does Not Mean
 
-It is not the only valid organizational model. A Tasking project is a separate API resource nested inside a workspace; it is not the same as creating one workspace for each program or project.
+It is not the only valid organizational model. A Tasking project is a separate Application Programming Interface (API) resource nested inside a workspace; it is not the same as creating one workspace for each program or project.
 
 ## How To Use This
 

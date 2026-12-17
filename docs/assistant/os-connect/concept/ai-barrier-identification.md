@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-AI can assist with identifying possible pedestrian barriers in imagery or other data, but a system's current capability, coverage, and accuracy must be verified. Potential detections should be treated as review candidates rather than authoritative findings.
+Artificial Intelligence (AI) can assist with identifying possible pedestrian barriers in imagery or other data, but a system's current capability, coverage, and accuracy must be verified. Potential detections should be treated as review candidates rather than authoritative findings.
 
 ## Significance
 

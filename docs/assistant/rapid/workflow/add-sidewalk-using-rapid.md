@@ -55,7 +55,7 @@ Sidewalk geometry and tagging affect how other users and systems interpret the p
 
 ## What This Does Not Mean
 
-An edit in Rapid does not automatically update OS-CONNECT, TDEI, AccessMap, or another downstream dataset. Imagery does not prove every accessibility attribute.
+An edit in Rapid does not automatically update OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT), Transportation Data Exchange Initiative (TDEI), AccessMap, or another downstream dataset. Imagery does not prove every accessibility attribute.
 
 ## How To Use This
 
