@@ -13,6 +13,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - **Wiki**: Described quality report progress in the TDEI Portal Jobs list
     - Details: _The Quality Report page now explains that a running report shows its own steps and current step, and keeps its step count once it completes, fails, or is abandoned_
 - **Wiki**: Updated abbreviations list
+- **Core**: Upgraded Zensical to 0.1.7
 
 ## v17.9.0 (2026-12-14)
 
