@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT maintenance is a coordinated activity involving technical stewardship, release management, issue review, local or jurisdictional knowledge, validation, documentation, and communication. The responsible roles and cadence depend on the current governance and release process.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) maintenance is a coordinated activity involving technical stewardship, release management, issue review, local or jurisdictional knowledge, validation, documentation, and communication. The responsible roles and cadence depend on the current governance and release process.
 
 ## Significance
 

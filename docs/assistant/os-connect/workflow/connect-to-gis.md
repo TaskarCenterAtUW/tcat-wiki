@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-To use OS-CONNECT data in GIS, identify the jurisdiction and release, download the documented format, add it to the GIS application, and verify the coordinate system, fields, scope, and attribution. Exact steps depend on the GIS software and current download instructions.
+To use OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) data in Geographic Information System (GIS), identify the jurisdiction and release, download the documented format, add it to the GIS application, and verify the coordinate system, fields, scope, and attribution. Exact steps depend on the GIS software and current download instructions.
 
 ## Significance
 

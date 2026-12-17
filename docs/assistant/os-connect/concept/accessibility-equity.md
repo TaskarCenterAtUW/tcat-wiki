@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT can support accessibility-equity work by making pedestrian-network coverage, modeled connections, and selected accessibility information available for comparison and review. It is an input to equity analysis, not a measure of people's lived experience by itself.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) can support accessibility-equity work by making pedestrian-network coverage, modeled connections, and selected accessibility information available for comparison and review. It is an input to equity analysis, not a measure of people's lived experience by itself.
 
 ## Significance
 

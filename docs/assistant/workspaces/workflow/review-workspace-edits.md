@@ -6,6 +6,7 @@ doc_type: workflow
 questions:
     - How do I review workspace edits?
     - How does review work, and when can reviewers provide feedback on changesets?
+    - How do I mark a changeset as reviewed in Workspaces?
 audiences:
     - planner
     - jurisdiction
@@ -43,7 +44,7 @@ tags:
 
 ## Short Answer
 
-Review happens after edits have been committed to the workspace. Open the workspace's **Review** view, inspect the relevant changeset and feature history, and use its discussion to provide feedback or request clarification. Reports submitted through the TDEI Data Viewer for the TDEI dataset used to create a workspace also appear as **Feedback** items in the review lists of all open workspaces created from that dataset. Workspace Owners and Validators can mark flagged changesets as reviewed.
+Review happens after edits have been committed to the workspace. Open the workspace's **Review** view, inspect the relevant changeset and feature history, and use its discussion to provide feedback or request clarification. Reports submitted through the Transportation Data Exchange Initiative (TDEI) Data Viewer for the TDEI dataset used to create a workspace also appear as **Feedback** items in the review lists of all open workspaces created from that dataset. Workspace Owners and Validators can mark flagged changesets as reviewed.
 
 ## Significance
 

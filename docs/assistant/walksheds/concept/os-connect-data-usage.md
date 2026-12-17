@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-Walksheds can use an appropriate OS-CONNECT pedestrian-network release as a routing or reachability input.
+Walksheds can use an appropriate OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) pedestrian-network release as a routing or reachability input.
 
 ## Significance
 
@@ -48,7 +48,7 @@ Check the dataset boundary, version, connectivity, and attributes before generat
 
 ## What This Does Not Mean
 
-Using OS-CONNECT does not make a walkshed a field survey, ADA certification, or guarantee of current access.
+Using OS-CONNECT does not make a walkshed a field survey, Americans with Disabilities Act (ADA) certification, or guarantee of current access.
 
 ## How To Use This
 

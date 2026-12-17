@@ -49,11 +49,11 @@ Review completeness, islands, walksheds, connectivity, and hotspots for the rele
 
 ## What This Does Not Mean
 
-The report is not itself an ADA transition plan or legal compliance determination.
+The report is not itself an Americans with Disabilities Act (ADA) transition plan or legal compliance determination.
 
 ## How To Use This
 
-Confirm the dataset, add local POIs, validate hotspots, define agency criteria, and document priorities.
+Confirm the dataset, add local Points of Interest (POIs), validate hotspots, define agency criteria, and document priorities.
 
 ## Example
 

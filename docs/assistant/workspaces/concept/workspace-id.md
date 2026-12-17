@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-The workspace ID identifies a workspace within its Workspaces environment and is used to open the workspace or target workspace-specific API requests. It is not a permission or a dataset-version identifier by itself.
+The workspace ID identifies a workspace within its Workspaces environment and is used to open the workspace or target workspace-specific Application Programming Interface (API) requests. It is not a permission or a dataset-version identifier by itself.
 
 ## Significance
 

@@ -61,7 +61,7 @@ First decide whether the feature belongs in the Core network. If it does not, ch
 
 ## Example
 
-A bench uses a predefined Adjacent Point type. A GTFS bus stop, if it does not match a predefined type in the applicable schema version, can be represented as a Custom Point with a unique `_id`, WGS-84 coordinates in GeoJSON order, and fields such as `ext:stop_id` and `ext:stop_name`. Neither feature creates an Edge or connects to the pedestrian graph.
+A bench uses a predefined Adjacent Point type. A General Transit Feed Specification (GTFS) bus stop, if it does not match a predefined type in the applicable schema version, can be represented as a Custom Point with a unique `_id`, WGS-84 coordinates in GeoJSON order, and fields such as `ext:stop_id` and `ext:stop_name`. Neither feature creates an Edge or connects to the pedestrian graph.
 
 ## Assistant Guidance
 

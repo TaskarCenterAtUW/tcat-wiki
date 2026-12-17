@@ -46,7 +46,7 @@ Teams can separate contractor groups or regional contributors without creating s
 
 ## What This Means
 
-Use team membership for organization and workspace-level participation. The API documents team-member routes separately from workspace-role routes; that separation does not define a complete access or permission matrix.
+Use team membership for organization and workspace-level participation. The Application Programming Interface (API) documents team-member routes separately from workspace-role routes; that separation does not define a complete access or permission matrix.
 
 ## What This Does Not Mean
 
@@ -62,7 +62,7 @@ A regional coordinator creates one team for each contractor group within a share
 
 ## Assistant Guidance
 
-Ask whether the user needs team membership, a workspace role, or TDEI Project Group access. The [Workspaces API documentation](https://api.workspaces.sidewalks.washington.edu/docs) distinguishes the team-member and workspace-user routes but does not specify all permission effects.
+Ask whether the user needs team membership, a workspace role, or Transportation Data Exchange Initiative (TDEI) Project Group access. The [Workspaces API documentation](https://api.workspaces.sidewalks.washington.edu/docs) distinguishes the team-member and workspace-user routes but does not specify all permission effects.
 
 ## Related Concepts
 

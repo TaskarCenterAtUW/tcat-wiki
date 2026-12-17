@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-QA/QC reports describe mapped data and modeled results, not guaranteed current field conditions or ADA compliance.
+Quality Assurance and Quality Control (QA/QC) reports describe mapped data and modeled results, not guaranteed current field conditions or Americans with Disabilities Act (ADA) compliance.
 
 ## Significance
 
@@ -52,7 +52,7 @@ A report is not an ADA transition plan or regulatory compliance finding.
 
 ## How To Use This
 
-Check imagery date, dataset version, POI scope, metric definition, and field evidence.
+Check imagery date, dataset version, Point of Interest (POI) scope, metric definition, and field evidence.
 
 ## Example
 

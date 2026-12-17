@@ -46,7 +46,7 @@ Specific reports help reviewers distinguish a data problem from a change in the 
 
 ## What This Means
 
-Describe the observation without guessing, include the source version and relevant identifier or coordinates, protect personal information, and state whether the report concerns OpenStreetMap, OS-CONNECT, TDEI, or a downstream product.
+Describe the observation without guessing, include the source version and relevant identifier or coordinates, protect personal information, and state whether the report concerns OpenStreetMap, OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT), Transportation Data Exchange Initiative (TDEI), or a downstream product.
 
 ## What This Does Not Mean
 

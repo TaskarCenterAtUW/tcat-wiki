@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT addresses fragmented pedestrian-network data that can be difficult to connect, compare, validate, maintain, and use for accessibility-aware planning and analysis.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) addresses fragmented pedestrian-network data that can be difficult to connect, compare, validate, maintain, and use for accessibility-aware planning and analysis.
 
 ## Significance
 

@@ -49,7 +49,7 @@ tags:
 
 ## Short Answer
 
-Yes. Select an appropriate TDEI pedestrian-network dataset in Walksheds; use OS-CONNECT when its geographic scope and data are suitable for the question. Walksheds estimates areas reachable from destinations such as schools, clinics, grocery stores, parks, and transit stops.
+Yes. Select an appropriate Transportation Data Exchange Initiative (TDEI) pedestrian-network dataset in Walksheds; use OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) when its geographic scope and data are suitable for the question. Walksheds estimates areas reachable from destinations such as schools, clinics, grocery stores, parks, and transit stops.
 
 ## Significance
 
@@ -61,7 +61,7 @@ The Walksheds tool calculates the area reachable from an origin or destination w
 
 ## What This Does Not Mean
 
-An analysis based on a TDEI dataset does not establish that a destination or route is necessarily accessible, safe, ADA compliant, or current. A straight-line buffer represents proximity, not whether a connected pedestrian route exists. Missing attributes do not prove that barriers are absent. Construction, surface conditions, weather, debris, signal timing, lighting, and other local conditions may not be represented. Use field verification, engineering review, local inventories, and community input before making operational or legal conclusions.
+An analysis based on a TDEI dataset does not establish that a destination or route is necessarily accessible, safe, Americans with Disabilities Act (ADA) compliant, or current. A straight-line buffer represents proximity, not whether a connected pedestrian route exists. Missing attributes do not prove that barriers are absent. Construction, surface conditions, weather, debris, signal timing, lighting, and other local conditions may not be represented. Use field verification, engineering review, local inventories, and community input before making operational or legal conclusions.
 
 ## How To Use This
 

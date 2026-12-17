@@ -37,7 +37,7 @@ tags:
 
 ## Short Answer
 
-As of July 21, 2026, tested AVIV ScoutRoute iOS and Android keyboards did not provide a negative-sign key for numeric quests. This does not establish that the quest schema rejects negative values.
+As of July 21, 2026, tested Accessibility Verification, Improved Validation (AVIV) ScoutRoute iOS and Android keyboards did not provide a negative-sign key for numeric quests. This does not establish that the quest schema rejects negative values.
 
 ## Significance
 

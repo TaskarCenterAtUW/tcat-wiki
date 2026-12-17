@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-Walksheds can support ADA planning by screening modeled pedestrian reachability, identifying possible network gaps, comparing profiles or scenarios, and helping prioritize locations for review. They are planning inputs, not transition plans or compliance determinations.
+Walksheds can support Americans with Disabilities Act (ADA) planning by screening modeled pedestrian reachability, identifying possible network gaps, comparing profiles or scenarios, and helping prioritize locations for review. They are planning inputs, not transition plans or compliance determinations.
 
 ## Significance
 

@@ -5,6 +5,7 @@ slug: sidewalk-attributes
 doc_type: concept
 questions:
     - What attributes are collected for sidewalks?
+    - How is a sidewalk defined in OpenSidewalks data?
 audiences:
     - planner
     - jurisdiction
@@ -30,6 +31,7 @@ related_pages:
     - assistant/os-connect/concept/required-vs-recommended-attributes.md
     - assistant/os-connect/concept/sidewalk-street-name-association.md
     - assistant/os-connect/concept/os-connect-entities-and-attributes.md
+    - assistant/os-connect/concept/included-infrastructure-types.md
 tags:
     - Assistant
 ---
@@ -41,6 +43,8 @@ tags:
 ## Short Answer
 
 Sidewalk records may include geometry, width, surface, slope, access, street-name relationships, barriers, and other fields defined by the schema and release. The exact attributes and value definitions are release-specific.
+
+In the OpenSidewalks (OSW) schema, a sidewalk is the centerline of a designated pedestrian path to the side of a street, tagged `highway=footway` + `footway=sidewalk`. It is a subtype of footway, so it can carry any footway field. OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) draws it as a light blue line.
 
 ## Significance
 
@@ -72,3 +76,5 @@ Name the field, schema, source, and version. Do not infer meaning from labels al
 - [Required versus recommended attributes](required-vs-recommended-attributes.md)
 - [OS-CONNECT entities and collected attributes](os-connect-entities-and-attributes.md)
 - [Sidewalk street-name association](sidewalk-street-name-association.md)
+- [What kinds of pedestrian infrastructure are included?](included-infrastructure-types.md)
+- [OpenSidewalks Schema: Sidewalk](../../../opensidewalks/schema/index.md#sidewalk)

@@ -43,7 +43,7 @@ tags:
 
 ## Short Answer
 
-OSM pedestrian paths describe mapped physical ways in a collaborative geographic database. GTFS Pathways describe transit-stop pathways and transfers in a publisher's transit feed.
+OpenStreetMap (OSM) pedestrian paths describe mapped physical ways in a collaborative geographic database. General Transit Feed Specification (GTFS) Pathways describe transit-stop pathways and transfers in a publisher's transit feed.
 
 ## Significance
 
@@ -51,7 +51,7 @@ Both can inform walking or transit routing, but their scopes and stewardship dif
 
 ## What This Means
 
-Use OSM or OS-CONNECT for surrounding pedestrian context and GTFS Pathways for station-specific transit semantics. Verify identifiers and versions before joining them.
+Use OSM or OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) for surrounding pedestrian context and GTFS Pathways for station-specific transit semantics. Verify identifiers and versions before joining them.
 
 ## What This Does Not Mean
 

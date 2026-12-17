@@ -44,7 +44,7 @@ tags:
 
 ## Short Answer
 
-OpenSidewalks-format datasets provide extension mechanisms: additional non-core attributes can use the `ext:` prefix, and Custom Entities can represent feature types that do not fit a predefined entity. These mechanisms do not establish that OS-CONNECT accepts, displays, or publishes a particular extension.
+OpenSidewalks-format datasets provide extension mechanisms: additional non-core attributes can use the `ext:` prefix, and Custom Entities can represent feature types that do not fit a predefined entity. These mechanisms do not establish that OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) accepts, displays, or publishes a particular extension.
 
 ## Significance
 

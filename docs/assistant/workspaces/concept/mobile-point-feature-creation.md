@@ -41,7 +41,7 @@ Mobile creation can add point features such as benches or streetlights. New side
 
 ## Significance
 
-GPS and mobile screen constraints make accurate line drawing difficult.
+Global Positioning System (GPS) and mobile screen constraints make accurate line drawing difficult.
 
 ## What This Means
 

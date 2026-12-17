@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-The TDEI portal manages broader dataset, job, project, or service functions, while Workspaces provides a focused environment for collaborative editing. They can be connected by documented creation, processing, and export workflows.
+The Transportation Data Exchange Initiative (TDEI) portal manages broader dataset, job, project, or service functions, while Workspaces provides a focused environment for collaborative editing. They can be connected by documented creation, processing, and export workflows.
 
 ## Significance
 

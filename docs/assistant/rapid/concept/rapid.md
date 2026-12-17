@@ -49,7 +49,7 @@ Review the current editor guidance, select the correct area and imagery, make ev
 
 ## What This Does Not Mean
 
-Rapid is not an authoritative survey, accessibility certification, or guarantee that an edit is correct. Its existence does not imply a current OS-CONNECT or Workspaces integration.
+Rapid is not an authoritative survey, accessibility certification, or guarantee that an edit is correct. Its existence does not imply a current OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) or Workspaces integration.
 
 ## How To Use This
 

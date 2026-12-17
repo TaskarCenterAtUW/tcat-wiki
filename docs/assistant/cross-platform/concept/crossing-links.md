@@ -46,7 +46,7 @@ A crossing link is a connector between a sidewalk centerline and a curb node. It
 
 ## Significance
 
-The distinction allows systems to preserve a usable pedestrian connection without treating the connector as ordinary sidewalk geometry in every data operation. Clear representation also helps people interpret data exchanged between OpenStreetMap and OpenSidewalks datasets such as OS-CONNECT.
+The distinction allows systems to preserve a usable pedestrian connection without treating the connector as ordinary sidewalk geometry in every data operation. Clear representation also helps people interpret data exchanged between OpenStreetMap and OpenSidewalks datasets such as OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT).
 
 ## What This Means
 

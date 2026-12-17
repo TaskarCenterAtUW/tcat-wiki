@@ -49,7 +49,7 @@ Agree on the scale, inputs, and interpretation before applying a score.
 
 ## What This Does Not Mean
 
-ADA requirements do not automatically supply a complete condition or safety score.
+Americans with Disabilities Act (ADA) requirements do not automatically supply a complete condition or safety score.
 
 ## How To Use This
 

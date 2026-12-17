@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-The repository does not currently contain verified instructions for using WayKeeper. Do not infer a setup, navigation, account, data, or troubleshooting workflow from the product name or from another TCAT product.
+The repository does not currently contain verified instructions for using WayKeeper. Do not infer a setup, navigation, account, data, or troubleshooting workflow from the product name or from another Taskar Center for Accessible Technology (TCAT) product.
 
 ## Significance
 

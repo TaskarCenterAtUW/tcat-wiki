@@ -43,7 +43,7 @@ tags:
 
 ## Short Answer
 
-The documented report workflow integrates TDEI data with Python processing, Walksheds and other routing engines, external POI sources, cached products, and generated tables, maps, and reports.
+The documented report workflow integrates Transportation Data Exchange Initiative (TDEI) data with Python processing, Walksheds and other routing engines, external Point of Interest (POI) sources, cached products, and generated tables, maps, and reports.
 
 ## Significance
 

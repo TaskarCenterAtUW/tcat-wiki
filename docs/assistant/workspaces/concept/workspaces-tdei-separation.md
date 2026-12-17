@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-Workspaces exists separately from TDEI so collaborative editing, role-based review, sandboxing, and source-copy management can occur before downstream TDEI processing or publication. The systems can still exchange data through documented workflows.
+Workspaces exists separately from Transportation Data Exchange Initiative (TDEI) so collaborative editing, role-based review, sandboxing, and source-copy management can occur before downstream TDEI processing or publication. The systems can still exchange data through documented workflows.
 
 ## Significance
 

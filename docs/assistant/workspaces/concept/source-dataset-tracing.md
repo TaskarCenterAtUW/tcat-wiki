@@ -56,7 +56,7 @@ A workspace does not automatically retain every external source detail or synchr
 
 ## How To Use This
 
-Ask for the workspace identifier and inspect current metadata or TDEI records. Abstain when the source or version cannot be verified.
+Ask for the workspace identifier and inspect current metadata or Transportation Data Exchange Initiative (TDEI) records. Abstain when the source or version cannot be verified.
 
 ## Example
 

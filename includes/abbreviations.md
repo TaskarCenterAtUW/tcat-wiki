@@ -66,6 +66,7 @@
 *[COCO]: Common Objects in Context
 *[COE]: College of Engineering
 *[COG]: Cloud Optimized GeoTIFF
+*[CORS]: Cross-Origin Resource Sharing
 *[CoT]: Chain-of-Thought
 *[CRAB]: Washington State County Road Administration Board
 *[CREATE]: Center for Research and Education on Accessible Technology and Experiences
@@ -260,6 +261,7 @@
 *[OTP25]: OpenThePaths 2025
 *[OTP26]: OpenThePaths 2026
 *[PacTrans]: Pacific Northwest Transportation Consortium
+*[PBF]: Protocolbuffer Binary Format
 *[PDF]: Portable Document Format
 *[PDO]: Property Damage Only
 *[PE]: Project Engineer
@@ -283,8 +285,10 @@
 *[QC]: Quality Control
 *[RACI]: Responsible, Accountable, Consulted, and Informed
 *[RAG]: Retrieval-Augmented Generation
+*[RBAC]: Role-Based Access Control
 *[RCTO]: Regional Concept for Transportation Operations
 *[RCW]: Revised Code of Washington
+*[RFC]: Request for Comments
 *[RGC]: Regional Growth Center
 *[RL]: Reinforcement Learning
 *[ROW]: Right of Way
@@ -301,6 +305,7 @@
 *[SCLIO]: Specialized Community-Led Impact Opportunity
 *[SCoG]: Skagit Council of Governments
 *[SDI]: Spatial Data Infrastructure
+*[SDK]: Software Development Kit
 *[SDOT]: Seattle Department of Transportation
 *[SEPTA]: Southeastern Pennsylvania Transportation Authority
 *[SfM]: Structure from Motion
@@ -387,6 +392,7 @@
 *[VLN]: Vision-and-Language Navigation
 *[VLOS]: Visual Line of Sight
 *[VMT]: Vehicle Miles Traveled
+*[VPN]: Virtual Private Network
 *[VQA]: Visual Question Answering
 *[VSI]: Visual-Spatial Intelligence
 *[VSL]: Value of a Statistical Life

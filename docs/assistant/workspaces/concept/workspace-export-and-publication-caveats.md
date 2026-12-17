@@ -55,7 +55,7 @@ An export does not guarantee processing success, public visibility, source updat
 
 ## How To Use This
 
-Use the current export tutorial and identify whether the user wants a local file, a TDEI upload, a managed release, or viewer visibility.
+Use the current export tutorial and identify whether the user wants a local file, a Transportation Data Exchange Initiative (TDEI) upload, a managed release, or viewer visibility.
 
 ## Example
 

@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-Prepare a CSV with the required origin, slope, obstacle, reverse, cost, and optional name columns, upload it in the Batch tab, and select **Run batch**.
+Prepare a Comma-Separated Values (CSV) with the required origin, slope, obstacle, reverse, cost, and optional name columns, upload it in the Batch tab, and select **Run batch**.
 
 ## Significance
 

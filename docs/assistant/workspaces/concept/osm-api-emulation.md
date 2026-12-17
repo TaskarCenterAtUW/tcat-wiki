@@ -41,7 +41,7 @@ tags:
 
 ## Short Answer
 
-Workspaces emulates selected OpenStreetMap API and editing patterns so compatible editors can work with workspace data through familiar concepts such as nodes, ways, changesets, and uploads. The API reference lists capability-discovery paths, but does not enumerate the complete supported OSM operation set.
+Workspaces emulates selected OpenStreetMap Application Programming Interface (API) and editing patterns so compatible editors can work with workspace data through familiar concepts such as nodes, ways, changesets, and uploads. The API reference lists capability-discovery paths, but does not enumerate the complete supported OSM operation set.
 
 ## Significance
 

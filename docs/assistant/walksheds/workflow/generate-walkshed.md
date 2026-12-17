@@ -43,7 +43,7 @@ The result models which network edges are reachable under stated assumptions.
 
 ## What This Means
 
-Open the Datasets tab, select a TDEI dataset, choose **Build Router**, reload when requested, configure the Walkshed Preferences tab, click the map or search an address, and set the cost budget. Reachable paths are highlighted in blue.
+Open the Datasets tab, select a Transportation Data Exchange Initiative (TDEI) dataset, choose **Build Router**, reload when requested, configure the Walkshed Preferences tab, click the map or search an address, and set the cost budget. Reachable paths are highlighted in blue.
 
 ## What This Does Not Mean
 

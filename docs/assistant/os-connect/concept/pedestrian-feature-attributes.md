@@ -41,11 +41,11 @@ tags:
 
 ## Short Answer
 
-Sidewalks, crossings, curb ramps, and related pedestrian features can carry geometry and feature-specific attributes such as identity, type, surface, width, accessibility information, and connectivity. The exact fields depend on the OS-CONNECT dataset version and its OpenSidewalks schema documentation.
+Sidewalks, crossings, curb ramps, and related pedestrian features can carry geometry and feature-specific attributes such as identity, type, surface, width, accessibility information, and connectivity. The exact fields depend on the OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) dataset version and its OpenSidewalks schema documentation.
 
 ## Significance
 
-Attribute meaning matters for routing, quality review, GIS analysis, and agency decisions. Users need the schema rather than assumptions based only on how a feature appears on the map.
+Attribute meaning matters for routing, quality review, Geographic Information System (GIS) analysis, and agency decisions. Users need the schema rather than assumptions based only on how a feature appears on the map.
 
 ## What This Means
 

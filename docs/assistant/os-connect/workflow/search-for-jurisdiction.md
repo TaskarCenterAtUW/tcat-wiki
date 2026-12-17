@@ -37,7 +37,7 @@ tags:
 
 ## Short Answer
 
-Use **Search For Dataset** in the top-right corner of the OS-CONNECT Data Viewer to find a dataset by name or partial name.
+Use **Search For Dataset** in the top-right corner of the OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) Data Viewer to find a dataset by name or partial name.
 
 ## Significance
 
@@ -53,7 +53,7 @@ A search result does not establish that the jurisdiction has complete coverage o
 
 ## How To Use This
 
-After finding a dataset, inspect its boundary popup, upload date, version, TDEI ID, and QA/QC report.
+After finding a dataset, inspect its boundary popup, upload date, version, Transportation Data Exchange Initiative (TDEI) ID, and Quality Assurance and Quality Control (QA/QC) report.
 
 ## Example
 

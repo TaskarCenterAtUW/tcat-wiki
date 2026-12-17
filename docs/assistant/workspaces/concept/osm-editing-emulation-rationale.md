@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-Workspaces emulates OSM editing to reuse familiar map-editing concepts, tools, data structures, and contributor workflows for bounded project data without making the workspace the public OSM database.
+Workspaces emulates OpenStreetMap (OSM) editing to reuse familiar map-editing concepts, tools, data structures, and contributor workflows for bounded project data without making the workspace the public OSM database.
 
 ## Significance
 
@@ -47,7 +47,7 @@ Familiar patterns can reduce training and implementation effort and let contribu
 
 ## What This Means
 
-The emulation may include nodes, ways, changesets, editor connections, and upload concepts. Check current documentation for which API operations and tools are supported.
+The emulation may include nodes, ways, changesets, editor connections, and upload concepts. Check current documentation for which Application Programming Interface (API) operations and tools are supported.
 
 ## What This Does Not Mean
 

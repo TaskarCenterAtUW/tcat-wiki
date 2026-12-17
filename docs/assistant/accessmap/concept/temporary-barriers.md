@@ -42,7 +42,7 @@ AccessMap can reflect a barrier when the relevant condition is represented in th
 
 ## Significance
 
-Construction, blocked paths, and other temporary conditions can change after data is collected. Reporting observations helps TCAT assess data quality and guide future corrections.
+Construction, blocked paths, and other temporary conditions can change after data is collected. Reporting observations helps Taskar Center for Accessible Technology (TCAT) assess data quality and guide future corrections.
 
 ## What This Means
 

@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-Each walkshed calculated from a batch input is saved as a scenario. Use the optional `name` field in the CSV input to identify the location and mobility profile represented by each result.
+Each walkshed calculated from a batch input is saved as a scenario. Use the optional `name` field in the Comma-Separated Values (CSV) input to identify the location and mobility profile represented by each result.
 
 ## Significance
 

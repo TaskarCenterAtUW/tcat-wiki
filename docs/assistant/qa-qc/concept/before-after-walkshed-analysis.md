@@ -44,7 +44,7 @@ This shows how a proposed connection could affect access to destinations or hous
 
 ## What This Means
 
-Compare equivalent profiles, POIs, assumptions, and dataset versions.
+Compare equivalent profiles, Points of Interest (POIs), assumptions, and dataset versions.
 
 ## What This Does Not Mean
 

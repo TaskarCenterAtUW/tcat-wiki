@@ -53,7 +53,7 @@ tags:
 
 ## Short Answer
 
-AVIV ScoutRoute quests collect targeted answers or attribute updates for selected features. On submission, AVIV ScoutRoute sends the data to the selected workspace on the TDEI Workspaces platform, where it is saved through a changeset. The data is committed to that workspace before a reviewer examines it, but it is not submitted directly to the public OpenStreetMap database and is not automatically published as a public dataset update.
+Accessibility Verification, Improved Validation (AVIV) ScoutRoute quests collect targeted answers or attribute updates for selected features. On submission, AVIV ScoutRoute sends the data to the selected workspace on the Transportation Data Exchange Initiative (TDEI) Workspaces platform, where it is saved through a changeset. The data is committed to that workspace before a reviewer examines it, but it is not submitted directly to the public OpenStreetMap database and is not automatically published as a public dataset update.
 
 ## Significance
 

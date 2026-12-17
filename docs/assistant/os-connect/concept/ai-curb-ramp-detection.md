@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-AI may assist with finding possible curb ramps in imagery or other sources, but detection is not automatically authoritative. Whether a current system provides this capability, and how well it performs, must be verified for the dataset and location.
+Artificial Intelligence (AI) may assist with finding possible curb ramps in imagery or other sources, but detection is not automatically authoritative. Whether a current system provides this capability, and how well it performs, must be verified for the dataset and location.
 
 ## Significance
 
@@ -51,7 +51,7 @@ Treat detections as candidates. Record the source date, image or data context, m
 
 ## What This Does Not Mean
 
-A detected curb ramp is not proof that it meets a design standard or is usable. A missing detection is not proof that no curb ramp exists, and AI output does not establish ADA compliance.
+A detected curb ramp is not proof that it meets a design standard or is usable. A missing detection is not proof that no curb ramp exists, and AI output does not establish Americans with Disabilities Act (ADA) compliance.
 
 ## How To Use This
 

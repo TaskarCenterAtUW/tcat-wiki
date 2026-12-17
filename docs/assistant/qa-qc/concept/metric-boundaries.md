@@ -37,7 +37,7 @@ tags:
 
 ## Short Answer
 
-Metric tiles are derived from IXN processing and reused across connectivity metrics; they may not align exactly with jurisdiction boundaries.
+Metric tiles are derived from Intersection (IXN) processing and reused across connectivity metrics; they may not align exactly with jurisdiction boundaries.
 
 ## Significance
 

@@ -37,7 +37,7 @@ tags:
 
 ## Short Answer
 
-POIs may be assembled from open sources such as OpenStreetMap and Overture data using relevant feature tags.
+Points of Interest (POIs) may be assembled from open sources such as OpenStreetMap and Overture data using relevant feature tags.
 
 ## Significance
 

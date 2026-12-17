@@ -61,11 +61,11 @@ A report is not a promise that the issue is confirmed, prioritized, or scheduled
 
 ## How To Use This
 
-For a new support email thread, include the TDEI help desk email address and relevant staff as instructed. Reply in the existing thread afterward and update the team if the issue changes.
+For a new support email thread, include the Transportation Data Exchange Initiative (TDEI) help desk email address and relevant staff as instructed. Reply in the existing thread afterward and update the team if the issue changes.
 
 ## Example
 
-A user encounters an issue in which they cannot enter a negative numeric value using AVIV ScoutRoute on iOS. The report identifies the device model, app version, workspace, expected, and a screenshot.
+A user encounters an issue in which they cannot enter a negative numeric value using Accessibility Verification, Improved Validation (AVIV) ScoutRoute on iOS. The report identifies the device model, app version, workspace, expected, and a screenshot.
 
 ## Assistant Guidance
 

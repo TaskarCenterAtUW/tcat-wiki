@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-Edit or replace the quest definition in workspace settings, save it, enable app access, and refresh or switch the workspace in AVIV ScoutRoute before testing.
+Edit or replace the quest definition in workspace settings, save it, enable app access, and refresh or switch the workspace in Accessibility Verification, Improved Validation (AVIV) ScoutRoute before testing.
 
 ## Significance
 
@@ -46,7 +46,7 @@ This supports rapid iteration while keeping configuration explicit.
 
 ## What This Means
 
-Test a small change, answer the resulting quest, and inspect the change in Workspaces review. Long Form Quest Definitions are JSON configurations; the related schema, element query, and icon settings must be compatible with the active workspace.
+Test a small change, answer the resulting quest, and inspect the change in Workspaces review. Long Form Quest Definitions are JavaScript Object Notation (JSON) configurations; the related schema, element query, and icon settings must be compatible with the active workspace.
 
 ## What This Does Not Mean
 

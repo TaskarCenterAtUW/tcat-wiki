@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-Compared with OpenStreetMap, Workspaces is a controlled, project-specific environment with different scope, permissions, source data, review, and publication behavior. OSM-compatible tools or APIs do not remove those differences.
+Compared with OpenStreetMap, Workspaces is a controlled, project-specific environment with different scope, permissions, source data, review, and publication behavior. OSM-compatible tools or Application Programming Interfaces (APIs) do not remove those differences.
 
 ## Significance
 

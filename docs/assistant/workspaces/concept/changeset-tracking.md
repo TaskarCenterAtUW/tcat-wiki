@@ -52,7 +52,7 @@ Review the changeset list and individual edit details, compare before-and-after 
 
 ## What This Does Not Mean
 
-A tracked changeset is not automatically reviewed, correct, authoritative, or published to OpenStreetMap or TDEI. Metadata does not prove the physical condition represented by an edit.
+A tracked changeset is not automatically reviewed, correct, authoritative, or published to OpenStreetMap or Transportation Data Exchange Initiative (TDEI). Metadata does not prove the physical condition represented by an edit.
 
 ## How To Use This
 

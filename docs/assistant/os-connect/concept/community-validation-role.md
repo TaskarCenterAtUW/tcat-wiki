@@ -50,7 +50,7 @@ Participants can review mapped locations, report observations, compare data with
 
 ## What This Does Not Mean
 
-Community validation is not a complete survey, legal certification, or automatic update to OS-CONNECT, OpenStreetMap, or TDEI. One report does not represent every person's experience.
+Community validation is not a complete survey, legal certification, or automatic update to OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT), OpenStreetMap, or Transportation Data Exchange Initiative (TDEI). One report does not represent every person's experience.
 
 ## How To Use This
 

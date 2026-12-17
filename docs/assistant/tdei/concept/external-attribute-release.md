@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-OpenSidewalks uses the `ext:` prefix for partner-specific fields outside its core schema. The prefix does not make a field private or determine whether TDEI retains it during processing or includes it in a public release. The checked Portal upload and dataset guides do not document a general retention or filtering rule for `ext:` fields.
+OpenSidewalks uses the `ext:` prefix for partner-specific fields outside its core schema. The prefix does not make a field private or determine whether Transportation Data Exchange Initiative (TDEI) retains it during processing or includes it in a public release. The checked Portal upload and dataset guides do not document a general retention or filtering rule for `ext:` fields.
 
 ## Significance
 

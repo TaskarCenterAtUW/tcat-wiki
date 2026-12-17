@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-QA/QC reports compare modeled walksheds using different network and mobility assumptions. The sidewalk-only pedestrian profile stays on mapped sidewalks and crossings. Pedestrian using sidewalks whenever possible prefers sidewalks but can use street segments when sidewalks are missing. Fan-out applies the pedestrian walkshed costing to road segments too, generally producing the broadest reach.
+Quality Assurance and Quality Control (QA/QC) reports compare modeled walksheds using different network and mobility assumptions. The sidewalk-only pedestrian profile stays on mapped sidewalks and crossings. Pedestrian using sidewalks whenever possible prefers sidewalks but can use street segments when sidewalks are missing. Fan-out applies the pedestrian walkshed costing to road segments too, generally producing the broadest reach.
 
 ## Significance
 

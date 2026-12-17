@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-Download the intended OS-CONNECT or OSW GeoJSON release, then add it to an ArcGIS project as a GeoJSON or converted feature layer. Verify the geometry, attributes, coordinate reference information, and dataset version after import.
+Download the intended OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) or OpenSidewalks (OSW) GeoJSON release, then add it to an ArcGIS project as a GeoJSON or converted feature layer. Verify the geometry, attributes, coordinate reference information, and dataset version after import.
 
 ## Significance
 

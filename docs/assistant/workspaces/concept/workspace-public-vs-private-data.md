@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-Workspace data is sandboxed and may be private to its project group until explicitly exported and published through the applicable TDEI workflow.
+Workspace data is sandboxed and may be private to its project group until explicitly exported and published through the applicable Transportation Data Exchange Initiative (TDEI) workflow.
 
 ## Significance
 

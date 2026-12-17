@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-AccessMap can support the pedestrian portion of transit wayfinding by showing accessibility-aware routes to or from transit locations. Station-internal details and transit-service information may require GTFS Pathways or agency-provided data.
+AccessMap can support the pedestrian portion of transit wayfinding by showing accessibility-aware routes to or from transit locations. Station-internal details and transit-service information may require General Transit Feed Specification (GTFS) Pathways or agency-provided data.
 
 ## Significance
 

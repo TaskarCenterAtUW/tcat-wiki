@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-Report missing sidewalks, incorrect curb or crossing attributes, significantly misaligned features, and other location-specific discrepancies through the OS-CONNECT Viewer. The manual's examples include a missing sidewalk, a crossing marked incorrectly, and a raised curb not shown in the data.
+Report missing sidewalks, incorrect curb or crossing attributes, significantly misaligned features, and other location-specific discrepancies through the OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) Viewer. The manual's examples include a missing sidewalk, a crossing marked incorrectly, and a raised curb not shown in the data.
 
 ## Significance
 

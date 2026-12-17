@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-TDEI is the broader data ecosystem for managing datasets, services, processing, and releases. Workspaces is a collaborative editing environment for working on selected data in a separate workspace before an explicit export to TDEI.
+Transportation Data Exchange Initiative (TDEI) is the broader data ecosystem for managing datasets, services, processing, and releases. Workspaces is a collaborative editing environment for working on selected data in a separate workspace before an explicit export to TDEI.
 
 ## Significance
 

@@ -44,7 +44,7 @@ Specific reports help reviewers reproduce an issue, distinguish physical change 
 
 ## What This Means
 
-Describe one clear issue when practical, include coordinates or geometry, screenshots or field evidence when appropriate, and protect personal or sensitive information. State whether the issue concerns OS-CONNECT, OpenStreetMap, TDEI, or a downstream product.
+Describe one clear issue when practical, include coordinates or geometry, screenshots or field evidence when appropriate, and protect personal or sensitive information. State whether the issue concerns OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT), OpenStreetMap, Transportation Data Exchange Initiative (TDEI), or a downstream product.
 
 ## What This Does Not Mean
 

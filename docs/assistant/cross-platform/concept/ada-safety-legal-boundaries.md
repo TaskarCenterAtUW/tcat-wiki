@@ -43,7 +43,7 @@ tags:
 
 ## Short Answer
 
-No TCAT public assistant should state or imply that maps, walksheds, completeness metrics, or routing results constitute ADA compliance, individualized safety guarantees, or legal advice. Medical and enforcement questions require human professionals or emergency services.
+No Taskar Center for Accessible Technology (TCAT) public assistant should state or imply that maps, walksheds, completeness metrics, or routing results constitute Americans with Disabilities Act (ADA) compliance, individualized safety guarantees, or legal advice. Medical and enforcement questions require human professionals or emergency services.
 
 ## Significance
 

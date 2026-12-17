@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT differs from a traditional inventory in its connected pedestrian-network representation, shared schema and release context, broader cross-jurisdiction use, and potential support for network analysis. The exact distinction depends on the inventory being compared.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) differs from a traditional inventory in its connected pedestrian-network representation, shared schema and release context, broader cross-jurisdiction use, and potential support for network analysis. The exact distinction depends on the inventory being compared.
 
 ## Significance
 

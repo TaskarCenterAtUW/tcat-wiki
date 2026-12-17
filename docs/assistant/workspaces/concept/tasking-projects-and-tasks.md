@@ -45,11 +45,11 @@ tags:
 
 ## Short Answer
 
-The Workspaces API models a Tasking project as a resource inside a workspace. Its documented routes cover project settings and areas of interest, project roles, task boundaries and states, locks, submissions, feedback, and project or task audit events. The OpenAPI specification describes the API contract, not every user-interface rule or permission.
+The Workspaces Application Programming Interface (API) models a Tasking project as a resource inside a workspace. Its documented routes cover project settings and areas of interest, project roles, task boundaries and states, locks, submissions, feedback, and project or task audit events. The OpenAPI specification describes the API contract, not every user-interface rule or permission.
 
 ## Significance
 
-The API uses distinct scopes for a workspace, a Tasking project, and an individual task. Keeping those scopes separate helps avoid confusing Tasking project roles with workspace roles or TDEI Project Group membership.
+The API uses distinct scopes for a workspace, a Tasking project, and an individual task. Keeping those scopes separate helps avoid confusing Tasking project roles with workspace roles or Transportation Data Exchange Initiative (TDEI) Project Group membership.
 
 ## What This Means
 
@@ -87,7 +87,7 @@ The project-list endpoint documents query parameters `status`, `text_search`, `p
 | `POST`   | `/api/v1/workspaces/{workspace_id}/tasking/projects/{project_id}/tasks/{task_number}/extend`           | Extend a task lock                                                                                   |
 | `POST`   | `/api/v1/workspaces/{workspace_id}/tasking/projects/{project_id}/tasks/{task_number}/reset`            | Reset a task                                                                                         |
 | `POST`   | `/api/v1/workspaces/{workspace_id}/tasking/projects/{project_id}/tasks/{task_number}/submit`           | Submit a task                                                                                        |
-| `POST`   | `/api/v1/workspaces/{workspace_id}/tasking/projects/{project_id}/tasks/{task_number}/submit-changeset` | Submit an OSM changeset ID for a task                                                                |
+| `POST`   | `/api/v1/workspaces/{workspace_id}/tasking/projects/{project_id}/tasks/{task_number}/submit-changeset` | Submit an OpenStreetMap (OSM) changeset ID for a task                                                                |
 
 Task-boundary sources are `grid` and `import`. Task validation takes a feature collection and returns a validity flag, warnings, source, and feature collection. The task-save request requires `source` and `feature_collection`; its response includes the task-boundary type, task count, tasks, and whether the request was replayed. A task-submit request requires `done` and can include feedback; when present, feedback requires `notes` and can include a `reason_category` of `incomplete_mapping`, `data_quality_issue`, `wrong_area`, or `other`. The changeset-submission request requires `osm_changeset_id`.
 
@@ -104,7 +104,7 @@ Audit responses contain paginated events with event type, project ID, actor, tim
 
 ## What This Does Not Mean
 
-The API specification does not define the permission set for each role, the exact meaning or transition rules for every status, lock-expiration behavior, review criteria, or whether a particular UI exposes every operation. An API route or task status does not by itself mean that data has been published to TDEI or OpenStreetMap.
+The API specification does not define the permission set for each role, the exact meaning or transition rules for every status, lock-expiration behavior, review criteria, or whether a particular User Interface (UI) exposes every operation. An API route or task status does not by itself mean that data has been published to TDEI or OpenStreetMap.
 
 ## How To Use This
 

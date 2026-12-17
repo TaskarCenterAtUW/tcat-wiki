@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-AccessMap can consume a compatible pedestrian-network dataset such as an OpenSidewalks or OS-CONNECT release when that data is configured and supported by the current system. OS-CONNECT releases and AccessMap deployments are separate, so a release is not automatically available in every AccessMap deployment. The resulting routes depend on the dataset, profile, attributes, and routing implementation.
+AccessMap can consume a compatible pedestrian-network dataset such as an OpenSidewalks or OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) release when that data is configured and supported by the current system. OS-CONNECT releases and AccessMap deployments are separate, so a release is not automatically available in every AccessMap deployment. The resulting routes depend on the dataset, profile, attributes, and routing implementation.
 
 ## Significance
 

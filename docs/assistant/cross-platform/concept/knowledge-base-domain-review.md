@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-Domain experts provide the grounded answer and clarify edge cases before AI expands an AKB article.
+Domain experts provide the grounded answer and clarify edge cases before Artificial Intelligence (AI) expands an Assistant Knowledge Base (AKB) article.
 
 ## Significance
 
@@ -56,7 +56,7 @@ Bring difficult or ambiguous stubs to the relevant expert and record the final i
 
 ## Example
 
-A QA/QC specialist distinguishes node betweenness from eigenvector centrality before article expansion.
+A Quality Assurance and Quality Control (QA/QC) specialist distinguishes node betweenness from eigenvector centrality before article expansion.
 
 ## Assistant Guidance
 

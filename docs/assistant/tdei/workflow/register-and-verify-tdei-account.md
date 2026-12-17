@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-Open the TDEI Portal, choose **Register Now**, complete the account form, and verify the email. To sign in, select **TDEI Login** and authenticate with your TDEI account. Use **Forgot Password** for password recovery.
+Open the Transportation Data Exchange Initiative (TDEI) Portal, choose **Register Now**, complete the account form, and verify the email. To sign in, select **TDEI Login** and authenticate with your TDEI account. Use **Forgot Password** for password recovery.
 
 ## Significance
 
@@ -48,7 +48,7 @@ Account verification establishes access to the portal, while project-group membe
 
 ## What This Means
 
-Provide the requested name, email, optional phone, and password, agree to the terms, and create the account. Open the verification email from `admin@tdei.us`; the documented link expires after 12 hours. Resend it if needed. In production, the Portal and Workspaces share an SSO session, so signing in to one normally avoids another credential prompt when you select **TDEI Login** in the other. Each application still creates its own local session.
+Provide the requested name, email, optional phone, and password, agree to the terms, and create the account. Open the verification email from `admin@tdei.us`; the documented link expires after 12 hours. Resend it if needed. In production, the Portal and Workspaces share a Single Sign-On (SSO) session, so signing in to one normally avoids another credential prompt when you select **TDEI Login** in the other. Each application still creates its own local session.
 
 ## What This Does Not Mean
 
@@ -56,7 +56,7 @@ An account alone does not grant access to private project data, services, member
 
 ## How To Use This
 
-Use the current portal URL, check spam if the message does not arrive, and never share the password or API key.
+Use the current portal URL, check spam if the message does not arrive, and never share the password or Application Programming Interface (API) key.
 
 ## Example
 

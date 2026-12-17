@@ -49,7 +49,7 @@ tags:
 
 ## Short Answer
 
-Workspaces offers two export paths: **Download** prepares a local file, while **Upload to TDEI** creates a separate TDEI dataset and leaves the source workspace open for editing and unchanged. To download a local copy, open the workspace's actions menu on the **Dashboard**, select **Export**, choose **Download**, wait for **Save**, then select it.
+Workspaces offers two export paths: **Download** prepares a local file, while **Upload to TDEI** creates a separate Transportation Data Exchange Initiative (TDEI) dataset and leaves the source workspace open for editing and unchanged. To download a local copy, open the workspace's actions menu on the **Dashboard**, select **Export**, choose **Download**, wait for **Save**, then select it.
 
 ## Significance
 
@@ -64,7 +64,7 @@ The native website download follows these steps:
 3. Wait while Workspaces prepares the file; preparation may take a minute. When the button changes to **Save**, select it to download the prepared `.zip` file to your device.
 4. Workspaces processes the download as a background **Dataset-Reformat** job. Check **Jobs** in the TDEI Portal to see its status; the example job is **Completed** and shows **Download Result**.
 
-The downloaded file depends on the workspace type. An OSW workspace produces a `.zip` archive; a GTFS Pathways workspace produces a GTFS Pathways CSV archive.
+The downloaded file depends on the workspace type. An OpenSidewalks (OSW) workspace produces a `.zip` archive; a General Transit Feed Specification (GTFS) Pathways workspace produces a GTFS Pathways Comma-Separated Values (CSV) archive.
 
 ## What This Does Not Mean
 
@@ -82,7 +82,7 @@ The downloaded `workspace-3025-osw-export.zip` archive contains six GeoJSON file
 
 ## Assistant Guidance
 
-First clarify whether the user wants a local file or a TDEI dataset. For local exports, explain the website's **Dashboard** → workspace actions menu → **Export** → **Download** flow, including the preparation wait and the **Save** button. Distinguish **Download** (an OSW `.zip` or a GTFS Pathways CSV archive) from **Upload to TDEI** (a separate TDEI dataset); state that uploading leaves the source workspace open for editing and unchanged. Do not imply that a download validates or publishes data, that an upload automatically releases or makes the dataset public, or that later workspace edits update the uploaded dataset. If output-format details matter, ask whether the workspace is OSW or GTFS Pathways. If the user asks for `.osm`, do not claim the website's native **Download** provides it, and do not request API keys in chat. Cite this page and the linked user-manual instructions for local-download steps, and cite the linked TDEI export and post-export articles for upload requirements and outcomes. Do not infer job completion or specific output contents from a pending or failed job.
+First clarify whether the user wants a local file or a TDEI dataset. For local exports, explain the website's **Dashboard** → workspace actions menu → **Export** → **Download** flow, including the preparation wait and the **Save** button. Distinguish **Download** (an OSW `.zip` or a GTFS Pathways CSV archive) from **Upload to TDEI** (a separate TDEI dataset); state that uploading leaves the source workspace open for editing and unchanged. Do not imply that a download validates or publishes data, that an upload automatically releases or makes the dataset public, or that later workspace edits update the uploaded dataset. If output-format details matter, ask whether the workspace is OSW or GTFS Pathways. If the user asks for `.osm`, do not claim the website's native **Download** provides it, and do not request Application Programming Interface (API) keys in chat. Cite this page and the linked user-manual instructions for local-download steps, and cite the linked TDEI export and post-export articles for upload requirements and outcomes. Do not infer job completion or specific output contents from a pending or failed job.
 
 ## Related Concepts
 

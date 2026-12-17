@@ -53,7 +53,7 @@ Density alone does not establish need, safety, demand, or project priority.
 
 ## How To Use This
 
-Check how POIs were sourced and whether important local destinations are missing.
+Check how Points of Interest (POIs) were sourced and whether important local destinations are missing.
 
 ## Example
 

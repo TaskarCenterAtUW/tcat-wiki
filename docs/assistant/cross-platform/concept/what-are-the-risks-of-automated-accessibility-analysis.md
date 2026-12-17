@@ -57,7 +57,7 @@ Review source dates, coverage, feature definitions, model or processing version,
 
 ## What This Does Not Mean
 
-Automation does not establish accessibility, safety, equity, or ADA compliance. A map or score cannot replace professional judgment, field review, or community participation.
+Automation does not establish accessibility, safety, equity, or Americans with Disabilities Act (ADA) compliance. A map or score cannot replace professional judgment, field review, or community participation.
 
 ## How To Use This
 

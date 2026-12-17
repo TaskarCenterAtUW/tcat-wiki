@@ -43,7 +43,7 @@ tags:
 
 ## Short Answer
 
-The OS-CONNECT data-production process used Prophet, a machine-learning system, to map pedestrian network data from aerial imagery. Human validators then reviewed the mapped data, it was validated against the OpenSidewalks (OSW) schema, and the data was released.
+The OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) data-production process used Prophet, a machine-learning system, to map pedestrian network data from aerial imagery. Human validators then reviewed the mapped data, it was validated against the OpenSidewalks (OSW) schema, and the data was released.
 
 **Process:** Prophet mapping from aerial imagery → human validation → OSW schema validation → release.
 

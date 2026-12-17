@@ -39,7 +39,7 @@ Calculates quality metrics on dataset element tags. Tags are the specific attrib
 
 !!! info
 
-    Example file format: [tag-quality.json](https://raw.githubusercontent.com/TaskarCenterAtUW/TDEI-osw-datasvc-ts/dev/schema/tag-quality.json). OSW tag schema definition: [osw-tag-definition.json](https://github.com/OpenSidewalks/OpenSidewalks-Schema/blob/Audiom/opensidewalks.schema.json#L5).
+    Example file format: [tag-quality.json](https://raw.githubusercontent.com/TaskarCenterAtUW/TDEI-osw-datasvc-ts/dev/schema/tag-quality.json). OSW tag schema definition: [osw-tag-definition.json](https://github.com/OpenSidewalks/OpenSidewalks-Schema/blob/main/opensidewalks.schema.json#L5).
 
 ??? quote "Full job description"
 

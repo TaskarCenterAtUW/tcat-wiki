@@ -55,7 +55,7 @@ The metric does not prove the real-world condition of an intersection or segment
 
 ## How To Use This
 
-Planners can review locations with the highest values as candidates for maintenance investigation, then confirm conditions and alternatives with field evidence and local knowledge. Advocates can use high values to support requests for planners to review or update the pedestrian network. Compare the metric with other QA/QC measures rather than using it as a standalone decision rule.
+Planners can review locations with the highest values as candidates for maintenance investigation, then confirm conditions and alternatives with field evidence and local knowledge. Advocates can use high values to support requests for planners to review or update the pedestrian network. Compare the metric with other Quality Assurance and Quality Control (QA/QC) measures rather than using it as a standalone decision rule.
 
 ## Example
 

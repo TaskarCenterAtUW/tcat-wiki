@@ -34,7 +34,7 @@ related_pages:
 
 ## Short Answer
 
-Partly. Public components include [TDEI Tools](https://github.com/TaskarCenterAtUW/tdei-tools), the [TDEI Backend Service](https://github.com/TaskarCenterAtUW/TDEI-backend-service), [TDEI Gateway](https://github.com/TaskarCenterAtUW/TDEI-gateway), and [TDEI OSW Data Service](https://github.com/TaskarCenterAtUW/TDEI-osw-datasvc-ts). Not every TDEI component is public.
+Partly. Public components include [TDEI Tools](https://github.com/TaskarCenterAtUW/tdei-tools), the [TDEI Backend Service](https://github.com/TaskarCenterAtUW/TDEI-backend-service), [TDEI Gateway](https://github.com/TaskarCenterAtUW/TDEI-gateway), and [TDEI OSW Data Service](https://github.com/TaskarCenterAtUW/TDEI-osw-datasvc-ts). Not every Transportation Data Exchange Initiative (TDEI) component is public.
 
 ## Significance
 
@@ -54,7 +54,7 @@ Use the repository that matches the component in question, and check its README 
 
 ## Example
 
-For TDEI backend processing code, link the [TDEI Backend Service repository](https://github.com/TaskarCenterAtUW/TDEI-backend-service); for the API gateway, link [TDEI Gateway](https://github.com/TaskarCenterAtUW/TDEI-gateway).
+For TDEI backend processing code, link the [TDEI Backend Service repository](https://github.com/TaskarCenterAtUW/TDEI-backend-service); for the Application Programming Interface (API) gateway, link [TDEI Gateway](https://github.com/TaskarCenterAtUW/TDEI-gateway).
 
 ## Assistant Guidance
 

@@ -43,7 +43,7 @@ The viewer documents a known imagery shift that can make mapped edges appear mis
 
 ## Significance
 
-Users may mistake a basemap offset for an error in OS-CONNECT data.
+Users may mistake a basemap offset for an error in OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) data.
 
 ## What This Means
 

@@ -37,7 +37,7 @@ tags:
 
 ## Short Answer
 
-Resolved user questions about reusable product behavior can become AKB candidates; vendor infrastructure and private operational matters generally should not.
+Resolved user questions about reusable product behavior can become Assistant Knowledge Base (AKB) candidates; vendor infrastructure and private operational matters generally should not.
 
 ## Significance
 

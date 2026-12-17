@@ -46,7 +46,7 @@ tags:
 
 ## Short Answer
 
-Choose a released pedestrian-network dataset whose geographic boundary, features, attributes, format, and release information match the ArcGIS task. This may be an OS-CONNECT or OpenSidewalks-compatible TDEI release; verify the current release and available download format before importing it.
+Choose a released pedestrian-network dataset whose geographic boundary, features, attributes, format, and release information match the ArcGIS task. This may be an OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) or OpenSidewalks-compatible Transportation Data Exchange Initiative (TDEI) release; verify the current release and available download format before importing it.
 
 ## Significance
 

@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-TDEI release versioning distinguishes one published state of a dataset from another so users can identify the source used for download, analysis, citation, or comparison. The exact naming and version fields must be read from the current portal metadata.
+Transportation Data Exchange Initiative (TDEI) release versioning distinguishes one published state of a dataset from another so users can identify the source used for download, analysis, citation, or comparison. The exact naming and version fields must be read from the current portal metadata.
 
 ## Significance
 

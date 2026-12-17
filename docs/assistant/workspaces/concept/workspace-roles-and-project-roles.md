@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-TDEI Project Group roles, workspace roles, and Tasking project roles are separate scopes. The Workspaces API uses `lead`, `validator`, and `contributor` for both workspace and Tasking project roles, but does not define a permission mapping between those roles or TDEI Project Group roles.
+Transportation Data Exchange Initiative (TDEI) Project Group roles, workspace roles, and Tasking project roles are separate scopes. The Workspaces Application Programming Interface (API) uses `lead`, `validator`, and `contributor` for both workspace and Tasking project roles, but does not define a permission mapping between those roles or TDEI Project Group roles.
 
 ## Significance
 

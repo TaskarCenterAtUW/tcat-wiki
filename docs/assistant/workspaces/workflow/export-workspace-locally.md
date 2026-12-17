@@ -38,11 +38,11 @@ tags:
 
 ## Short Answer
 
-Use **Download** on the workspace's **Export Workspace** page to save a local file. It prepares a `.zip` containing OSW data for an OSW workspace or a GTFS Pathways CSV archive for a GTFS-Pathways workspace. It does not produce an `.osm` file; for that format, follow the [Workspace Export Guide](../../../workspaces/tutorial/workspace-export.md).
+Use **Download** on the workspace's **Export Workspace** page to save a local file. It prepares a `.zip` containing OpenSidewalks (OSW) data for an OSW workspace or a General Transit Feed Specification (GTFS) Pathways Comma-Separated Values (CSV) archive for a General Transit Feed Specification, Pathways Extension (GTFS-Pathways) workspace. It does not produce an `.osm` file; for that format, follow the [Workspace Export Guide](../../../workspaces/tutorial/workspace-export.md).
 
 ## Significance
 
-The **Download** and **Upload to TDEI** options have different outcomes. Choosing the local-download route helps users get a file without confusing it with starting a TDEI upload.
+The **Download** and **Upload to TDEI** options have different outcomes. Choosing the local-download route helps users get a file without confusing it with starting a Transportation Data Exchange Initiative (TDEI) upload.
 
 ## What This Means
 
@@ -54,13 +54,13 @@ Choosing **Download** does not use the separate **Upload to TDEI** option or sub
 
 ## How To Use This
 
-For the UI download route, follow the [Export a Workspace user-manual section](../../../workspaces/user-manual/export.md):
+For the User Interface (UI) download route, follow the [Export a Workspace user-manual section](../../../workspaces/user-manual/export.md):
 
 1. Open the workspace from the Dashboard, open its actions menu, and select the export option.
 2. On the **Export Workspace** page, select **Download**, then select **Start Preparing File for Download**.
 3. Keep the page open while Workspaces prepares the file. When the button changes to **Save**, select it to download the file to your device.
 
-For an `.osm` file, use the Workspaces Export Script or API instructions in the [Workspace Export Guide](../../../workspaces/tutorial/workspace-export.md).
+For an `.osm` file, use the Workspaces Export Script or Application Programming Interface (API) instructions in the [Workspace Export Guide](../../../workspaces/tutorial/workspace-export.md).
 
 ## Example
 

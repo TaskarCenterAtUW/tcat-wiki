@@ -37,7 +37,7 @@ tags:
 
 ## Short Answer
 
-Download an area of interest from OpenStreetMap, convert it to OSW, and upload the result through the Workspaces workspace-creation flow.
+Download an area of interest from OpenStreetMap, convert it to OpenSidewalks (OSW), and upload the result through the Workspaces workspace-creation flow.
 
 ## Significance
 
@@ -45,7 +45,7 @@ The workflow creates a sandbox for editing and review from an OSM-derived starti
 
 ## What This Means
 
-Use SliceOSM or another approved extract, run the TDEI OSW Convert job from OSM to OSW, then create a Workspaces workspace from the resulting `.zip` and select the project group and OpenSidewalks type.
+Use SliceOSM or another approved extract, run the Transportation Data Exchange Initiative (TDEI) OSW Convert job from OSM to OSW, then create a Workspaces workspace from the resulting `.zip` and select the project group and OpenSidewalks type.
 
 ## What This Does Not Mean
 

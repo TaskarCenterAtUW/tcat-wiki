@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-Agencies should use OS-CONNECT as a documented input for planning, screening, network analysis, prioritization, public engagement, and data review, with the exact use governed by the agency's own requirements and the dataset's quality and scope.
+Agencies should use OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) as a documented input for planning, screening, network analysis, prioritization, public engagement, and data review, with the exact use governed by the agency's own requirements and the dataset's quality and scope.
 
 ## Significance
 

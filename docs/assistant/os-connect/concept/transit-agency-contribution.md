@@ -50,7 +50,7 @@ Define the agency, facilities, feeds, identifiers, dates, licensing, update resp
 
 ## What This Does Not Mean
 
-Contribution does not guarantee that a source is incorporated, that station access is complete, or that pedestrian data can replace GTFS or GTFS Pathways.
+Contribution does not guarantee that a source is incorporated, that station access is complete, or that pedestrian data can replace General Transit Feed Specification (GTFS) or GTFS Pathways.
 
 ## How To Use This
 

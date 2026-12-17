@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-Field validation provides direct or local evidence to check mapped pedestrian features, attributes, connectivity, and current conditions. In OS-CONNECT work, it can identify errors, clarify uncertainty, and help assess whether data fit a particular use.
+Field validation provides direct or local evidence to check mapped pedestrian features, attributes, connectivity, and current conditions. In OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) work, it can identify errors, clarify uncertainty, and help assess whether data fit a particular use.
 
 ## Significance
 

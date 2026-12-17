@@ -41,7 +41,7 @@ tags:
 
 ## Short Answer
 
-In Workspaces, creating a workspace from TDEI selects a dataset and creates a separate copy for editing. Calling this a “check out” describes the copy-and-edit step; the documented workflow is not a lock or an automatic check-in to the source.
+In Workspaces, creating a workspace from Transportation Data Exchange Initiative (TDEI) selects a dataset and creates a separate copy for editing. Calling this a “check out” describes the copy-and-edit step; the documented workflow is not a lock or an automatic check-in to the source.
 
 ## Significance
 

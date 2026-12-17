@@ -52,7 +52,7 @@ Separating analysis from compliance protects agencies and users from treating a 
 
 ## What This Does Not Mean
 
-AccessMap is not an ADA certification, transition plan, legal opinion, or guarantee of access. A complete-looking route does not establish compliance.
+AccessMap is not an Americans with Disabilities Act (ADA) certification, transition plan, legal opinion, or guarantee of access. A complete-looking route does not establish compliance.
 
 ## How To Use This
 

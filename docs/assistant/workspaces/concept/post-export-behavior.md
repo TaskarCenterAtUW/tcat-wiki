@@ -41,7 +41,7 @@ tags:
 
 ## Short Answer
 
-Uploading a workspace through **Upload to TDEI** creates a new TDEI dataset. The workspace remains open for editing and is unchanged by the export; it remains a separate record from both the source dataset and the uploaded result.
+Uploading a workspace through **Upload to TDEI** creates a new Transportation Data Exchange Initiative (TDEI) dataset. The workspace remains open for editing and is unchanged by the export; it remains a separate record from both the source dataset and the uploaded result.
 
 ## Significance
 

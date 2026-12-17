@@ -49,7 +49,7 @@ The dashboard helps users identify the right workspace before editing, reviewing
 
 ## What This Means
 
-Verify the workspace title, Workspace ID, source context, project group, and current status before taking action. Pins are stored in the current browser for the signed-in TDEI user, not as a project-group setting. A dashboard link such as `/dashboard?workspace=123` selects workspace ID `123` when the user can access it.
+Verify the workspace title, Workspace ID, source context, project group, and current status before taking action. Pins are stored in the current browser for the signed-in Transportation Data Exchange Initiative (TDEI) user, not as a project-group setting. A dashboard link such as `/dashboard?workspace=123` selects workspace ID `123` when the user can access it.
 
 ## What This Does Not Mean
 
@@ -57,7 +57,7 @@ Dashboard information does not by itself prove data completeness, current synchr
 
 ## How To Use This
 
-Use the dashboard to select the workspace, then open the task-specific editor or settings workflow. Workspaces uses TDEI SSO through **TDEI Login**. When the session expires, users can sign in again from the recovery prompt and return to the requested page; login and logout changes synchronize across open Workspaces tabs. Do not promise that unsaved edits survive a session expiry.
+Use the dashboard to select the workspace, then open the task-specific editor or settings workflow. Workspaces uses TDEI Single Sign-On (SSO) through **TDEI Login**. When the session expires, users can sign in again from the recovery prompt and return to the requested page; login and logout changes synchronize across open Workspaces tabs. Do not promise that unsaved edits survive a session expiry.
 
 ## Example
 

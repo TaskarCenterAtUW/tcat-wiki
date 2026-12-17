@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-Register for TDEI and obtain the personal API key shown in the Portal dashboard. The Portal guide describes this key as authenticating programmatic access to TDEI data. The production single sign-on (SSO) update changes interactive Portal and Workspaces sign-in; existing login APIs used by scripts remain unchanged. Keep your API key secret, and use official API documentation for current endpoints and request requirements.
+Register for Transportation Data Exchange Initiative (TDEI) and obtain the personal Application Programming Interface (API) key shown in the Portal dashboard. The Portal guide describes this key as authenticating programmatic access to TDEI data. The production single sign-on (SSO) update changes interactive Portal and Workspaces sign-in; existing login APIs used by scripts remain unchanged. Keep your API key secret, and use official API documentation for current endpoints and request requirements.
 
 ## Significance
 

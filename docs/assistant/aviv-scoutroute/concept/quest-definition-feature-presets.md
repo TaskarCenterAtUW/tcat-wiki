@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-A feature preset is a Quest Definition configuration that lets an AVIV ScoutRoute mobile user add a predefined point feature to the map. The preset supplies the feature name, icon, and one or more tags. A separate quest can target those tags and collect more information.
+A feature preset is a Quest Definition configuration that lets an Accessibility Verification, Improved Validation (AVIV) ScoutRoute mobile user add a predefined point feature to the map. The preset supplies the feature name, icon, and one or more tags. A separate quest can target those tags and collect more information.
 
 ## Significance
 

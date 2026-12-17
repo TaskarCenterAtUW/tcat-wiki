@@ -58,7 +58,7 @@ If asked for a public Walksheds source repository, answer that the source code i
 
 ## Assistant Guidance
 
-Answer no. Do not link unrelated or legacy public repositories as if they were the TDEI Walksheds source.
+Answer no. Do not link unrelated or legacy public repositories as if they were the Transportation Data Exchange Initiative (TDEI) Walksheds source.
 
 ## Related Concepts
 

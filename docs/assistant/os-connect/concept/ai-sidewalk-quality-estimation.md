@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-AI may estimate possible sidewalk characteristics from imagery or other data, but an estimate is not the same as a field-measured condition. Whether a current workflow provides such an estimate and how accurate it is must be verified.
+Artificial Intelligence (AI) may estimate possible sidewalk characteristics from imagery or other data, but an estimate is not the same as a field-measured condition. Whether a current workflow provides such an estimate and how accurate it is must be verified.
 
 ## Significance
 

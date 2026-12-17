@@ -47,7 +47,7 @@ Topology determines whether routing and walkshed analysis can reach a feature.
 
 ## What This Means
 
-Inspect both attributes and geometry when diagnosing inaccessible or unreachable areas. QA/QC connectivity and centrality metrics can reveal disconnected, misaligned, or over-simplified network structure even when individual tags look plausible.
+Inspect both attributes and geometry when diagnosing inaccessible or unreachable areas. Quality Assurance and Quality Control (QA/QC) connectivity and centrality metrics can reveal disconnected, misaligned, or over-simplified network structure even when individual tags look plausible.
 
 ## What This Does Not Mean
 
@@ -55,7 +55,7 @@ A nearby feature is not connected merely because its attributes are correct, and
 
 ## How To Use This
 
-Report missing connectors through the OS-CONNECT feedback workflow.
+Report missing connectors through the OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) feedback workflow.
 
 ## Example
 

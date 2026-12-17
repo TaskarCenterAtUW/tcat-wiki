@@ -59,7 +59,7 @@ Basemap tiles can look continuous while the pedestrian network data underneath i
 
 ## How To Use This
 
-Use this explanation when a route or visualization appears to stop unexpectedly. For a specific location, identify the dataset and product involved, inspect the apparent gap, and use the product-specific feedback or correction workflow in AccessMap, Walksheds, or OS-CONNECT documentation when available.
+Use this explanation when a route or visualization appears to stop unexpectedly. For a specific location, identify the dataset and product involved, inspect the apparent gap, and use the product-specific feedback or correction workflow in AccessMap, Walksheds, or OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) documentation when available.
 
 ## Example
 

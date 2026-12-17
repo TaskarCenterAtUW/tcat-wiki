@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-TDEI can assign data-generator roles for formats such as OpenSidewalks, GTFS Pathways, and GTFS-Flex. These roles support work with the corresponding service type.
+Transportation Data Exchange Initiative (TDEI) can assign data-generator roles for formats such as OpenSidewalks, General Transit Feed Specification (GTFS) Pathways, and General Transit Feed Specification, Flex Extension (GTFS-Flex). These roles support work with the corresponding service type.
 
 ## Significance
 

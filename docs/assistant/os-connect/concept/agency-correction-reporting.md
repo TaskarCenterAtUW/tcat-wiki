@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-Agencies should report corrections through the current documented OS-CONNECT or TDEI channel with a precise location, affected feature or attribute, dataset or release, proposed correction, source evidence, and contact for clarification.
+Agencies should report corrections through the current documented OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) or Transportation Data Exchange Initiative (TDEI) channel with a precise location, affected feature or attribute, dataset or release, proposed correction, source evidence, and contact for clarification.
 
 ## Significance
 

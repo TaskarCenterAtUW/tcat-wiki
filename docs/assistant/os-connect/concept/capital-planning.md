@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT can support capital-planning discussions by showing modeled pedestrian-network coverage, accessibility attributes, and potential gaps. It is an input for prioritization and field verification, not a complete project list or funding decision.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) can support capital-planning discussions by showing modeled pedestrian-network coverage, accessibility attributes, and potential gaps. It is an input for prioritization and field verification, not a complete project list or funding decision.
 
 ## Significance
 

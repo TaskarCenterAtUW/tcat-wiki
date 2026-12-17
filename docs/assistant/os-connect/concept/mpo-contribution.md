@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-MPOs can contribute by coordinating regional planning questions, connecting jurisdictions, incorporating pedestrian accessibility into regional analysis, reviewing data coverage, and supporting shared priorities or standards. The appropriate role depends on the MPO's authority and current agreements.
+Metropolitan Planning Organizations (MPOs) can contribute by coordinating regional planning questions, connecting jurisdictions, incorporating pedestrian accessibility into regional analysis, reviewing data coverage, and supporting shared priorities or standards. The appropriate role depends on the MPO's authority and current agreements.
 
 ## Significance
 
@@ -46,7 +46,7 @@ MPOs operate across jurisdictional boundaries and can help align local data and 
 
 ## What This Means
 
-Define the regional question, participating jurisdictions, dataset and release, metrics, source authority, community role, and decision process. Use OS-CONNECT as an input alongside local and regional data.
+Define the regional question, participating jurisdictions, dataset and release, metrics, source authority, community role, and decision process. Use OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) as an input alongside local and regional data.
 
 ## What This Does Not Mean
 

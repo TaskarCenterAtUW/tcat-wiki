@@ -48,11 +48,11 @@ The separation protects private or project-specific data and makes workspace lin
 
 ## What This Means
 
-Check whether data were imported from OSM, how the workspace API is configured, who can access it, and whether an explicit export or publication step exists.
+Check whether data were imported from OSM, how the workspace Application Programming Interface (API) is configured, who can access it, and whether an explicit export or publication step exists.
 
 ## What This Does Not Mean
 
-A workspace edit does not automatically update public OSM, and an OSM edit does not automatically update a workspace or OS-CONNECT release.
+A workspace edit does not automatically update public OSM, and an OSM edit does not automatically update a workspace or OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) release.
 
 ## How To Use This
 

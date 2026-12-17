@@ -42,7 +42,7 @@ tags:
 
 ## Short Answer
 
-Route feedback from each surface — AccessMap, Walksheds, OS-CONNECT viewers, or TDEI tickets — into a triage queue that distinguishes data defects, policy questions, and out-of-scope requests. Respond with transparent timelines where possible.
+Route feedback from each surface — AccessMap, Walksheds, OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) viewers, or Transportation Data Exchange Initiative (TDEI) tickets — into a triage queue that distinguishes data defects, policy questions, and out-of-scope requests. Respond with transparent timelines where possible.
 
 ## Significance
 
@@ -62,7 +62,7 @@ Feedback is a sensor for both quality and communication gaps. Consistent handlin
 
 ## How To Use This
 
-Align labels with your CRM or GIS ticketing system; mirror language used in public privacy notices.
+Align labels with your CRM or Geographic Information System (GIS) ticketing system; mirror language used in public privacy notices.
 
 ## Example
 

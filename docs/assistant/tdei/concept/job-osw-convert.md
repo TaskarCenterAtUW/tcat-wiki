@@ -39,11 +39,11 @@ tags:
 
 ## Short Answer
 
-The OSW Convert job converts an OSW dataset to OSM format, or an OSM dataset to OSW format.
+The OpenSidewalks (OSW) Convert job converts an OSW dataset to OpenStreetMap (OSM) format, or an OSM dataset to OSW format.
 
 ## Significance
 
-The job supports exchange between OSW and OSM workflows. For OSW input, it also enforces the required file-name patterns inside the dataset archive. This check applies to conversion jobs and to workspace creation from a TDEI dataset or an uploaded local OSW file.
+The job supports exchange between OSW and OSM workflows. For OSW input, it also enforces the required file-name patterns inside the dataset archive. This check applies to conversion jobs and to workspace creation from a Transportation Data Exchange Initiative (TDEI) dataset or an uploaded local OSW file.
 
 ## What This Means
 

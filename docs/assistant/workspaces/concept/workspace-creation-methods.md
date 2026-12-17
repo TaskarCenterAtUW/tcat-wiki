@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-Workspaces can be created as a blank workspace, from a TDEI dataset, or from a supported uploaded data file. The current user manual lists OpenSidewalks and GTFS Pathways for blank and file-based creation; TDEI datasets also include Flex, but the manual does not document Flex as a blank or file-upload option.
+Workspaces can be created as a blank workspace, from a Transportation Data Exchange Initiative (TDEI) dataset, or from a supported uploaded data file. The current user manual lists OpenSidewalks and General Transit Feed Specification (GTFS) Pathways for blank and file-based creation; TDEI datasets also include Flex, but the manual does not document Flex as a blank or file-upload option.
 
 ## Significance
 
@@ -60,7 +60,7 @@ Ask where the data currently lives, its format, and the desired destination befo
 
 ## Example
 
-A team creates a blank workspace before data is ready, while another converts an OSM extract to OpenSidewalks format and creates a workspace from file.
+A team creates a blank workspace before data is ready, while another converts an OpenStreetMap (OSM) extract to OpenSidewalks format and creates a workspace from file.
 
 ## Assistant Guidance
 

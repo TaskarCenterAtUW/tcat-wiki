@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-Workspaces is intended for people and organizations that need to create, edit, review, coordinate, or prepare pedestrian and accessibility data in a configured workspace. This may include jurisdictions, planners, GIS staff, project managers, researchers, advocates, and community contributors.
+Workspaces is intended for people and organizations that need to create, edit, review, coordinate, or prepare pedestrian and accessibility data in a configured workspace. This may include jurisdictions, planners, Geographic Information System (GIS) staff, project managers, researchers, advocates, and community contributors.
 
 ## Significance
 

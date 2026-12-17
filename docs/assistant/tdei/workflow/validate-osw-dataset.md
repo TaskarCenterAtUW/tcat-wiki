@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-Open the TDEI Jobs area, create an OSW Validate job, attach the dataset file, and review the result. The job checks the file against the OpenSidewalks schema.
+Open the Transportation Data Exchange Initiative (TDEI) Jobs area, create an OpenSidewalks (OSW) Validate job, attach the dataset file, and review the result. The job checks the file against the OpenSidewalks schema.
 
 ## Significance
 

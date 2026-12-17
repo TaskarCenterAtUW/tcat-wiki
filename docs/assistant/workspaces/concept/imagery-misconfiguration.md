@@ -48,7 +48,7 @@ Misconfiguration can mislead editing and review if users mistake a failed or mis
 
 ## What This Means
 
-Check JSON syntax and schema, raw URLs, layer properties, coordinate alignment, access, attribution, source status, and browser or environment errors. Test with a known location.
+Check JavaScript Object Notation (JSON) syntax and schema, raw URLs, layer properties, coordinate alignment, access, attribution, source status, and browser or environment errors. Test with a known location.
 
 ## What This Does Not Mean
 

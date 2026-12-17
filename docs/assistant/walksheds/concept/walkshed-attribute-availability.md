@@ -48,7 +48,7 @@ Check the current feature and formula interface for supported fields.
 
 ## What This Does Not Mean
 
-A field present in OS-CONNECT is not automatically available for recosting.
+A field present in OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) is not automatically available for recosting.
 
 ## How To Use This
 

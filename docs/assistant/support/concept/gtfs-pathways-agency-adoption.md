@@ -45,7 +45,7 @@ tags:
 
 ## Short Answer
 
-Whether Sound Transit or another agency publishes GTFS Pathways must be checked in that agency's current official feed and documentation. Do not infer publication from a station map or from the existence of pedestrian data.
+Whether Sound Transit or another agency publishes General Transit Feed Specification (GTFS) Pathways must be checked in that agency's current official feed and documentation. Do not infer publication from a station map or from the existence of pedestrian data.
 
 ## Significance
 
@@ -60,7 +60,7 @@ Agency adoption changes over time and affects whether station-internal pathway d
 ## What This Does Not Mean
 
 - An agency's publication of GTFS does not prove that it publishes GTFS Pathways.
-- OS-CONNECT does not establish an agency's current station-pathway publication status.
+- OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) does not establish an agency's current station-pathway publication status.
 
 ## How To Use This
 

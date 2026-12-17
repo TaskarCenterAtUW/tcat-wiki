@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-AVIV ScoutRoute can download data for the visible map area. The current user manual describes this as preparation for limited connectivity and warns that it does not guarantee every app operation will work offline. It describes submitted quest answers as saved to the workspace through changesets, but does not specify an automatic-versus-manual upload setting.
+Accessibility Verification, Improved Validation (AVIV) ScoutRoute can download data for the visible map area. The current user manual describes this as preparation for limited connectivity and warns that it does not guarantee every app operation will work offline. It describes submitted quest answers as saved to the workspace through changesets, but does not specify an automatic-versus-manual upload setting.
 
 ## Significance
 

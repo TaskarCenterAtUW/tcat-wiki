@@ -37,7 +37,7 @@ tags:
 
 ## Short Answer
 
-The documented internal workflow stages state, county, and community data, extracts OSM PBF data with `osmium`, runs `osw task` against a community target GeoJSON, and prepares crossing and sidewalk task-polygon outputs.
+The documented internal workflow stages state, county, and community data, extracts OpenStreetMap (OSM) Protocolbuffer Binary Format (PBF) data with `osmium`, runs `osw task` against a community target GeoJSON, and prepares crossing and sidewalk task-polygon outputs.
 
 ## Significance
 

@@ -50,7 +50,7 @@ Reviewers may classify the comment, request clarification, compare it with sourc
 
 ## What This Does Not Mean
 
-Review does not guarantee acceptance, publication, a response time, or a change to OpenStreetMap, OS-CONNECT, TDEI, or another product. A comment is not automatically authoritative.
+Review does not guarantee acceptance, publication, a response time, or a change to OpenStreetMap, OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT), Transportation Data Exchange Initiative (TDEI), or another product. A comment is not automatically authoritative.
 
 ## How To Use This
 

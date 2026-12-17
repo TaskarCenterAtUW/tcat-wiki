@@ -45,7 +45,7 @@ tags:
 
 ## Short Answer
 
-When GTFS Pathways data are missing, agencies can use OSM or OS-CONNECT for surrounding pedestrian context while separately confirming station-internal pathways with the transit agency. Do not treat either source as an automatic substitute for a current GTFS Pathways feed.
+When General Transit Feed Specification (GTFS) Pathways data are missing, agencies can use OpenStreetMap (OSM) or OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) for surrounding pedestrian context while separately confirming station-internal pathways with the transit agency. Do not treat either source as an automatic substitute for a current GTFS Pathways feed.
 
 ## Significance
 

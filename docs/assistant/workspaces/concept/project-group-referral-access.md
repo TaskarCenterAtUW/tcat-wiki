@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-A project-group referral code or QR code can associate a new TDEI account with a specified project group. If that group has an available workspace, the user can then access the configured project tools.
+A project-group referral code or QR code can associate a new Transportation Data Exchange Initiative (TDEI) account with a specified project group. If that group has an available workspace, the user can then access the configured project tools.
 
 ## Significance
 

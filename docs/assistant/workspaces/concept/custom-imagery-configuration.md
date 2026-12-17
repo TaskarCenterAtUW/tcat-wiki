@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-Custom imagery settings define background layers that can appear in AVIV ScoutRoute. The configuration describes tile sources rather than importing the imagery itself.
+Custom imagery settings define background layers that can appear in Accessibility Verification, Improved Validation (AVIV) ScoutRoute. The configuration describes tile sources rather than importing the imagery itself.
 
 ## Significance
 

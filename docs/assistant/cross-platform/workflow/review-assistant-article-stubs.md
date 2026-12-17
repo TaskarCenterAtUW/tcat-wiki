@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-Choose a stub, establish a grounded short answer, define boundaries, let AI expand only from that answer, and perform human review before saving.
+Choose a stub, establish a grounded short answer, define boundaries, let Artificial Intelligence (AI) expand only from that answer, and perform human review before saving.
 
 ## Significance
 

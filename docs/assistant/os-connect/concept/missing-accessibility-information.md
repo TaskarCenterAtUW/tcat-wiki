@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT may not contain every accessibility detail needed for a particular trip, inventory, planning decision, or compliance process. Missing information can include condition, dimensions, surface quality, slope, crossing operation, temporary barriers, entrances, ownership, inspection history, or lived experience.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) may not contain every accessibility detail needed for a particular trip, inventory, planning decision, or compliance process. Missing information can include condition, dimensions, surface quality, slope, crossing operation, temporary barriers, entrances, ownership, inspection history, or lived experience.
 
 ## Significance
 
@@ -51,7 +51,7 @@ Check the release scope, feature and attribute definitions, source dates, covera
 
 ## What This Does Not Mean
 
-Missing information does not prove that a condition is absent or inaccessible. OS-CONNECT does not certify accessibility, replace an inspection, or establish ADA compliance.
+Missing information does not prove that a condition is absent or inaccessible. OS-CONNECT does not certify accessibility, replace an inspection, or establish Americans with Disabilities Act (ADA) compliance.
 
 ## How To Use This
 

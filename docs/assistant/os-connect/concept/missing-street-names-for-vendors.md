@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-When OSM pedestrian paths lack street names, trip-planning vendors should preserve the pedestrian geometry, inspect documented relationships to nearby streets, and handle missing names transparently. They should not invent a name or claim a particular result without testing the data and consumer behavior.
+When OpenStreetMap (OSM) pedestrian paths lack street names, trip-planning vendors should preserve the pedestrian geometry, inspect documented relationships to nearby streets, and handle missing names transparently. They should not invent a name or claim a particular result without testing the data and consumer behavior.
 
 ## Significance
 

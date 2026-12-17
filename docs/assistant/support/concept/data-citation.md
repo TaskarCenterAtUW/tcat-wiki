@@ -45,7 +45,7 @@ tags:
 
 ## Short Answer
 
-Cite the specific OS-CONNECT or TDEI dataset, publisher or project group when relevant, release or version, date accessed, geographic scope, and format used. Link to the official dataset or documentation when a stable source is available.
+Cite the specific OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) or Transportation Data Exchange Initiative (TDEI) dataset, publisher or project group when relevant, release or version, date accessed, geographic scope, and format used. Link to the official dataset or documentation when a stable source is available.
 
 ## Significance
 

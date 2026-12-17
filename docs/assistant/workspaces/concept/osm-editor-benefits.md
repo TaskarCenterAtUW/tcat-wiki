@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-Existing OSM editors can provide familiar geometry, tagging, validation, and changeset workflows for compatible Workspaces projects. The benefit depends on current editor support, workspace configuration, permissions, and schema.
+Existing OpenStreetMap (OSM) editors can provide familiar geometry, tagging, validation, and changeset workflows for compatible Workspaces projects. The benefit depends on current editor support, workspace configuration, permissions, and schema.
 
 ## Significance
 

@@ -52,7 +52,7 @@ Curb-ramp information can affect whether a crossing appears suitable for a mobil
 
 ## What This Does Not Mean
 
-The setting does not prove that an unselected crossing has a ramp or that a selected crossing is usable. It is not an ADA determination or a substitute for field inspection.
+The setting does not prove that an unselected crossing has a ramp or that a selected crossing is usable. It is not an Americans with Disabilities Act (ADA) determination or a substitute for field inspection.
 
 ## How To Use This
 

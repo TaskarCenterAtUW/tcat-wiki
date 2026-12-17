@@ -57,7 +57,7 @@ This workflow creates the project container and its initial configuration. The p
 ### Open the project creation form
 
 1. Open [Workspaces](https://workspaces.sidewalks.washington.edu/).
-2. Select **TDEI Login** on the Workspaces sign-in page and complete sign-in through TDEI.
+2. Select **TDEI Login** on the Workspaces sign-in page and complete sign-in through Transportation Data Exchange Initiative (TDEI).
 3. Open the [Workspaces dashboard](https://workspaces.sidewalks.washington.edu/dashboard).
 4. Select the relevant **Project Group**.
 5. Select the relevant **Workspace**.
@@ -69,7 +69,7 @@ This workflow creates the project container and its initial configuration. The p
 In **Section 01 - Project Details**, enter the **Project Name**. You can also provide:
 
 - **Description** — optional project information.
-- **Imagery URL** — optional imagery JSON or a URL reference for later validation.
+- **Imagery URL** — optional imagery JavaScript Object Notation (JSON) or a URL reference for later validation.
 
 ### Define the Area of Interest
 
@@ -114,7 +114,7 @@ A project manager selects a project group and workspace, opens **Projects → Ne
 - Distinguish creating the project from generating and saving task areas and from activating the project for contributors.
 - Describe **Lock Timeout** as controlling when a task lock automatically expires; do not assume a time unit that the current project guide does not specify.
 - Cite the [Workspaces project-creation manual](../../../workspaces/user-manual/projects/create.md) for current task-generation and activation steps.
-- Explain that production Workspaces and the TDEI Portal share an SSO session, but each application creates its own local session and applies its own roles and permissions. A redirect during sign-in returns the user to the application they started from; it does not open the other application.
+- Explain that production Workspaces and the TDEI Portal share a Single Sign-On (SSO) session, but each application creates its own local session and applies its own roles and permissions. A redirect during sign-in returns the user to the application they started from; it does not open the other application.
 
 ## Related Concepts
 

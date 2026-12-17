@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-Edits are uploaded back to TDEI through the documented Workspaces export or publication workflow after the workspace changes have been reviewed and the responsible user initiates the operation. Exact steps and permissions depend on the current product configuration.
+Edits are uploaded back to Transportation Data Exchange Initiative (TDEI) through the documented Workspaces export or publication workflow after the workspace changes have been reviewed and the responsible user initiates the operation. Exact steps and permissions depend on the current product configuration.
 
 ## Significance
 

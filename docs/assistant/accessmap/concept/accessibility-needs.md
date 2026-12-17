@@ -52,7 +52,7 @@ Making accessibility considerations visible can help people and agencies compare
 
 ## What This Does Not Mean
 
-AccessMap does not represent every disability, individual need, or physical condition. A profile is not a medical assessment, ADA determination, or guarantee of access.
+AccessMap does not represent every disability, individual need, or physical condition. A profile is not a medical assessment, Americans with Disabilities Act (ADA) determination, or guarantee of access.
 
 ## How To Use This
 

@@ -59,7 +59,7 @@ Tailor roles and gates to the jurisdiction's governance and dataset risk. Record
 
 ## Example
 
-A city assigns a data steward and reviewers, accepts verified community edits in a workspace, and documents the resulting TDEI release.
+A city assigns a data steward and reviewers, accepts verified community edits in a workspace, and documents the resulting Transportation Data Exchange Initiative (TDEI) release.
 
 ## Assistant Guidance
 

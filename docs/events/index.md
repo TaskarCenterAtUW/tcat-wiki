@@ -32,6 +32,12 @@ Visit the [OpenSidewalks Mappy Hours](oswmh/index.md) page for more information,
 
 ### Upcoming Events
 
+_No upcoming events are listed yet._
+
+---
+
+### Past Events
+
 #### State of the Map US 2026
 
 **Name:** State of the Map US 2026
@@ -44,13 +50,7 @@ Visit the [OpenSidewalks Mappy Hours](oswmh/index.md) page for more information,
 
 **Location:** In-person: [The Madison Concourse Hotel and Governor's Club, 1 W Dayton St, Madison, WI 53703, US](https://maps.app.goo.gl/579X4yzt3XRimr6k9)
 
-**Related Content:**
-
-_Content will be added as it becomes available._
-
 ---
-
-### Past Events
 
 #### CSUN 2026
 
@@ -91,7 +91,7 @@ Visit the [CSUN 2026](csun26/index.md) page for more information!
 
 **Name:** Olympia, Connected: Mapping for Mobility in OpenStreetMap
 
-**Organizers:** [MaptimeSEA](https://maptimesea.github.io/), [TCAT](https://tcat.cs.washington.edu/)
+**Organizers:** [MaptimeSEA](https://maptimeseattle.org/), [TCAT](https://tcat.cs.washington.edu/)
 
 **Time:** Thursday, February 12th, 2026 | 6:00 PM PT - 8:00 PM PT
 

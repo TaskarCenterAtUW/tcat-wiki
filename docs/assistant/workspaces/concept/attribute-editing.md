@@ -52,7 +52,7 @@ Open the feature in the workspace editor, change only supported fields using evi
 
 ## What This Does Not Mean
 
-An editable field is not automatically authoritative, and changing an attribute does not prove the physical condition or publish the change to TDEI, OpenStreetMap, or another product.
+An editable field is not automatically authoritative, and changing an attribute does not prove the physical condition or publish the change to Transportation Data Exchange Initiative (TDEI), OpenStreetMap, or another product.
 
 ## How To Use This
 

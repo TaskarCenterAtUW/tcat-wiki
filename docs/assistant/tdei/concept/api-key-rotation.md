@@ -33,7 +33,7 @@ tags:
 
 ## Short Answer
 
-Regenerating a TDEI API key invalidates the previous key immediately. Any integration using the old key must be updated. Confirm the applicable TDEI service and environment before rotating a credential.
+Regenerating a Transportation Data Exchange Initiative (TDEI) Application Programming Interface (API) key invalidates the previous key immediately. Any integration using the old key must be updated. Confirm the applicable TDEI service and environment before rotating a credential.
 
 ## Significance
 

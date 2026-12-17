@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-The `element_type_icon` value in a Long Form Quest Definition tells AVIV ScoutRoute which available icon to use for the targeted element type.
+The `element_type_icon` value in a Long Form Quest Definition tells Accessibility Verification, Improved Validation (AVIV) ScoutRoute which available icon to use for the targeted element type.
 
 ## Significance
 

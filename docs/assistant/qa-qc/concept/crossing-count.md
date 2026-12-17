@@ -59,7 +59,7 @@ Compare crossing counts only when the walkshed inputs are comparable.
 
 ## Example
 
-A crossing reachable from several nearby POIs contributes once after the walksheds are merged.
+A crossing reachable from several nearby Points of Interest (POIs) contributes once after the walksheds are merged.
 
 ## Assistant Guidance
 

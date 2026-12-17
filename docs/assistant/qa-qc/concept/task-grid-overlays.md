@@ -37,7 +37,7 @@ tags:
 
 ## Short Answer
 
-A QA/QC task-grid overlay divides an analysis area into cells associated with pedestrian-network intersections. The overlay can represent how data collection or review tasks were organized.
+A Quality Assurance and Quality Control (QA/QC) task-grid overlay divides an analysis area into cells associated with pedestrian-network intersections. The overlay can represent how data collection or review tasks were organized.
 
 ## Significance
 

@@ -42,7 +42,7 @@ tags:
 
 ## Short Answer
 
-GTFS Pathways is the GTFS component for describing pathways and transfers inside a transit station or stop. It represents entrances, stairs, escalators, elevators, platforms, and other station nodes as a connected network.
+General Transit Feed Specification (GTFS) Pathways is the GTFS component for describing pathways and transfers inside a transit station or stop. It represents entrances, stairs, escalators, elevators, platforms, and other station nodes as a connected network.
 
 It gives transit agencies and trip-planning systems structured information about how riders move through a station, including accessibility details that a general outdoor-focused pedestrian network does not provide by itself.
 
@@ -74,7 +74,7 @@ A transit agency models a station with an elevator entrance, an interior elevato
 
 ## Assistant Guidance
 
-Cite this page and the official GTFS reference when explaining the concept. Verify current agency publication status and feed contents rather than inferring them from a station map. Distinguish GTFS Pathways from OS-CONNECT and OSM. If the question concerns legal compliance or a current physical condition, recommend agency or qualified professional verification.
+Cite this page and the official GTFS reference when explaining the concept. Verify current agency publication status and feed contents rather than inferring them from a station map. Distinguish GTFS Pathways from OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) and OpenStreetMap (OSM). If the question concerns legal compliance or a current physical condition, recommend agency or qualified professional verification.
 
 ## Related Concepts
 

@@ -42,7 +42,7 @@ These values identify the account context used by later portal actions. Checking
 
 ## What This Means
 
-Confirm the active project group and role before managing data or services. Treat the API key as a credential. Refreshing it invalidates the previous key.
+Confirm the active project group and role before managing data or services. Treat the Application Programming Interface (API) key as a credential. Refreshing it invalidates the previous key.
 
 ## What This Does Not Mean
 

@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT can support transit-accessibility analysis by providing pedestrian-network context around stops, stations, and destinations. It should be combined with current transit feeds, station information, accessibility data, and local or field evidence.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) can support transit-accessibility analysis by providing pedestrian-network context around stops, stations, and destinations. It should be combined with current transit feeds, station information, accessibility data, and local or field evidence.
 
 ## Significance
 
@@ -51,7 +51,7 @@ Define stops, entrances, service period, pedestrian profiles, network, release, 
 
 ## What This Does Not Mean
 
-OS-CONNECT does not measure ridership, on-time performance, service quality, or guarantee an accessible transfer. It does not replace agency data or GTFS Pathways where station-internal semantics are required.
+OS-CONNECT does not measure ridership, on-time performance, service quality, or guarantee an accessible transfer. It does not replace agency data or General Transit Feed Specification (GTFS) Pathways where station-internal semantics are required.
 
 ## How To Use This
 

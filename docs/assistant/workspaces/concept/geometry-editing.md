@@ -52,7 +52,7 @@ Select the feature, adjust supported geometry using current imagery or field evi
 
 ## What This Does Not Mean
 
-Editing geometry does not prove a physical condition, certify accessibility, or automatically publish or synchronize the change to TDEI, OpenStreetMap, or downstream products.
+Editing geometry does not prove a physical condition, certify accessibility, or automatically publish or synchronize the change to Transportation Data Exchange Initiative (TDEI), OpenStreetMap, or downstream products.
 
 ## How To Use This
 

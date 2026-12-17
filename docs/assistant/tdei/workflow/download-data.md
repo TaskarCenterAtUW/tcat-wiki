@@ -35,7 +35,7 @@ tags:
 
 ## Short Answer
 
-Browse the TDEI dataset catalog, select the intended dataset and version, choose its action menu, select **Download**, and choose an available format. Record the dataset ID and version alongside the downloaded file.
+Browse the Transportation Data Exchange Initiative (TDEI) dataset catalog, select the intended dataset and version, choose its action menu, select **Download**, and choose an available format. Record the dataset ID and version alongside the downloaded file.
 
 ## Significance
 
@@ -55,7 +55,7 @@ Record the dataset ID, derived ID if present, version, upload timestamp, validit
 
 ## Example
 
-A GIS analyst filters released OSW datasets, selects a jurisdiction version, downloads OSW format, and records the dataset ID beside the file.
+A Geographic Information System (GIS) analyst filters released OpenSidewalks (OSW) datasets, selects a jurisdiction version, downloads OSW format, and records the dataset ID beside the file.
 
 ## Assistant Guidance
 

@@ -36,11 +36,11 @@ tags:
 
 ## Short Answer
 
-Completeness describes how thoroughly pedestrian-relevant features are represented and connected in a dataset for a given area — not whether every real-world condition is captured. It is a data-quality and coverage concept used in reporting and QA/QC, not a legal certification.
+Completeness describes how thoroughly pedestrian-relevant features are represented and connected in a dataset for a given area — not whether every real-world condition is captured. It is a data-quality and coverage concept used in reporting and Quality Assurance and Quality Control (QA/QC), not a legal certification.
 
 ## Significance
 
-Jurisdictions use completeness language in snapshots and plans. Misreading it as "we are done" or "we are ADA compliant" creates liability and public trust issues. A shared definition keeps planners, advocates, and residents aligned.
+Jurisdictions use completeness language in snapshots and plans. Misreading it as "we are done" or "we are Americans with Disabilities Act (ADA) compliant" creates liability and public trust issues. A shared definition keeps planners, advocates, and residents aligned.
 
 ## What This Means
 
@@ -54,7 +54,7 @@ Completeness reflects modeled coverage of the pedestrian network (for example, s
 
 ## How To Use This
 
-Use completeness to prioritize data improvement and to communicate progress. Pair any completeness statement with the QA/QC or methodology reference from the main OS-CONNECT documentation for that release or report.
+Use completeness to prioritize data improvement and to communicate progress. Pair any completeness statement with the QA/QC or methodology reference from the main OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) documentation for that release or report.
 
 ## Example
 

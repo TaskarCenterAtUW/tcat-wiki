@@ -34,7 +34,7 @@ tags:
 
 ## Short Answer
 
-Router construction runs on TCAT infrastructure rather than solely on the user's device.
+Router construction runs on Taskar Center for Accessible Technology (TCAT) infrastructure rather than solely on the user's device.
 
 ## Significance
 

@@ -42,11 +42,11 @@ tags:
 
 ## Short Answer
 
-Workspaces Teams group collaborators within a workspace and are described in existing workflow material as a way to distinguish contributions. The API reference documents team and membership operations, but does not define permission effects or confirm user-interface availability in a particular environment.
+Workspaces Teams group collaborators within a workspace and are described in existing workflow material as a way to distinguish contributions. The Application Programming Interface (API) reference documents team and membership operations, but does not define permission effects or confirm user-interface availability in a particular environment.
 
 ## Significance
 
-Teams can help managers separate contributions when different groups work on different tasks in the same workspace. This supports clearer review and attribution without treating a team as a replacement for TDEI Project Group membership or roles.
+Teams can help managers separate contributions when different groups work on different tasks in the same workspace. This supports clearer review and attribution without treating a team as a replacement for Transportation Data Exchange Initiative (TDEI) Project Group membership or roles.
 
 ## What This Means
 
@@ -56,14 +56,14 @@ Teams can help managers separate contributions when different groups work on dif
 
 ## What This Does Not Mean
 
-- Do not infer workspace access or RBAC permissions from team membership; the API schema does not define those effects.
+- Do not infer workspace access or Role-Based Access Control (RBAC) permissions from team membership; the API schema does not define those effects.
 - A team is not the same as TDEI Project Group membership.
 - A team is not required for editing or viewing a workspace.
 - The API reference at `api.workspaces.sidewalks.washington.edu` documents team routes, but that does not confirm which user-interface features are available in a particular environment.
 
 ## How To Use This
 
-Use Teams when a workspace manager needs to distinguish contributions by group, task, or area. First confirm that contributors have the necessary Workspaces and project-group access; then use the current environment's team workflow if attribution grouping is needed. Verify UI availability before giving interface-specific directions.
+Use Teams when a workspace manager needs to distinguish contributions by group, task, or area. First confirm that contributors have the necessary Workspaces and project-group access; then use the current environment's team workflow if attribution grouping is needed. Verify User Interface (UI) availability before giving interface-specific directions.
 
 ## Example
 

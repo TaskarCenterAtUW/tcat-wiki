@@ -52,7 +52,7 @@ Different people may need different route tradeoffs. Making preferences explicit
 
 ## What This Does Not Mean
 
-An accessibility preference is not a medical judgment, ADA determination, or guarantee that a route is usable. A route can be longer or unavailable because of data and model assumptions.
+An accessibility preference is not a medical judgment, Americans with Disabilities Act (ADA) determination, or guarantee that a route is usable. A route can be longer or unavailable because of data and model assumptions.
 
 ## How To Use This
 

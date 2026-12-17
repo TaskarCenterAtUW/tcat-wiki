@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-TDEI supports interoperability by organizing datasets, identifiers, releases, formats, schemas, processing jobs, and metadata so compatible tools and organizations can exchange and interpret data. The exact compatibility depends on the source, format, schema, version, and consuming workflow.
+Transportation Data Exchange Initiative (TDEI) supports interoperability by organizing datasets, identifiers, releases, formats, schemas, processing jobs, and metadata so compatible tools and organizations can exchange and interpret data. The exact compatibility depends on the source, format, schema, version, and consuming workflow.
 
 ## Significance
 

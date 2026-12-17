@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-After an OS-CONNECT issue report is submitted, it can be reviewed and may be used to investigate a data or product problem. Submission alone does not immediately change the released dataset; a correction must follow the applicable review, update, and release process.
+After an OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) issue report is submitted, it can be reviewed and may be used to investigate a data or product problem. Submission alone does not immediately change the released dataset; a correction must follow the applicable review, update, and release process.
 
 ## Significance
 

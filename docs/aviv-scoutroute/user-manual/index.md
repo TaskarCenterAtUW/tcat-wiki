@@ -25,7 +25,7 @@ _For a list of all guides on the TCAT Wiki, refer to the [Guides List](../../gui
 
 [AVIV ScoutRoute](../index.md) is a mobile application developed by the Taskar Center for Accessible Technology at the University of Washington. It empowers communities to collect and contribute data about pedestrian access and sidewalk conditions.
 
-AVIV ScoutRoute is based on [StreetComplete](https://github.com/westnordost/StreetComplete). Users see an overhead map view with icons representing "quests" - simple surveys for missing pedestrian infrastructure data.
+AVIV ScoutRoute is based on [StreetComplete](https://github.com/streetcomplete/StreetComplete). Users see an overhead map view with icons representing "quests" - simple surveys for missing pedestrian infrastructure data.
 
 !!! note "Platform differences"
 

@@ -48,7 +48,7 @@ The graph model allows routing and analysis tools to construct network relations
 
 ## What This Means
 
-Core entities include Nodes, Edges, and Zones. Custom Nodes, Edges, and Zones extend those graph models; Custom Points, Lines, and Polygons extend the non-network Adjacent models. Edges reference endpoint Nodes with `_u_id` and `_v_id`; Zones reference Nodes with `_w_id`. Data is intended to be largely compatible with OpenStreetMap but may come from other sources. Tags' keys and values follow the OpenStreetMap API's maximum of 255 UTF-8 Unicode code points.
+Core entities include Nodes, Edges, and Zones. Custom Nodes, Edges, and Zones extend those graph models; Custom Points, Lines, and Polygons extend the non-network Adjacent models. Edges reference endpoint Nodes with `_u_id` and `_v_id`; Zones reference Nodes with `_w_id`. Data is intended to be largely compatible with OpenStreetMap but may come from other sources. Tags' keys and values follow the maximum of 255 UTF-8 Unicode code points set by the OpenStreetMap Application Programming Interface (API).
 
 ## What This Does Not Mean
 

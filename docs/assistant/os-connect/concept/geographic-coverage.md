@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT is a Washington State pedestrian network dataset organized into jurisdictional boundaries such as cities, urban growth areas, unincorporated areas, counties, and census-designated places.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) is a Washington State pedestrian network dataset organized into jurisdictional boundaries such as cities, urban growth areas, unincorporated areas, counties, and census-designated places.
 
 ## Significance
 
@@ -46,7 +46,7 @@ Coverage boundaries help users identify which dataset and jurisdiction they are 
 
 ## What This Means
 
-Use the boundary layer and dataset naming suffixes to distinguish coverage. The OS-CONNECT overview and QA/QC manual describe coverage across more than 320 cities and counties. Check the viewer for currently displayed boundaries rather than treating that broad figure as a complete current inventory.
+Use the boundary layer and dataset naming suffixes to distinguish coverage. The OS-CONNECT overview and Quality Assurance and Quality Control (QA/QC) manual describe coverage across more than 320 cities and counties. Check the viewer for currently displayed boundaries rather than treating that broad figure as a complete current inventory.
 
 ## What This Does Not Mean
 

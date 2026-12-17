@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-An AVIV ScoutRoute quest is a small, feature-specific data collection task. A map icon identifies a target such as a bus stop, sidewalk, crossing, intersection, curb, or driveway point and opens configured questions.
+An Accessibility Verification, Improved Validation (AVIV) ScoutRoute quest is a small, feature-specific data collection task. A map icon identifies a target such as a bus stop, sidewalk, crossing, intersection, curb, or driveway point and opens configured questions.
 
 ## Significance
 

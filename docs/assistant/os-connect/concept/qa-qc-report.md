@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-An OS-CONNECT QA/QC report is a standardized analysis of pedestrian-network data for a jurisdiction. It examines completeness, modeled reachability, connectivity, and other indicators of data quality and usefulness.
+An OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) Quality Assurance and Quality Control (QA/QC) report is a standardized analysis of pedestrian-network data for a jurisdiction. It examines completeness, modeled reachability, connectivity, and other indicators of data quality and usefulness.
 
 ## Significance
 

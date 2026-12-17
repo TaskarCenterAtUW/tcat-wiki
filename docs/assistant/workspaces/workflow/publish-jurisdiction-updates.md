@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-To publish jurisdiction updates, establish the source and scope, review and validate workspace edits, export the approved result to the responsible TDEI destination, verify the resulting release, and communicate its version and limitations to users.
+To publish jurisdiction updates, establish the source and scope, review and validate workspace edits, export the approved result to the responsible Transportation Data Exchange Initiative (TDEI) destination, verify the resulting release, and communicate its version and limitations to users.
 
 ## Significance
 

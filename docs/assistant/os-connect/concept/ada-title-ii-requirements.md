@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-This is a legal and program-specific question. OS-CONNECT can help organize or screen pedestrian data for planning, but this knowledge base should not summarize an entity's ADA Title II Part B obligations as a complete legal answer. The applicable requirements depend on the public entity, program, facility, facts, and current law.
+This is a legal and program-specific question. OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) can help organize or screen pedestrian data for planning, but this knowledge base should not summarize an entity's Americans with Disabilities Act (ADA) Title II Part B obligations as a complete legal answer. The applicable requirements depend on the public entity, program, facility, facts, and current law.
 
 ## Significance
 

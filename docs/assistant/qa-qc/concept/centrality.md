@@ -59,7 +59,7 @@ The meaning of a centrality value depends on the feature type, metric, and analy
 
 ## What This Does Not Mean
 
-Centrality does not by itself measure safety, demand, condition, ADA compliance, or project priority.
+Centrality does not by itself measure safety, demand, condition, Americans with Disabilities Act (ADA) compliance, or project priority.
 
 ## How To Use This
 
@@ -71,7 +71,7 @@ If one intersection-centered tile has a higher degree-centrality value than anot
 
 ## Assistant Guidance
 
-Ask which centrality metric and QA/QC Report are involved. Do not treat centrality terms as interchangeable.
+Ask which centrality metric and Quality Assurance and Quality Control (QA/QC) Report are involved. Do not treat centrality terms as interchangeable.
 
 ## Related Concepts
 

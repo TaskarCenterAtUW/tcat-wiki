@@ -40,7 +40,7 @@ Walksheds helps visualize who can reach a school under different travel constrai
 
 ## Significance
 
-SRTS stakeholders need analytics that respect accessibility, not only distance rings.
+Safe Routes to School (SRTS) stakeholders need analytics that respect accessibility, not only distance rings.
 
 ## What This Means
 

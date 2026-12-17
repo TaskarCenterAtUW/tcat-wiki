@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-Inspect the location in the OS-CONNECT viewer, use its issue-reporting control, describe the missing or incorrect geometry, and submit the report.
+Inspect the location in the OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) viewer, use its issue-reporting control, describe the missing or incorrect geometry, and submit the report.
 
 ## Significance
 

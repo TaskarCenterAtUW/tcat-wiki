@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT dataset name suffixes indicate geographic scope. The overview documents `City`, `UGA`, `UI`, `County`, and `CDP` as area types; it describes `County` as broad and says UGA and CDP areas are included within the UI scope. The available overview and Viewer manual do not explain how overlapping datasets are assembled or whether their versions are related.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) dataset name suffixes indicate geographic scope. The overview documents `City`, `UGA`, `UI`, `County`, and `CDP` as area types; it describes `County` as broad and says Urban Growth Area (UGA) and Census-Designated Place (CDP) areas are included within the Unincorporated (UI) scope. The available overview and Viewer manual do not explain how overlapping datasets are assembled or whether their versions are related.
 
 ## Significance
 
@@ -76,7 +76,7 @@ A displayed version number for one dataset does not establish the source version
 
 When selecting a dataset, use the displayed boundary and dataset name to identify the geographic area that matches your question. The overview identifies the suffixes `City`, `County`, `UI`, `UGA`, and `CDP`; verify the selected boundary before analysis.
 
-When comparing overlapping downloads, compare their dataset boundaries and metadata as separate records. If the comparison depends on release timing or exact feature differences, record the TDEI dataset IDs, versions, and upload dates for both datasets rather than treating one as the other's source.
+When comparing overlapping downloads, compare their dataset boundaries and metadata as separate records. If the comparison depends on release timing or exact feature differences, record the Transportation Data Exchange Initiative (TDEI) dataset IDs, versions, and upload dates for both datasets rather than treating one as the other's source.
 
 ## Example
 

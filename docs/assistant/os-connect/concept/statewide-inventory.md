@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT may provide statewide or broad-area pedestrian-network coverage, but whether a specific release is a statewide inventory must be checked in its current scope and metadata.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) may provide statewide or broad-area pedestrian-network coverage, but whether a specific release is a statewide inventory must be checked in its current scope and metadata.
 
 ## Significance
 

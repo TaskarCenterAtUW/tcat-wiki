@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-Use Workspaces when the primary need is collaborative editing and review of a controlled pedestrian or accessibility dataset. Use GIS software when advanced spatial analysis, cartography, transformation, or agency-specific workflows are required; many teams may use both.
+Use Workspaces when the primary need is collaborative editing and review of a controlled pedestrian or accessibility dataset. Use Geographic Information System (GIS) software when advanced spatial analysis, cartography, transformation, or agency-specific workflows are required; many teams may use both.
 
 ## Significance
 

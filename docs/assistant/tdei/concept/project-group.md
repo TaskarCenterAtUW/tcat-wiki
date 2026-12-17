@@ -35,7 +35,7 @@ tags:
 
 ## Short Answer
 
-A TDEI project group is a managed context for members, roles, services, datasets, and related workflows.
+A Transportation Data Exchange Initiative (TDEI) project group is a managed context for members, roles, services, datasets, and related workflows.
 
 ## Significance
 

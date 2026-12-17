@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT can provide a shared pedestrian-data source or release that agencies view, download, transform, and combine with local GIS layers. Local GIS remains the agency's environment for its own records, analysis, validation, and operational decisions.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) can provide a shared pedestrian-data source or release that agencies view, download, transform, and combine with local Geographic Information System (GIS) layers. Local GIS remains the agency's environment for its own records, analysis, validation, and operational decisions.
 
 ## Significance
 
@@ -59,7 +59,7 @@ Use the exact release and metadata, validate imports against known locations, pr
 
 ## Example
 
-An agency overlays an OSW download with its curb-ramp inventory, checks the coordinate system and field meanings, and documents where the sources disagree.
+An agency overlays an OpenSidewalks (OSW) download with its curb-ramp inventory, checks the coordinate system and field meanings, and documents where the sources disagree.
 
 ## Assistant Guidance
 

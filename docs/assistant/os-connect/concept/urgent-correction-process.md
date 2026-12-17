@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-If an agency needs a correction before the next public release, it should document the location, evidence, impact, and urgency and contact the responsible OS-CONNECT steward through the current correction path. The agency may also need a clearly labeled local workaround for an immediate internal decision.
+If an agency needs a correction before the next public release, it should document the location, evidence, impact, and urgency and contact the responsible OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) steward through the current correction path. The agency may also need a clearly labeled local workaround for an immediate internal decision.
 
 ## Significance
 
@@ -54,7 +54,7 @@ Urgent needs can affect safety, planning, or public communication, but accelerat
 
 ## What This Does Not Mean
 
-Urgency does not guarantee acceptance, a special queue, or a release date. A local overlay is not the same as an update to OS-CONNECT, TDEI, OpenStreetMap, or downstream products.
+Urgency does not guarantee acceptance, a special queue, or a release date. A local overlay is not the same as an update to OS-CONNECT, Transportation Data Exchange Initiative (TDEI), OpenStreetMap, or downstream products.
 
 ## How To Use This
 

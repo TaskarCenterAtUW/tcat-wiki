@@ -43,7 +43,7 @@ tags:
 
 ## Short Answer
 
-Choose the latest appropriate released dataset whose boundary, features, attributes, and quality information match the planning question. For pedestrian-network planning, this may be OS-CONNECT or an OpenSidewalks-compatible TDEI release.
+Choose the latest appropriate released dataset whose boundary, features, attributes, and quality information match the planning question. For pedestrian-network planning, this may be OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) or an OpenSidewalks-compatible Transportation Data Exchange Initiative (TDEI) release.
 
 ## Significance
 
@@ -51,7 +51,7 @@ Dataset selection affects whether results can be interpreted and reproduced.
 
 ## What This Means
 
-Check geographic scope, release date, source, version, completeness, QA/QC information, and intended use before analysis.
+Check geographic scope, release date, source, version, completeness, Quality Assurance and Quality Control (QA/QC) information, and intended use before analysis.
 
 ## What This Does Not Mean
 

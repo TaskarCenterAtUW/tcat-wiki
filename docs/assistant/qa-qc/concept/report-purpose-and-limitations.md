@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-A QA/QC report helps planners and engineers assess mapped pedestrian-network contents, attribute completeness, connectivity, and potential priority locations. Its walksheds and point-of-interest (POI) analysis support area-level planning, not individual point-to-point route guidance.
+A Quality Assurance and Quality Control (QA/QC) report helps planners and engineers assess mapped pedestrian-network contents, attribute completeness, connectivity, and potential priority locations. Its walksheds and point-of-interest (POI) analysis support area-level planning, not individual point-to-point route guidance.
 
 ## Significance
 

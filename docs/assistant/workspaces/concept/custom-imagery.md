@@ -56,11 +56,11 @@ Adding imagery does not make the source authoritative, current, or suitable for 
 
 ## How To Use This
 
-Use the workspace settings and current ASR imagery-list documentation, keep raw configuration and version records, and report failures with the source and environment.
+Use the workspace settings and current AVIV ScoutRoute (ASR) imagery-list documentation, keep raw configuration and version records, and report failures with the source and environment.
 
 ## Example
 
-A manager adds an approved local imagery source using a validated JSON definition, checks that contributors can load it, and records its date and attribution.
+A manager adds an approved local imagery source using a validated JavaScript Object Notation (JSON) definition, checks that contributors can load it, and records its date and attribution.
 
 ## Assistant Guidance
 

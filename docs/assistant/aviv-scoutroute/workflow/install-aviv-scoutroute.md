@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-Register or sign in to a TDEI account, install AVIV ScoutRoute for Android or iOS, grant required permissions, and then use the project's access instructions to join its project group and workspace.
+Register or sign in to a Transportation Data Exchange Initiative (TDEI) account, install Accessibility Verification, Improved Validation (AVIV) ScoutRoute for Android or iOS, grant required permissions, and then use the project's access instructions to join its project group and workspace.
 
 ## Significance
 

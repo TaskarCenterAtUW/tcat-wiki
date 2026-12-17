@@ -52,7 +52,7 @@ Manual wheelchair users may face route constraints that general walking routing 
 
 ## What This Does Not Mean
 
-Profile support is not a guarantee that a route is usable, comfortable, or safe. It does not replace personal knowledge, field verification, medical advice, or an ADA assessment.
+Profile support is not a guarantee that a route is usable, comfortable, or safe. It does not replace personal knowledge, field verification, medical advice, or an Americans with Disabilities Act (ADA) assessment.
 
 ## How To Use This
 

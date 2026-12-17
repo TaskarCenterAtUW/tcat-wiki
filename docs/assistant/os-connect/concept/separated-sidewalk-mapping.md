@@ -62,7 +62,7 @@ Use imagery, local knowledge, and field verification for ambiguous or high-conse
 
 ## Example
 
-An OSM mapper sees a sidewalk set back from the roadway, traces it separately, maps the crosswalk connector, and records the adjacent street relationship for downstream users.
+An OpenStreetMap (OSM) mapper sees a sidewalk set back from the roadway, traces it separately, maps the crosswalk connector, and records the adjacent street relationship for downstream users.
 
 ## Assistant Guidance
 

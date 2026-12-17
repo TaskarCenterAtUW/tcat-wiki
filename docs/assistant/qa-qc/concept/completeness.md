@@ -68,7 +68,7 @@ Suppose 80 of 100 mapped curb elements have a `type` attribute. The dataset's co
 
 ## Assistant Guidance
 
-Explain completeness as dataset attribute coverage. State the attribute and denominator when they are known. Distinguish attribute presence from real-world prevalence, accuracy, physical condition, and ADA compliance. If the report does not identify the attribute or denominator, ask for that context before interpreting the percentage.
+Explain completeness as dataset attribute coverage. State the attribute and denominator when they are known. Distinguish attribute presence from real-world prevalence, accuracy, physical condition, and Americans with Disabilities Act (ADA) compliance. If the report does not identify the attribute or denominator, ask for that context before interpreting the percentage.
 
 ## Related Concepts
 

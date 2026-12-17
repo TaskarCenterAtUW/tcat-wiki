@@ -60,7 +60,7 @@ A planner runs the same stop with pedestrian and wheelchair-oriented profiles an
 
 ## Assistant Guidance
 
-Do not infer profile availability or meaning from a similarly named setting in another TCAT product.
+Do not infer profile availability or meaning from a similarly named setting in another Taskar Center for Accessible Technology (TCAT) product.
 
 ## Related Concepts
 

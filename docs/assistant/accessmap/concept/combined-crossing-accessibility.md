@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-AccessMap may represent a crossing as inaccessible when a required curb ramp is missing on either side. OS-CONNECT provides more detailed inspection of individual curb-ramp features.
+AccessMap may represent a crossing as inaccessible when a required curb ramp is missing on either side. OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) provides more detailed inspection of individual curb-ramp features.
 
 ## Significance
 

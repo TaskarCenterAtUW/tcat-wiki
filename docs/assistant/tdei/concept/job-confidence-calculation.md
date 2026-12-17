@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-The Confidence Calculation job computes confidence values for a dataset according to the current TDEI processing configuration.
+The Confidence Calculation job computes confidence values for a dataset according to the current Transportation Data Exchange Initiative (TDEI) processing configuration.
 
 ## Significance
 

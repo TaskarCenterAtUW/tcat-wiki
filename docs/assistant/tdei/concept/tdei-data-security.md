@@ -41,7 +41,7 @@ tags:
 
 ## Short Answer
 
-TDEI servers are hosted in the US-East zone in Microsoft Azure. TDEI APIs use HTTPS, and Azure manages their TLS certificates.
+Transportation Data Exchange Initiative (TDEI) servers are hosted in the US-East zone in Microsoft Azure. TDEI Application Programming Interfaces (APIs) use HTTPS, and Azure manages their TLS certificates.
 
 Data at rest is encrypted. When sidewalk data is exchanged, the sidewalk data itself is not encrypted. User information is encrypted.
 
