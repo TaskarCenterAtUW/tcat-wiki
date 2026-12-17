@@ -1,4 +1,4 @@
-zensical==0.1.6
+zensical==0.1.7
 pillow
 pytest
 pyyaml
