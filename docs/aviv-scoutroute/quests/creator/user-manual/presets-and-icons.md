@@ -87,6 +87,9 @@ Element Presets make it easier to add a common element structure to the definiti
 
 If no matching element preset is available, enter the element values manually as described in [Elements](elements.md).
 
+![Quest Definition Creator Element Presets menu listing common element presets such as Sidewalk, Curb Ramp, and Pedestrian Crossing](../../../../resources/images/aviv-scoutroute/quests/creator/user-manual/presets-and-icons/03-element-presets-light.avif#only-light)
+![Quest Definition Creator Element Presets menu listing common element presets such as Sidewalk, Curb Ramp, and Pedestrian Crossing](../../../../resources/images/aviv-scoutroute/quests/creator/user-manual/presets-and-icons/03-element-presets-dark.avif#only-dark)
+
 ---
 
 ### Use Quest Presets
@@ -99,6 +102,9 @@ If no matching element preset is available, enter the element values manually as
 4. **Review** every generated ID, title, description, type, tag, choice, and dependency
 
 If the editor says that no quest presets are configured for the element type, add the quests manually by following [Quests](quests.md).
+
+![Quest Definition Creator Quest Presets menu listing compatible sidewalk quest presets grouped by topic](../../../../resources/images/aviv-scoutroute/quests/creator/user-manual/presets-and-icons/04-quest-presets-light.avif#only-light)
+![Quest Definition Creator Quest Presets menu listing compatible sidewalk quest presets grouped by topic](../../../../resources/images/aviv-scoutroute/quests/creator/user-manual/presets-and-icons/04-quest-presets-dark.avif#only-dark)
 
 ---
 
