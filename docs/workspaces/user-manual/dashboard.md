@@ -54,13 +54,13 @@ Pins are saved in the current browser for the signed-in TDEI user. They are not 
 The **Workspace Information** panel includes:
 
 - **Projects** — the number of projects in the workspace
-- **TDEI Dataset Version** — the version associated with the workspace
+- **TDEI Dataset Version** — the TDEI dataset version recorded for the workspace, or **N/A** when there is none
 - **Workspace ID** — the identifier to use when referring to or opening this workspace
 - **Updated At** — the most recent update time
 - **Created By** — the user who created the workspace
-- **My Role** — your role in the workspace
-- **App Access** — whether application access is enabled or disabled
-- **From TDEI Dataset ID** — the source TDEI dataset identifier, when applicable
+- **My Role** — your role in the workspace, listed after any **POC** or **Data Generator** role you have in its project group
+- **App Access** — whether external apps such as AVIV ScoutRoute can use the workspace: **Disabled**, **Public**, or **Project Group Only**
+- **From TDEI Dataset ID** — the source TDEI dataset identifier, or **N/A** when the workspace was not created from a TDEI dataset
 - **TDEI Project Group ID** — the TDEI project group identifier
 
 When the workspace has no dataset-area metadata, the panel displays **No dataset area has been set for this workspace.** This metadata notice is separate from the map preview: when a workspace has no map data, the preview displays **This workspace is empty.**
@@ -82,15 +82,16 @@ The available actions depend on the workspace status and your role. The dashboar
 
 For an OSW workspace, **Rapid Editor** is a split button. Select **Rapid Editor** to open the workspace in Rapid 3, or open its menu and select **Rapid 2 (legacy)** to use Rapid 2. The menu lists **Rapid 3 (default)** first. GTFS-Pathways and GTFS-Flex workspaces show a single editor button with no version choice.
 
-When a workspace is still setting up, workspace actions may be disabled until setup finishes.
+While a workspace is still setting up, every action except **Refresh workspace status** is disabled.
 
 Open **More workspace actions** to access:
 
 - **Review** — open the workspace review interface
-- **Export** — open workspace export options
+- **Export** — open workspace export options; unavailable while the workspace is empty
+- **Merge** — combine the workspace with another one created from the same TDEI dataset in the same project group; available to workspace owners only
 - **Settings** — open workspace settings
 
-The **My Role** value in **Workspace Information** helps explain why some actions are unavailable. A **Member** can work with workspace data, but role-restricted actions such as reviewing changesets, changing settings, or uploading an export to TDEI require the appropriate workspace or TDEI project-group role.
+The **My Role** value in **Workspace Information** helps explain why some actions are unavailable. Any role can open **Review**, but only a **Validator** or **Owner** can resolve changesets and feedback. Only an **Owner** can merge the workspace or change its settings. Uploading an export to TDEI requires the **POC** role or the matching **Data Generator** role in a TDEI project group.
 
 ---
 

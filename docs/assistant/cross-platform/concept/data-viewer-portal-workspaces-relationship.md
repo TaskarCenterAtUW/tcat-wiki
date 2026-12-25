@@ -55,7 +55,7 @@ tags:
 
 ## Short Answer
 
-The Transportation Data Exchange Initiative (TDEI) Portal manages datasets, services, jobs, and releases. Workspaces supports focused collaborative editing, Accessibility Verification, Improved Validation (AVIV) ScoutRoute collects targeted mobile answers, and the viewer displays released datasets. In production, the Portal and Workspaces share a single sign-on (SSO) session, while each application creates its own local session.
+The Transportation Data Exchange Initiative (TDEI) Portal manages datasets, services, jobs, and releases. Workspaces supports focused collaborative editing, AVIV ScoutRoute collects targeted mobile answers, and the viewer displays released datasets. In production, the Portal and Workspaces share a single sign-on (SSO) session, while each application creates its own local session.
 
 ## Significance
 

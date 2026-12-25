@@ -25,7 +25,7 @@ assistant_behavior:
     requires_citation: true
     abstain_if_missing_context: true
 related_pages:
-    - assistant/walksheds/concept/elevation-routing-effects.md
+    - assistant/os-connect/concept/elevation-routing-effects.md
     - assistant/walksheds/concept/network-assumptions.md
     - assistant/walksheds/concept/walkshed-limitations.md
 tags:

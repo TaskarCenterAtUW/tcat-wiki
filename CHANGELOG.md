@@ -6,6 +6,22 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/) and [Conventional Commits](https://www.conventionalcommits.org/).
 
+## v17.9.4 (2026-12-24)
+
+### Changed
+
+- **Wiki**: Added custom icons to the Element Type Icon Guide
+
+### Fixed
+
+- **Wiki**: Updated outdated Workspaces creation steps in the Create a Workspace guide and the Import OSM Data tutorial
+- **Wiki**: Stopped expanding "AVIV" in the AVIV ScoutRoute name in knowledge base articles
+- **Wiki**: Corrected knowledge base articles on OS-CONNECT downloads, AVIV ScoutRoute app access, batch walksheds, quest icons, and QA/QC imagery dates
+- **Wiki**: Fixed references to renamed or missing articles across the knowledge base
+- **Wiki**: Corrected the App Access values in the Workspaces Dashboard guide
+- **Wiki**: Added the Merge action and corrected role permissions, disabled actions, and N/A values in the Workspaces Dashboard guide
+- **Wiki**: Fixed a broken link on the OpenSidewalks page
+
 ## v17.9.3 (2026-12-24)
 
 ### Fixed

@@ -28,7 +28,7 @@ assistant_behavior:
 related_pages:
     - assistant/cross-platform/concept/ada-compliance-boundaries.md
     - assistant/walksheds/concept/walkshed-limitations.md
-    - assistant/walksheds/concept/field-validation.md
+    - assistant/os-connect/concept/field-validation.md
 tags:
     - Assistant
 ---

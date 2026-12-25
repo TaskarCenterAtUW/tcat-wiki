@@ -28,7 +28,7 @@ assistant_behavior:
     abstain_if_missing_context: true
 related_pages:
     - assistant/flexr/index.md
-    - assistant/flexr/concept/what-is-flexr.md
+    - assistant/flexr/concept/flexr.md
 tags:
     - Assistant
 ---

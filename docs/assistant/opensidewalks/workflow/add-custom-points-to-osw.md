@@ -28,7 +28,7 @@ assistant_behavior:
     abstain_if_missing_context: true
 related_pages:
     - ../concept/custom-entities.md
-    - ../concept/adjacent-and-custom-entities.md
+    - ../concept/adjacent-vs-custom-entities.md
     - ../concept/coordinate-system-and-serialization.md
     - ../../../opensidewalks/schema/custom-points-in-osw.md
 tags:

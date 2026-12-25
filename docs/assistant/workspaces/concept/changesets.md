@@ -28,12 +28,12 @@ assistant_behavior:
     abstain_if_missing_context: true
 related_pages:
     - assistant/workspaces/index.md
-    - assistant/workspaces/how-are-changesets-tracked.md
-    - assistant/workspaces/how-can-edits-be-audited.md
-    - assistant/workspaces/what-metadata-is-stored-for-edits.md
+    - assistant/workspaces/concept/changeset-tracking.md
+    - assistant/workspaces/concept/edit-auditing.md
+    - assistant/workspaces/concept/edit-metadata.md
     - assistant/workspaces/concept/tasking-projects-and-tasks.md
     - assistant/workspaces/concept/workspaces-api.md
-    - assistant/workspaces/how-can-users-inspect-edit-history.md
+    - assistant/workspaces/concept/edit-history.md
 tags:
     - Assistant
 ---
@@ -44,7 +44,7 @@ tags:
 
 ## Short Answer
 
-In Workspaces, a **changeset** is a group of edits uploaded together and recorded for review and history. When edits are submitted to a workspace, Workspaces records them in changesets; Accessibility Verification, Improved Validation (AVIV) ScoutRoute quest answers are committed to the workspace through a changeset when submitted. Available details can include the editor, author, timestamps, comment, source, imagery, and affected elements.
+In Workspaces, a **changeset** is a group of edits uploaded together and recorded for review and history. When edits are submitted to a workspace, Workspaces records them in changesets; AVIV ScoutRoute quest answers are committed to the workspace through a changeset when submitted. Available details can include the editor, author, timestamps, comment, source, imagery, and affected elements.
 
 ## Significance
 

@@ -32,7 +32,7 @@ assistant_behavior:
     abstain_if_missing_context: true
 related_pages:
     - assistant/support/index.md
-    - assistant/intents/support-intents.md
+    - assistant/intents.md
 tags:
     - Assistant
 ---

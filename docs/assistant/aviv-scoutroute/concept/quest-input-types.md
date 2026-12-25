@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-Accessibility Verification, Improved Validation (AVIV) ScoutRoute quests can use exclusive choice, numeric entry, multiple choice, and free-form text inputs. Some quests also request a location photo. The available questions and options depend on the configured quest.
+AVIV ScoutRoute quests can use exclusive choice, numeric entry, multiple choice, and free-form text inputs. Some quests also request a location photo. The available questions and options depend on the configured quest.
 
 ## Significance
 

@@ -41,7 +41,7 @@ tags:
 
 ## Short Answer
 
-Workspaces provides a modified Rapid editor for OpenSidewalks (OSW) datasets and a different modified Rapid editor for General Transit Feed Specification, Pathways Extension (GTFS-Pathways) datasets. Rapid is an extended version of the OpenStreetMap iD editor, but standalone iD is not a separate documented Workspaces connection. Workspaces also supports a documented Java OpenStreetMap Editor (JOSM) desktop workflow and Accessibility Verification, Improved Validation (AVIV) ScoutRoute for configured mobile quest contributions.
+Workspaces provides a modified Rapid editor for OpenSidewalks (OSW) datasets and a different modified Rapid editor for General Transit Feed Specification, Pathways Extension (GTFS-Pathways) datasets. Rapid is an extended version of the OpenStreetMap iD editor, but standalone iD is not a separate documented Workspaces connection. Workspaces also supports a documented Java OpenStreetMap Editor (JOSM) desktop workflow and AVIV ScoutRoute for configured mobile quest contributions.
 
 ## Significance
 

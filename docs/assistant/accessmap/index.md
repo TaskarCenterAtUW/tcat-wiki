@@ -60,13 +60,13 @@ AccessMap is TCAT's most visible public-facing routing tool. Users and planners 
 
 ## How To Use This
 
-**Agents**: For profile questions, retrieve `accessmap/what-routing-profiles-are-available.md`. For comparison questions (vs. Google Maps, Apple Maps), retrieve the appropriate `why-does-accessmap-differ-from-*.md` page. For slope and curb ramp questions, retrieve `how-are-slopes-incorporated-into-routing.md` and `how-are-curb-ramps-incorporated-into-routing.md`.
+**Agents**: For profile questions, start with [What routing profiles are available?](concept/routing-profiles.md). For comparison questions, use the page for that product: [Google Maps](concept/google-maps-comparison.md), [Apple Maps](concept/comparison-apple-maps.md), or [HERE](concept/here-routing-comparison.md). For slope and curb ramp questions, use [How are slopes incorporated into routing?](concept/slope-routing.md) and [How are curb ramps incorporated into routing?](concept/curb-ramp-routing.md).
 
-**Authors**: Start with high-priority pages: `what-is-accessmap.md`, `what-routing-profiles-are-available.md`, and `how-is-accessmap-different-from-google-maps.md`. These are the most frequently asked questions.
+**Authors**: Start with high-priority pages: [What is AccessMap?](concept/accessmap.md), [What routing profiles are available?](concept/routing-profiles.md), and [How is AccessMap different from Google Maps?](concept/google-maps-comparison.md). These are the most frequently asked questions.
 
 ## Example
 
-A city planner asks: _"Can AccessMap help us identify critical pedestrian corridors?"_ Retrieve `accessmap/how-can-agencies-identify-critical-pedestrian-corridors.md`.
+A city planner asks: _"Can AccessMap help us identify critical pedestrian corridors?"_ Retrieve [How can agencies identify critical pedestrian corridors?](concept/critical-pedestrian-corridors.md).
 
 ## Assistant Guidance
 

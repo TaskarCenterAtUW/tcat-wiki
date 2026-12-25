@@ -1,10 +1,10 @@
 ---
 uid: 8cb5f06e-6a24-4cc0-b8c2-073769f7a6d6
-title: What is Aviv ScoutRoute?
+title: What is AVIV ScoutRoute?
 slug: aviv-scoutroute
 doc_type: concept
 questions:
-    - What is Aviv ScoutRoute?
+    - What is AVIV ScoutRoute?
 audiences:
     - planner
     - jurisdiction
@@ -29,18 +29,18 @@ assistant_behavior:
 related_pages:
     - assistant/workspaces/concept/workspace-app-access-default.md
     - assistant/workspaces/concept/mobile-point-feature-creation.md
-    - assistant/workspaces/concept/quest-definition-application.md
+    - assistant/aviv-scoutroute/concept/quest-definition-application.md
 tags:
     - Assistant
 ---
 
 <!-- @format -->
 
-# What is Aviv ScoutRoute?
+# What is AVIV ScoutRoute?
 
 ## Short Answer
 
-Accessibility Verification, Improved Validation (AVIV) ScoutRoute is a mobile volunteerism app, formerly called GoInfoGame, based on StreetComplete and used to collect pedestrian and accessibility information in configured workspaces. Current app features, quests, and workspace behavior are version- and configuration-dependent.
+AVIV ScoutRoute is a mobile volunteerism app, formerly called GoInfoGame, based on StreetComplete and used to collect pedestrian and accessibility information in configured workspaces. Current app features, quests, and workspace behavior are version- and configuration-dependent.
 
 ## Significance
 

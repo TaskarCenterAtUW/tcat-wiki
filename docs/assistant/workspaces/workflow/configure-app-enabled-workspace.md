@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-Open workspace settings, configure or paste the quest definition, enable external app access, save, and verify the workspace in Accessibility Verification, Improved Validation (AVIV) ScoutRoute.
+Open workspace settings, configure or paste the quest definition, enable external app access, save, and verify the workspace in AVIV ScoutRoute.
 
 ## Significance
 

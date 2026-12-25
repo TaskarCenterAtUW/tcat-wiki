@@ -53,7 +53,7 @@ Upgrading through the Creator can apply a supported schema-version change while 
 3. If the Creator offers an upgrade, select it.
 4. Review the updated definition in the live preview and validation panels.
 5. Inspect the generated JavaScript Object Notation (JSON) and export the upgraded definition.
-6. Update the intended workspace configuration and reload the configuration in Accessibility Verification, Improved Validation (AVIV) ScoutRoute before testing.
+6. Update the intended workspace configuration and reload the configuration in AVIV ScoutRoute before testing.
 
 The upgrade control is available only when the Creator supports the relevant compatibility path. If no upgrade is offered, do not assume that manually changing the version field is sufficient.
 

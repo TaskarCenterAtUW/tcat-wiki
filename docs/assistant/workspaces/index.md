@@ -49,8 +49,7 @@ Workspaces is the primary way external contributors interact with TCAT's pedestr
 
 ## What This Means
 
-- **Questions** (`workspaces/*.md`) address specific user queries about Workspaces features, roles, workflows, and relationships with other products.
-- **Concepts** explain core mechanisms such as sandbox governance, dataset lineage, imagery layers, and the [Workspaces API resource model](concept/workspaces-api.md).
+- **Concepts** (`workspaces/concept/`) answer questions about Workspaces features, roles, and relationships with other products, and explain core mechanisms such as sandbox governance, dataset lineage, imagery layers, and the [Workspaces API resource model](concept/workspaces-api.md).
 - **Policies** (this page's frontmatter) define what assistants should and should not claim about Workspaces data authority and editing scope.
 - **Workflows** (`workspaces/workflow/`) provide step-level guidance for common Workspaces tasks: creating workspaces from TDEI data or OSM, editing accessibility features, configuring imagery layers, inviting a team, reviewing edits, and exporting to TDEI.
 
@@ -61,13 +60,13 @@ Workspaces is the primary way external contributors interact with TCAT's pedestr
 
 ## How To Use This
 
-**Agents**: Filter `dispatch.md` by `workspaces/` path prefix. Prioritize pages with `retrieval_priority: high`. For questions about specific features, prefer the narrowest matching page over this index. For task-sequence questions ("how do I do X?"), match to the closest workflow page — for example, imagery configuration → `workspaces/workflow/configure-imagery-layers.md`; team invitations → `workspaces/workflow/invite-a-team-to-a-workspace.md`; exporting → `workspaces/workflow/export-workspace-edits-to-tdei.md`.
+**Agents**: Filter `dispatch.md` by `workspaces/` path prefix. Prioritize pages with `retrieval_priority: high`. For questions about specific features, prefer the narrowest matching page over this index. For task-sequence questions ("how do I do X?"), match to the closest workflow page — for example, imagery configuration → `workspaces/workflow/configure-imagery-layers.md`; team invitations → `workspaces/workflow/invite-to-workspace-team.md`; exporting → `workspaces/workflow/export-workspace-edits-to-tdei.md`.
 
 **Authors**: See the [dispatch](../dispatch.md) for the full file list and status.
 
 ## Example
 
-A planner asks: _"What happens when I export my workspace?"_ Retrieve `workspaces/what-happens-during-export.md` and `workspaces/what-happens-after-export-to-tdei.md` for a complete answer.
+A planner asks: _"What happens when I export my workspace?"_ Retrieve [What happens during export?](concept/export-process.md) and [What happens after export to TDEI?](concept/post-export-behavior.md) for a complete answer.
 
 ## Assistant Guidance
 

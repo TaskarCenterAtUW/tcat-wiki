@@ -50,7 +50,7 @@ The Quality Assurance and Quality Control (QA/QC) analysis for OpenSidewalks COn
 
 ## Significance
 
-Understanding the limitations of QA/QC analysis is critical for planners, jurisdictions, and advocates who rely on OS-CONNECT data to make decisions. Mistaking a completeness score for ADA compliance could lead agencies to misallocate resources or incorrectly claim regulatory conformance. Recognizing that the underlying imagery is from 2023 — not current — prevents jurisdictions from assuming the data captures recent construction, sidewalk repairs, or curb ramp installations. For advocates, knowing that Walkshed metrics are POI-based helps avoid overstating reachability to destinations that may not be included in the analysis.
+Understanding the limitations of QA/QC analysis is critical for planners, jurisdictions, and advocates who rely on OS-CONNECT data to make decisions. Mistaking a completeness score for ADA compliance could lead agencies to misallocate resources or incorrectly claim regulatory conformance. Recognizing that the underlying imagery has a fixed date, which varies by report, prevents jurisdictions from assuming the data captures recent construction, sidewalk repairs, or curb ramp installations. For advocates, knowing that Walkshed metrics are POI-based helps avoid overstating reachability to destinations that may not be included in the analysis.
 
 ## What This Means
 
@@ -78,7 +78,7 @@ Understanding the limitations of QA/QC analysis is critical for planners, jurisd
 
 ## Example
 
-A city planner in Spokane reviews the QA/QC report for their jurisdiction and sees a completeness score of 92%. They are preparing an ADA transition plan and consider citing this score as evidence of sidewalk network completeness. After understanding the limitations, they recognize that the 92% reflects only how well the features are tagged against the OS-CONNECT schema, not whether those sidewalks meet ADA slope, width, or surface requirements. They also note that a major downtown sidewalk reconstruction completed in 2025 is absent from the 2023-imagery-based data. The planner instead uses the QA/QC report to prioritize field-validation work and identifies areas where schema tagging is incomplete, while commissioning a separate ADA compliance audit.
+A city planner in Spokane reviews the QA/QC report for their jurisdiction and sees a completeness score of 92%. They are preparing an ADA transition plan and consider citing this score as evidence of sidewalk network completeness. After understanding the limitations, they recognize that the 92% reflects only how well the features are tagged against the OS-CONNECT schema, not whether those sidewalks meet ADA slope, width, or surface requirements. They also note that a major downtown sidewalk reconstruction completed in 2025 is absent because the report's source imagery is older. The planner instead uses the QA/QC report to prioritize field-validation work and identifies areas where schema tagging is incomplete, while commissioning a separate ADA compliance audit.
 
 ## Assistant Guidance
 

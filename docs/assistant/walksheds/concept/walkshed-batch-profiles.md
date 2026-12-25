@@ -34,7 +34,7 @@ tags:
 
 ## Short Answer
 
-A batch request applies configured profiles, budgets, and cost settings to each input location.
+A batch has no profile column. Each Comma-Separated Values (CSV) row carries its own settings, so you represent a profile by entering its slope limits, curb avoidance, and budget in that row.
 
 ## Significance
 
@@ -42,23 +42,23 @@ Profile differences affect reachability comparisons.
 
 ## What This Means
 
-Record every profile parameter used for a batch.
+The available settings are `maxuphill`, `maxdownhill`, `avoidcurbs`, `reversewalkshed`, and `maxcost`. To compare profiles for one location, add one row per profile with the same coordinates, and use the optional `name` column to tell the results apart.
 
 ## What This Does Not Mean
 
-Batch options necessarily match all interactive controls.
+Batch settings do not match every interactive control. For example, the street avoidance setting is not available in a batch.
 
 ## How To Use This
 
-Verify slope, curb, street, and budget settings before running.
+Copy the slope, curb, and budget values from the profile you want to represent, and check the slope units: the CSV uses decimals, such as `0.08` for 8%. See the [Batches guide](../../../walksheds/user-manual/batches.md) for the full format.
 
 ## Example
 
-A pedestrian and wheelchair profile are run for the same facility coordinates.
+A facility appears in two rows with the same coordinates: one with pedestrian settings and one with wheelchair settings.
 
 ## Assistant Guidance
 
-Ask which profile fields the current batch interface supports.
+Do not tell users to select a profile for a batch. Ask which slope, curb, and budget values they want each row to use.
 
 ## Related Concepts
 

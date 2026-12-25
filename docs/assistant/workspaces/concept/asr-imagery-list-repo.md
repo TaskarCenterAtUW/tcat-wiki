@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-The AVIV ScoutRoute (ASR) imagery list repository is the documented source for the schema and examples used to describe custom imagery for Accessibility Verification, Improved Validation (AVIV) ScoutRoute and related Workspaces configuration. Use the current repository version and examples rather than relying on an older copy.
+The AVIV ScoutRoute (ASR) imagery list repository is the documented source for the schema and examples used to describe custom imagery for AVIV ScoutRoute and related Workspaces configuration. Use the current repository version and examples rather than relying on an older copy.
 
 ## Significance
 

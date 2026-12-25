@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-An imagery JavaScript Object Notation (JSON) configuration describes custom imagery layers and their properties in the structure expected by the current Workspaces or Accessibility Verification, Improved Validation (AVIV) ScoutRoute workflow. The schema, required fields, and supported sources are version-dependent.
+An imagery JavaScript Object Notation (JSON) configuration describes custom imagery layers and their properties in the structure expected by the current Workspaces or AVIV ScoutRoute workflow. The schema, required fields, and supported sources are version-dependent.
 
 ## Significance
 

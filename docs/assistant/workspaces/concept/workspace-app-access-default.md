@@ -35,7 +35,7 @@ tags:
 
 ## Short Answer
 
-A newly created workspace may have external app access disabled by default. It must be enabled before it appears as an Accessibility Verification, Improved Validation (AVIV) ScoutRoute destination.
+No. A new workspace has external app access disabled. A workspace owner or project group admin must turn on **Publish this workspace for external apps** in Workspace Settings before the workspace appears in AVIV ScoutRoute.
 
 ## Significance
 
@@ -43,15 +43,15 @@ This explains why a valid workspace may not appear in the mobile app.
 
 ## What This Means
 
-Enable app access, configure quests, and confirm project membership before testing.
+Turn on **Publish this workspace for external apps**, configure quests, select **Save**, and confirm project group membership before testing. The app lists only OpenSidewalks workspaces.
 
 ## What This Does Not Mean
 
-App enablement does not make the workspace public.
+App enablement does not make the workspace public. The Dashboard shows **App Access** as **Public** once the setting is on, but the workspace is still listed only for members of its project group.
 
 ## How To Use This
 
-Check the app-access state in workspace settings.
+Check **App Access** under **Workspace Information** on the Dashboard, or the **External Apps** section of [Workspace Settings](../../../workspaces/user-manual/settings/general.md).
 
 ## Example
 

@@ -27,7 +27,7 @@ assistant_behavior:
     requires_citation: true
     abstain_if_missing_context: true
 related_pages:
-    - assistant/workspaces/concept/pre-export-review.md
+    - assistant/workspaces/workflow/pre-export-review.md
     - assistant/workspaces/concept/export-process.md
     - assistant/workspaces/concept/export-versioning.md
 tags:

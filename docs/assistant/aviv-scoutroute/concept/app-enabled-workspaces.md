@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-An app-enabled workspace is configured to appear in Accessibility Verification, Improved Validation (AVIV) ScoutRoute for eligible project members. It provides the workspace and its quests as a mobile survey destination.
+An app-enabled workspace is configured to appear in AVIV ScoutRoute for eligible project members. It provides the workspace and its quests as a mobile survey destination.
 
 ## Significance
 

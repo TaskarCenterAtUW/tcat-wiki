@@ -44,11 +44,14 @@ The boundary protects review, collaboration, and controlled release while edits 
 
 ## What This Means
 
-Users can edit and review workspace data without changing the public source or released dataset. External app access and TDEI publication are separate configuration or workflow steps.
+Users can edit and review workspace data without changing the public source or released dataset. Two separate steps are easy to confuse:
+
+- **Publish this workspace for external apps**, in Workspace Settings, makes the workspace available in AVIV ScoutRoute to members of its project group.
+- Exporting to TDEI and releasing the dataset there is what makes the data available outside the project group.
 
 ## What This Does Not Mean
 
-Private workspace data is not automatically public, and a workspace's visibility setting is not the same as release status.
+Private workspace data is not automatically public. Turning on **Publish this workspace for external apps** does not release anything in TDEI, even though the Dashboard then shows **App Access** as **Public**.
 
 ## How To Use This
 

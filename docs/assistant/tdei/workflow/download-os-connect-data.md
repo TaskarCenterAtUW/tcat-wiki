@@ -37,7 +37,7 @@ tags:
 
 ## Short Answer
 
-Authorized users obtain OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) exports through the Transportation Data Exchange Initiative (TDEI) Portal and its documented download flows, including tutorials in this wiki. Exact steps depend on account permissions and dataset offerings for your organization.
+Download released OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) datasets from the [Transportation Data Exchange Initiative (TDEI) Portal](https://portal.tdei.us/). Sign in with a TDEI account, open **Datasets**, select the **All Released Datasets** tab, and filter by the `TCAT_WSP_PG` project group. Each dataset downloads in OpenSidewalks (OSW) or OpenStreetMap (OSM) format.
 
 ## Significance
 
@@ -45,11 +45,15 @@ Misrouting users to informal file shares creates security and version-control pr
 
 ## What This Means
 
-You typically register or join a project group, request or receive access to the relevant service or dataset, then use portal jobs or download instructions provided for OS-CONNECT.
+1. Register for a TDEI account if you don't have one, then sign in to the Portal.
+2. Open **Datasets** and select the **All Released Datasets** tab.
+3. Select **Filter** and set **Project Group** to `TCAT_WSP_PG`.
+4. Open the dataset's action menu and select **Download**.
+5. Choose `OSW` (the default) or `OSM` under **Select Format**, then select **Download**.
 
 ## What This Does Not Mean
 
-- Not a commitment that every visitor has anonymous bulk download rights.
+- Not an anonymous download; a TDEI account is required.
 - Not a substitute for your organization's data sharing agreements.
 
 ## How To Use This
@@ -58,11 +62,11 @@ Always point to the current portal tutorial: [Download OS-CONNECT Data from the 
 
 ## Example
 
-A city Geographic Information System (GIS) analyst receives credentials, confirms their project group membership, then follows the tutorial to pull a bbox-filtered export for a planning study.
+A city Geographic Information System (GIS) analyst signs in to the Portal, filters the released datasets by `TCAT_WSP_PG`, finds their city's dataset, and downloads it in OSW format for a planning study.
 
 ## Assistant Guidance
 
-Do not invent URLs or Application Programming Interface (API) shapes. Cite the tutorial and abstain if the user's entitlement status is unknown.
+Cite the tutorial, and ask which jurisdiction and format the user needs. Do not invent URLs or Application Programming Interface (API) shapes.
 
 ## Related Concepts
 

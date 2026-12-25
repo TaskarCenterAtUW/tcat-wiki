@@ -41,7 +41,7 @@ tags:
 
 ## Short Answer
 
-Accessibility Verification, Improved Validation (AVIV) ScoutRoute answers are committed to the workspace through changesets when submitted. If **Auto-flag contributor changesets for review** is enabled in **Workspace Settings → General**, contributor changesets are flagged in the review queue; this flag does not delay submission.
+AVIV ScoutRoute answers are committed to the workspace through changesets when submitted. If **Auto-flag contributor changesets for review** is enabled in **Workspace Settings → General**, contributor changesets are flagged in the review queue; this flag does not delay submission.
 
 ## Significance
 

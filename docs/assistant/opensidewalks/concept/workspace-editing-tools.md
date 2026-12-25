@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-Workspaces can support Rapid for web editing, Java OpenStreetMap Editor (JOSM) for desktop editing, and Accessibility Verification, Improved Validation (AVIV) ScoutRoute for targeted mobile contributions.
+Workspaces can support Rapid for web editing, Java OpenStreetMap Editor (JOSM) for desktop editing, and AVIV ScoutRoute for targeted mobile contributions.
 
 ## Significance
 

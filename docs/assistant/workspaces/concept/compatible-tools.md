@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-Workspaces works with the editors and external apps documented for the current product and workspace configuration. Current documentation identifies embedded Rapid, Java OpenStreetMap Editor (JOSM) workflows, and Accessibility Verification, Improved Validation (AVIV) ScoutRoute for configured mobile contributions, but support depends on permissions, connection settings, schema, and version.
+Workspaces works with the editors and external apps documented for the current product and workspace configuration. Current documentation identifies embedded Rapid, Java OpenStreetMap Editor (JOSM) workflows, and AVIV ScoutRoute for configured mobile contributions, but support depends on permissions, connection settings, schema, and version.
 
 ## Significance
 

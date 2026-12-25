@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-The Transportation Data Exchange Initiative (TDEI) portal manages whole datasets, metadata, jobs, and releases, while Workspaces supports feature-level editing and review. Accessibility Verification, Improved Validation (AVIV) ScoutRoute contributions also enter the configured workspace.
+The Transportation Data Exchange Initiative (TDEI) portal manages whole datasets, metadata, jobs, and releases, while Workspaces supports feature-level editing and review. AVIV ScoutRoute contributions also enter the configured workspace.
 
 ## Significance
 

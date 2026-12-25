@@ -28,7 +28,7 @@ assistant_behavior:
     abstain_if_missing_context: true
 related_pages:
     - adjacent-entities.md
-    - adjacent-and-custom-entities.md
+    - adjacent-vs-custom-entities.md
     - ../workflow/add-custom-points-to-osw.md
 tags:
     - Assistant

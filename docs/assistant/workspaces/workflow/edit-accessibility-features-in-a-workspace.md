@@ -33,12 +33,12 @@ related_pages:
     - assistant/workspaces/workflow/review-workspace-edits.md
     - assistant/workspaces/concept/workspace-as-private-osm.md
     - assistant/workspaces/concept/workspace-source-options.md
-    - assistant/workspaces/concept/workspace-editing-tools.md
+    - assistant/opensidewalks/concept/workspace-editing-tools.md
     - assistant/workspaces/concept/workspace-editing-boundary.md
-    - assistant/workspaces/concept/workspace-feature-edits.md
+    - assistant/workspaces/concept/accessibility-feature-editing.md
     - workspaces/index.md
     - rapid/index.md
-    - josm/index.md
+    - assistant/workspaces/concept/josm.md
     - aviv-scoutroute/index.md
 tags:
     - Assistant
@@ -104,7 +104,7 @@ Open the workspace from the Dashboard and select **Rapid Editor**, which opens R
 1. [Create or open a workspace](create-a-workspace-from-tdei.md) in the correct project group and verify its source dataset.
 2. Confirm **imagery** and optional **ScoutRoute** settings if field teams are involved.
 3. Choose an editor:
-    - **Field / volunteer capture** → Aviv ScoutRoute (published workspaces only, per settings).
+    - **Field / volunteer capture** → AVIV ScoutRoute (published workspaces only, per settings).
     - **Desktop GIS editing** → JOSM or Rapid.
     - **Manager geometry fixes** → Rapid after reviewing ScoutRoute or contractor submissions.
 4. Edit features against imagery; use **reference GeoJSON** only as a guide unless your process explicitly promotes reconciled features into the network.

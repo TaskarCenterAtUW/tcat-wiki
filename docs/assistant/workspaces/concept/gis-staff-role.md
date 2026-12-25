@@ -29,7 +29,7 @@ assistant_behavior:
 related_pages:
     - assistant/workspaces/concept/gis-tool-decision.md
     - assistant/workspaces/concept/workspace-editing-boundary.md
-    - assistant/workspaces/concept/local-data-validation.md
+    - assistant/os-connect/concept/local-data-validation.md
 tags:
     - Assistant
 ---

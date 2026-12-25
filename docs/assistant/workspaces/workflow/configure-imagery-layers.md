@@ -31,7 +31,7 @@ related_pages:
     - assistant/workspaces/workflow/edit-accessibility-features-in-a-workspace.md
     - assistant/workspaces/concept/imagery-layer-definition.md
     - assistant/workspaces/concept/custom-imagery-configuration.md
-    - workspaces/user-manual/workspace-settings.md
+    - workspaces/user-manual/settings/general.md
     - aviv-scoutroute/index.md
 tags:
     - Assistant
@@ -43,7 +43,7 @@ tags:
 
 ## Short Answer
 
-In **Workspace Settings**, paste or drag-and-drop a **Custom Imagery Definition**, written in JavaScript Object Notation (JSON), into **Imagery JSON Definition**, then **Save**. That list defines which **raster basemap layers** field contributors can switch among in **AVIV ScoutRoute** for that workspace. The JSON points to tile URLs — it does not upload imagery into Transportation Data Exchange Initiative (TDEI) or OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT). The workspace must be **published for external apps** for Accessibility Verification, Improved Validation (AVIV) ScoutRoute to use the configuration.
+In **Workspace Settings**, paste or drag-and-drop a **Custom Imagery Definition**, written in JavaScript Object Notation (JSON), into **Imagery JSON Definition**, then **Save**. That list defines which **raster basemap layers** field contributors can switch among in **AVIV ScoutRoute** for that workspace. The JSON points to tile URLs — it does not upload imagery into Transportation Data Exchange Initiative (TDEI) or OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT). The workspace must be **published for external apps** for AVIV ScoutRoute to use the configuration.
 
 ## Significance
 

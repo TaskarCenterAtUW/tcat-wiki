@@ -46,7 +46,7 @@ The sandbox lets jurisdictions, advocates, Geographic Information System (GIS) s
 
 ## What This Means
 
-Workspaces can be created from OSM or TDEI data, edited with compatible tools such as Rapid, Java OpenStreetMap Editor (JOSM), and Accessibility Verification, Improved Validation (AVIV) ScoutRoute, configured with imagery and external-app settings, reviewed, and exported to TDEI. Web sign-in uses the **TDEI Login** Single Sign-On (SSO) flow; when a session expires, users can authenticate again and return to the page they were using. Login and logout changes synchronize across open Workspaces tabs.
+Workspaces can be created from OSM or TDEI data, edited with compatible tools such as Rapid, Java OpenStreetMap Editor (JOSM), and AVIV ScoutRoute, configured with imagery and external-app settings, reviewed, and exported to TDEI. Web sign-in uses the **TDEI Login** Single Sign-On (SSO) flow; when a session expires, users can authenticate again and return to the page they were using. Login and logout changes synchronize across open Workspaces tabs.
 
 ## What This Does Not Mean
 
