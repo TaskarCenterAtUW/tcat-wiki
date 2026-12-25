@@ -93,6 +93,9 @@ For a **Numeric** quest, use **Numeric Validation** to limit accepted values:
 
 Check the range against the intended measurement and unit before exporting.
 
+![Quest Definition Creator Numeric quest showing Numeric Validation with minimum and maximum values enabled](../../../../resources/images/aviv-scoutroute/quests/creator/user-manual/quests/05-numeric-validation-light.avif#only-light)
+![Quest Definition Creator Numeric quest showing Numeric Validation with minimum and maximum values enabled](../../../../resources/images/aviv-scoutroute/quests/creator/user-manual/quests/05-numeric-validation-dark.avif#only-dark)
+
 ---
 
 ### Configure AutoCapture Attributes
