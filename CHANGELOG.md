@@ -15,6 +15,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ### Fixed
 
 - **Wiki**: Updated outdated Workspaces creation steps in the Create a Workspace guide and the Import OSM Data tutorial
+- **Wiki**: Stopped expanding "AVIV" in the AVIV ScoutRoute name in knowledge base articles
 - **Wiki**: Corrected knowledge base articles on OS-CONNECT downloads, AVIV ScoutRoute app access, batch walksheds, quest icons, and QA/QC imagery dates
 - **Wiki**: Fixed references to renamed or missing articles across the knowledge base
 - **Wiki**: Corrected the App Access values in the Workspaces Dashboard guide

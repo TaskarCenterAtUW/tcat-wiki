@@ -46,7 +46,7 @@ The boundary protects review, collaboration, and controlled release while edits 
 
 Users can edit and review workspace data without changing the public source or released dataset. Two separate steps are easy to confuse:
 
-- **Publish this workspace for external apps**, in Workspace Settings, makes the workspace available in Accessibility Verification, Improved Validation (AVIV) ScoutRoute to members of its project group.
+- **Publish this workspace for external apps**, in Workspace Settings, makes the workspace available in AVIV ScoutRoute to members of its project group.
 - Exporting to TDEI and releasing the dataset there is what makes the data available outside the project group.
 
 ## What This Does Not Mean

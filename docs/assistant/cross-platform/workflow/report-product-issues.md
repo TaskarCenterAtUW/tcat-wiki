@@ -65,7 +65,7 @@ For a new support email thread, include the Transportation Data Exchange Initiat
 
 ## Example
 
-A user encounters an issue in which they cannot enter a negative numeric value using Accessibility Verification, Improved Validation (AVIV) ScoutRoute on iOS. The report identifies the device model, app version, workspace, expected, and a screenshot.
+A user encounters an issue in which they cannot enter a negative numeric value using AVIV ScoutRoute on iOS. The report identifies the device model, app version, workspace, expected, and a screenshot.
 
 ## Assistant Guidance
 

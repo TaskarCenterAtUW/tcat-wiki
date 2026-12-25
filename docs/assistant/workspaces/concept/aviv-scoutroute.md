@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-Accessibility Verification, Improved Validation (AVIV) ScoutRoute is a mobile volunteerism app, formerly called GoInfoGame, based on StreetComplete and used to collect pedestrian and accessibility information in configured workspaces. Current app features, quests, and workspace behavior are version- and configuration-dependent.
+AVIV ScoutRoute is a mobile volunteerism app, formerly called GoInfoGame, based on StreetComplete and used to collect pedestrian and accessibility information in configured workspaces. Current app features, quests, and workspace behavior are version- and configuration-dependent.
 
 ## Significance
 

@@ -44,7 +44,7 @@ TDEI connects data producers, stewards, and consumers through common metadata, f
 
 ## What This Means
 
-Tools such as Workspaces, Rapid, Accessibility Verification, Improved Validation (AVIV) ScoutRoute, Java OpenStreetMap Editor (JOSM), and iOSPointMapper can produce or edit data. TDEI Core handles ingestion, validation, metadata, lineage, quality checks, access control, publishing, and APIs. Applications such as OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT), AccessMap, and Walksheds consume resulting data.
+Tools such as Workspaces, Rapid, AVIV ScoutRoute, Java OpenStreetMap Editor (JOSM), and iOSPointMapper can produce or edit data. TDEI Core handles ingestion, validation, metadata, lineage, quality checks, access control, publishing, and APIs. Applications such as OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT), AccessMap, and Walksheds consume resulting data.
 
 ## What This Does Not Mean
 

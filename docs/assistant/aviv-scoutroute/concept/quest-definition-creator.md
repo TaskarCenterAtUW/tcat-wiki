@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-The Quest Definition Creator is a browser-based utility for creating, loading, editing, validating, previewing, upgrading, and exporting Accessibility Verification, Improved Validation (AVIV) ScoutRoute Long Form Quest Definitions. The interface identifies its own version and the Long Form Quest Definition schema version it supports; check those values before relying on version-specific behavior.
+The Quest Definition Creator is a browser-based utility for creating, loading, editing, validating, previewing, upgrading, and exporting AVIV ScoutRoute Long Form Quest Definitions. The interface identifies its own version and the Long Form Quest Definition schema version it supports; check those values before relying on version-specific behavior.
 
 ## Significance
 

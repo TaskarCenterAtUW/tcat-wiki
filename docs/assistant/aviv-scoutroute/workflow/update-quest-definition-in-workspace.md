@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-Edit or replace the quest definition in workspace settings, save it, enable app access, and refresh or switch the workspace in Accessibility Verification, Improved Validation (AVIV) ScoutRoute before testing.
+Edit or replace the quest definition in workspace settings, save it, enable app access, and refresh or switch the workspace in AVIV ScoutRoute before testing.
 
 ## Significance
 

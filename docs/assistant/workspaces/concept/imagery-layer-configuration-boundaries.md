@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-Imagery configuration points supported clients to tile sources; it does not upload imagery and may require separate handling in Accessibility Verification, Improved Validation (AVIV) ScoutRoute and Rapid.
+Imagery configuration points supported clients to tile sources; it does not upload imagery and may require separate handling in AVIV ScoutRoute and Rapid.
 
 ## Significance
 

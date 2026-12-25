@@ -41,7 +41,7 @@ tags:
 
 ## Short Answer
 
-Limits set in a quest definition do not apply to values submitted to a workspace using editors other than Accessibility Verification, Improved Validation (AVIV) ScoutRoute.
+Limits set in a quest definition do not apply to values submitted to a workspace using editors other than AVIV ScoutRoute.
 
 ## Significance
 

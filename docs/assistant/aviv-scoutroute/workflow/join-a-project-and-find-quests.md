@@ -43,7 +43,7 @@ tags:
 
 ## Short Answer
 
-Accessibility Verification, Improved Validation (AVIV) ScoutRoute shows available quests through project-group membership and app-enabled workspaces. Downloading the app alone may not provide a local project to survey.
+AVIV ScoutRoute shows available quests through project-group membership and app-enabled workspaces. Downloading the app alone may not provide a local project to survey.
 
 ## Significance
 

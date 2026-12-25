@@ -42,7 +42,7 @@ This reuses familiar editors while keeping project data in its workspace context
 
 ## What This Means
 
-Rapid, Java OpenStreetMap Editor (JOSM), and Accessibility Verification, Improved Validation (AVIV) ScoutRoute can serve different editing or contribution roles in a workspace.
+Rapid, Java OpenStreetMap Editor (JOSM), and AVIV ScoutRoute can serve different editing or contribution roles in a workspace.
 
 ## What This Does Not Mean
 

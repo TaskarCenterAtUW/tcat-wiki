@@ -35,7 +35,7 @@ tags:
 
 ## Short Answer
 
-No. A new workspace has external app access disabled. A workspace owner or project group admin must turn on **Publish this workspace for external apps** in Workspace Settings before the workspace appears in Accessibility Verification, Improved Validation (AVIV) ScoutRoute.
+No. A new workspace has external app access disabled. A workspace owner or project group admin must turn on **Publish this workspace for external apps** in Workspace Settings before the workspace appears in AVIV ScoutRoute.
 
 ## Significance
 

@@ -44,7 +44,7 @@ tags:
 
 ## Short Answer
 
-In Workspaces, a **changeset** is a group of edits uploaded together and recorded for review and history. When edits are submitted to a workspace, Workspaces records them in changesets; Accessibility Verification, Improved Validation (AVIV) ScoutRoute quest answers are committed to the workspace through a changeset when submitted. Available details can include the editor, author, timestamps, comment, source, imagery, and affected elements.
+In Workspaces, a **changeset** is a group of edits uploaded together and recorded for review and history. When edits are submitted to a workspace, Workspaces records them in changesets; AVIV ScoutRoute quest answers are committed to the workspace through a changeset when submitted. Available details can include the editor, author, timestamps, comment, source, imagery, and affected elements.
 
 ## Significance
 

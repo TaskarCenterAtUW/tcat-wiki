@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-Accessibility Verification, Improved Validation (AVIV) ScoutRoute is a mobile field-data collection app developed by Taskar Center for Accessible Technology (TCAT). It uses project workspaces and feature-specific quests to collect pedestrian and accessibility observations.
+AVIV ScoutRoute is a mobile field-data collection app developed by Taskar Center for Accessible Technology (TCAT). It uses project workspaces and feature-specific quests to collect pedestrian and accessibility observations.
 
 ## Significance
 
