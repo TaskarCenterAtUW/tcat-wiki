@@ -48,4 +48,24 @@ Select **Create** to submit the job. Select **Cancel** to return to the Jobs lis
 
 ---
 
+### Tracking Progress
+
+While a quality report runs, its entry in the [Jobs](index.md) list counts progress in the report's own steps rather than the job's two overall stages. The entry shows how many steps are complete and the current step, and for some steps how far that step has got, for example:
+
+`7/15 stages completed · Current Stage: Generate walksheds: 1,240 of 4,000 walkshed requests (31%)`
+
+Until the report sends its first progress update, the entry shows the job's own stages, for example `1/2 Request quality report generation`.
+
+Once the report ends, the entry keeps its step count:
+
+| Status        | The entry shows                                                                     |
+| :------------ | :---------------------------------------------------------------------------------- |
+| **Completed** | Every step completed, for example `15/15 stages completed`                          |
+| **Failed**    | The step where the report stopped, for example `6/15 stages completed` at that step |
+| **Abandoned** | The last step the report reached                                                    |
+
+Select **Refresh (↻)** on the Jobs page to see the latest progress.
+
+---
+
 _Return to [Jobs](index.md)._

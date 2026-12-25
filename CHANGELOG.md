@@ -6,7 +6,7 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/) and [Conventional Commits](https://www.conventionalcommits.org/).
 
-## v17.9.3 (2026-12-17)
+## v17.9.3 (2026-12-24)
 
 ### Fixed
 
@@ -23,6 +23,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - **Wiki**: Added CORS, PBF, RBAC, RFC, SDK, and VPN to the abbreviations list and glossary, and spelled them out at first use in the knowledge base
 - **Wiki**: Fixed misplaced sections in the crossing and curb ramp attributes knowledge base articles
 - **Wiki**: Added common chatbot phrasings to knowledge base articles on workspace review
+
+## v17.9.2 (2026-12-24)
+
+### Changed
+
+- **Wiki**: Described quality report progress in the TDEI Portal Jobs list
+- **Wiki**: Updated abbreviations list
+- **Core**: Upgraded Zensical to 0.1.7
+
+## v17.9.1 (2026-12-24)
+
+### Changed
+
+- **Wiki**: Updated Quest Definition Creator screenshots
 
 ## v17.9.0 (2026-12-14)
 

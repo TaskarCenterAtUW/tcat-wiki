@@ -48,7 +48,7 @@ topics:
 risk_level: low
 authority_level: official
 publication_status: published
-last_reviewed: 2026-12-17
+last_reviewed: 2026-12-24
 retrieval_priority: high
 assistant_behavior:
     allow_inference: false
@@ -65,7 +65,7 @@ tags:
 
 ## Short Answer
 
-This page lists all 427 abbreviations, acronyms, and initialisms used across TCAT Wiki documentation and TCAT platforms and tools.
+This page lists all 434 abbreviations, acronyms, and initialisms used across TCAT Wiki documentation and TCAT platforms and tools.
 
 ## Significance
 
@@ -223,6 +223,7 @@ The table below maps each abbreviated form to its full expansion. Entries are so
 | HCI | Human-Computer Interaction |
 | HCIR | Human Computer Information Retrieval |
 | HCT | High-Capacity Transit |
+| HEAL | Healthy Environment for All Act |
 | HEAT | Health Economic Assessment Tool |
 | HIN | High Injury Network |
 | HOT | Humanitarian OpenStreetMap Team |
@@ -271,6 +272,7 @@ The table below maps each abbreviated form to its full expansion. Entries are so
 | LoS | Line of Sight |
 | LRS | Linear Referencing System |
 | LRTP | Long-Range Transportation Plan |
+| LTS | Level of Traffic Stress |
 | LVLM | Large Vision Language Model |
 | MAIS | Maximum Abbreviated Injury Scale |
 | MBTA | Massachusetts Bay Transportation Authority |
@@ -306,6 +308,7 @@ The table below maps each abbreviated form to its full expansion. Entries are so
 | NDA | Nondrivers Alliance |
 | NDVI | Normalized Difference Vegetation Index |
 | NEMT | Non-Emergency Medical Transportation |
+| NEPA | National Environmental Policy Act |
 | NetCDF | Network Common Data Form |
 | NeurIPS | Neural Information Processing Systems |
 | NHERI | Natural Hazards Engineering Research Infrastructure |
@@ -355,6 +358,7 @@ The table below maps each abbreviated form to its full expansion. Entries are so
 | PPNA | Personalized Pedestrian Network Analysis |
 | PROST | Parks, Recreation, Open Space, and Trails |
 | PROWAG | Public Right-of-Way Accessibility Guidelines |
+| PS&E | Plans, Specifications, and Estimates |
 | PSAC | Pedestrian Safety Advisory Council |
 | PSRC | Puget Sound Regional Council |
 | PUMA | Public Use Microdata Area |
@@ -386,6 +390,7 @@ The table below maps each abbreviated form to its full expansion. Entries are so
 | SDI | Spatial Data Infrastructure |
 | SDK | Software Development Kit |
 | SDOT | Seattle Department of Transportation |
+| SEPA | State Environmental Policy Act |
 | SEPTA | Southeastern Pennsylvania Transportation Authority |
 | SfM | Structure from Motion |
 | SFT | Supervised Fine-Tuning |
@@ -444,6 +449,7 @@ The table below maps each abbreviated form to its full expansion. Entries are so
 | TRL | Technology Readiness Level |
 | TRPC | Thurston Regional Planning Council |
 | TSP | Transportation Service Provider / Transportation Safety Planning |
+| TTCP | Temporary Traffic Control Plan |
 | TTL | Time to Live |
 | TTS | Text to Speech |
 | TVM | Ticket Vending Machine |
@@ -479,6 +485,7 @@ The table below maps each abbreviated form to its full expansion. Entries are so
 | VTTS | Value of Travel Time Savings |
 | W3C | World Wide Web Consortium |
 | WA | Washington (state) |
+| WAC | Washington Administrative Code |
 | WACV | Winter Conference on Applications of Computer Vision |
 | WAGISA | Washington GIS Association |
 | WAI | Web Accessibility Initiative |
