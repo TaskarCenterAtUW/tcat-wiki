@@ -28,7 +28,7 @@ assistant_behavior:
     abstain_if_missing_context: false
 related_pages:
     - assistant/support/concept/tdei-contact.md
-    - assistant/os-connect/concept/os-connect-contact.md
+    - assistant/support/concept/os-connect-contact.md
     - tdei/portal/tutorial/curb-points-in-tdei.md
 tags:
     - Assistant

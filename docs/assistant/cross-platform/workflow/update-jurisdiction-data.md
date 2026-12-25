@@ -25,7 +25,7 @@ assistant_behavior:
     requires_citation: true
     abstain_if_missing_context: true
 related_pages:
-    - assistant/tdei/how-do-i-use-the-tdei-portal.md
+    - assistant/tdei/workflow/use-tdei-portal.md
     - assistant/cross-platform/index.md
     - tdei/portal/user-manual/datasets.md
 tags:

@@ -33,7 +33,7 @@ related_pages:
     - assistant/workspaces/workflow/configure-imagery-layers.md
     - assistant/tdei/concept/project-group.md
     - workspaces/index.md
-    - workspaces/user-manual/workspace-settings.md
+    - workspaces/user-manual/settings/teams.md
 tags:
     - Assistant
 ---

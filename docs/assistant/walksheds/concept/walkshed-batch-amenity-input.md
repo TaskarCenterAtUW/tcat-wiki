@@ -34,27 +34,27 @@ tags:
 
 ## Short Answer
 
-Batch walksheds primarily need the coordinates of the origin or amenity locations, in the current required Comma-Separated Values (CSV) format.
+A batch needs a Comma-Separated Values (CSV) file with each amenity's coordinates and its walkshed settings: maximum uphill and downhill slope, curb avoidance, reverse walkshed, and maximum cost. A name is optional.
 
 ## Significance
 
-A simple coordinate input can support many repeated analyses, but the current interface may require clearer preparation guidance.
+Most amenity exports hold only names and locations, so the settings columns have to be added before upload.
 
 ## What This Means
 
-Export or prepare the required coordinates and headers before uploading.
+Use the columns `lon`, `lat`, `maxuphill`, `maxdownhill`, `avoidcurbs`, `reversewalkshed`, and `maxcost`, plus the optional `name`. See the [Batches guide](../../../walksheds/user-manual/batches.md) for types and an example.
 
 ## What This Does Not Mean
 
-Names and source metadata may not be consumed by the batch calculation even when they are useful to the project.
+Coordinates alone are not a complete batch file. Other source metadata, such as amenity type or address, is not part of the batch format.
 
 ## How To Use This
 
-Keep names and source records separately so results can be matched back to locations.
+Put the amenity's name in the `name` column so its scenario can be identified, and keep the source records separately.
 
 ## Example
 
-A park export is reduced to labeled coordinates for a batch request.
+A park export is reduced to names and coordinates, then the slope, curb, reverse, and cost columns are filled in for each park.
 
 ## Assistant Guidance
 

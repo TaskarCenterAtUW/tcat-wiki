@@ -26,7 +26,7 @@ assistant_behavior:
     requires_citation: true
     abstain_if_missing_context: false
 related_pages:
-    - assistant/accessmap/what-is-accessmap.md
+    - assistant/accessmap/concept/accessmap.md
     - accessmap/user-manual/route-planning.md
 tags:
     - Assistant

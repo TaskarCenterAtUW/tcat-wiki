@@ -76,7 +76,7 @@ TDEI is built to manage **whole datasets** (inventory, metadata, jobs, releases)
 
 **After the workspace exists**
 
-- Edit with supported tools (embedded Rapid, Java OpenStreetMap Editor (JOSM), Aviv ScoutRoute where published, and related workflows).
+- Edit with supported tools (embedded Rapid, Java OpenStreetMap Editor (JOSM), AVIV ScoutRoute where published, and related workflows).
 - Review changes in Workspaces before any publication step.
 - When ready, **export or upload** back to TDEI (see [Export workspace edits to TDEI](export-workspace-edits-to-tdei.md)) or use other approved export paths described in product documentation.
 

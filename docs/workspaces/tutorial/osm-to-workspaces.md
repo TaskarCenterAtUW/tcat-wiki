@@ -66,11 +66,11 @@ Use the [TDEI Portal](https://portal.tdei.us/jobs) to create and run a new **OSW
 
     Workspaces checks whether the title is already in use in the selected project group. A duplicate-title warning does not block creation; if the availability check fails, you can still submit the form.
 
-3. The page will show **Converting dataset...** while the file is processed, followed by **Initializing workspace...** and then **Importing dataset to workspace...** before the process completes and the page automatically refreshes.
+3. The page shows **Creating workspace and uploading dataset...** while the file uploads. When the **Workspace creation initiated** message appears, select **Go to Dashboard**.
 
     !!! question "Taking a while? This process can take anywhere from a few seconds to several minutes, depending on the size of the area and the density of mapped features."
 
-4. Once complete, you will be taken to the dashboard with the newly created workspace selected.
+4. On the dashboard, the new workspace shows **Setting up...** while its data loads. Select **Refresh workspace status** to check for updates. The workspace is ready to use when its status changes to **Ready**.
 
     ![TDEI Workspaces dashboard showing the Covington, WA, US OSW workspace selected, with a map preview of the Covington area and workspace metadata including creation date and project group ID](../../resources/images/workspaces/tutorial/osm-to-workspaces/07-workspaces-workspace-light.avif#only-light)
     ![TDEI Workspaces dashboard showing the Covington, WA, US OSW workspace selected, with a map preview of the Covington area and workspace metadata including creation date and project group ID](../../resources/images/workspaces/tutorial/osm-to-workspaces/07-workspaces-workspace-dark.avif#only-dark)

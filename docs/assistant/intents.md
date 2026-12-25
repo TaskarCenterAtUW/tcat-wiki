@@ -52,7 +52,7 @@ assistant_behavior:
     requires_citation: true
     abstain_if_missing_context: true
 related_pages:
-    - assistant/support/workflow/support-answer-patterns.md
+    - assistant/cross-platform/workflow/support-answer-patterns.md
     - assistant/index.md
     - assistant/schema.md
     - assistant/dispatch.md
@@ -395,9 +395,9 @@ Support staff ask operational questions in the moment and may phrase similar que
 
 **Assistants**: Index this page and linked question pages together. At query time, classify to an intent ID, fetch related pages, then apply a support answer pattern when drafting.
 
-**Integrators**: Load intent mappings from `intents/support-intents.md` into your retrieval pipeline's query routing layer. When a user query matches an intent pattern, retrieve the mapped page directly.
+**Integrators**: Load the intent mappings on this page into your retrieval pipeline's query routing layer. When a user query matches an intent pattern, retrieve the mapped page directly.
 
-**Authors**: Add intent entries to `support-intents.md` when helpline experience reveals new query patterns not captured by existing page titles.
+**Authors**: Add intent entries to this page when helpline experience reveals new query patterns not captured by existing page titles.
 
 ## Assistant Guidance
 

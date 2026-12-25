@@ -59,7 +59,7 @@ The **Workspace Information** panel includes:
 - **Updated At** — the most recent update time
 - **Created By** — the user who created the workspace
 - **My Role** — your role in the workspace
-- **App Access** — whether application access is enabled or disabled
+- **App Access** — whether external apps such as AVIV ScoutRoute can use the workspace: **Disabled**, **Public**, or **Project Group Only**
 - **From TDEI Dataset ID** — the source TDEI dataset identifier, when applicable
 - **TDEI Project Group ID** — the TDEI project group identifier
 

@@ -26,7 +26,7 @@ assistant_behavior:
     abstain_if_missing_context: true
 related_pages:
     - accessmap/index.md
-    - ../../accessmap/user-manual/index.md
+    - accessmap/user-manual/index.md
 tags:
     - Assistant
 ---

@@ -31,7 +31,7 @@ related_pages:
     - assistant/workspaces/workflow/edit-accessibility-features-in-a-workspace.md
     - assistant/workspaces/concept/imagery-layer-definition.md
     - assistant/workspaces/concept/custom-imagery-configuration.md
-    - workspaces/user-manual/workspace-settings.md
+    - workspaces/user-manual/settings/general.md
     - aviv-scoutroute/index.md
 tags:
     - Assistant

@@ -27,7 +27,7 @@ assistant_behavior:
     abstain_if_missing_context: true
 related_pages:
     - custom-entities.md
-    - adjacent-and-custom-entities.md
+    - adjacent-vs-custom-entities.md
     - network-entities.md
 tags:
     - Assistant

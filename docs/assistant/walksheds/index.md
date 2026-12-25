@@ -60,13 +60,13 @@ Walksheds is used by planning agencies, MPOs, and advocates who need spatial evi
 
 ## How To Use This
 
-**Agents**: For foundational questions, retrieve `walksheds/what-is-a-walkshed.md` and `walksheds/how-are-walksheds-calculated.md`. For planning use cases, match the query to the appropriate `how-can-walksheds-support-*.md` page (transit, Safe Routes, ADA planning, equity, etc.).
+**Agents**: For foundational questions, start with [What is a walkshed?](concept/walkshed.md) and [How are walksheds calculated?](concept/walkshed-calculation.md). For planning use cases, use the matching page, such as [transit planning](concept/transit-planning.md), [Safe Routes to School](concept/safe-routes-to-school.md), [ADA planning](concept/ada-planning.md), or [equity analysis](concept/equity-analysis.md).
 
-**Authors**: High-priority pages include `what-is-a-walkshed.md`, `what-is-the-walksheds-tool.md`, and `how-are-walksheds-calculated.md`. Planning use-case pages are numerous and can be authored in batches by use-case category.
+**Authors**: High-priority pages include [What is a walkshed?](concept/walkshed.md), [What is the Walksheds tool?](concept/walksheds-tool.md), and [How are walksheds calculated?](concept/walkshed-calculation.md). Planning use-case pages are numerous and can be authored in batches by use-case category.
 
 ## Example
 
-A Safe Routes to School coordinator asks: _"Can Walksheds show us which kids can reach a school without crossing a major arterial?"_ Retrieve `walksheds/how-can-walksheds-support-safe-routes-to-school.md` and `walksheds/how-can-walksheds-identify-crossing-gaps.md`.
+A Safe Routes to School coordinator asks: _"Can Walksheds show us which kids can reach a school without crossing a major arterial?"_ Retrieve [How can walksheds support Safe Routes to School (SRTS)?](concept/safe-routes-to-school.md) and [How can walksheds identify crossing gaps?](concept/crossing-gap-identification.md).
 
 ## Assistant Guidance
 

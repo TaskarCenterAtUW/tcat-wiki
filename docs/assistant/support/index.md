@@ -46,7 +46,7 @@ tags:
 
 ## Short Answer
 
-This section contains cross-product support questions — questions that span multiple TCAT tools or that address the TCAT ecosystem as a whole rather than a single product. It covers ecosystem comparisons (TDEI vs. OS-CONNECT vs. OpenSidewalks vs. OSM), data-use guidance, Office House / Mappy Hours referrals, and communication patterns for staff handling external partner questions.
+This section contains cross-product support questions — questions that span multiple TCAT tools or that address the TCAT ecosystem as a whole rather than a single product. It covers ecosystem comparisons (TDEI vs. OS-CONNECT vs. OpenSidewalks vs. OSM), data-use guidance, Office Hours / Mappy Hours referrals, and communication patterns for staff handling external partner questions.
 
 ## Significance
 
@@ -54,7 +54,7 @@ Many real-world questions from planners, agencies, and the public do not map cle
 
 ## What This Means
 
-- Pages in `support/` address questions that involve two or more TCAT products, or that concern the TCAT helpline and Office House / Mappy Hours referral process.
+- Pages in `support/` address questions that involve two or more TCAT products, or that concern the TCAT helpline and Office Hours / Mappy Hours referral process.
 - Cross-product questions that belong clearly to one product are in that product's own section.
 
 ## What This Does Not Mean
@@ -64,11 +64,11 @@ Many real-world questions from planners, agencies, and the public do not map cle
 
 ## How To Use This
 
-**Agents**: For ecosystem-comparison questions, retrieve `support/ecosystem-differences-tdei-os-connect-opensidewalks-osm-accessmap-walksheds-gtfs.md` or `support/what-is-the-difference-between-tdei-os-connect-opensidewalks-and-openstreetmap.md`. For Office House / Mappy Hours questions, retrieve `support/when-should-someone-be-referred-to-mappy-hours-versus-receiving-direct-support.md`.
+**Agents**: For ecosystem-comparison questions, use the [ecosystem overview](concept/ecosystem-overview.md), or [What is the difference between TDEI, OS-CONNECT, OpenSidewalks, and OpenStreetMap?](concept/tdei-os-connect-osm-differences.md) when only those four are involved. For Office Hours / Mappy Hours questions, use [When should someone be referred to Mappy Hours versus receiving direct support?](workflow/mappy-hours-referral-decision.md).
 
 ## Example
 
-An agency partner asks: _"Which dataset should I use for pedestrian walkway data in ArcGIS?"_ Retrieve `support/which-dataset-and-format-should-an-agency-use-for-pedestrian-walkway-data-in-arcgis.md`.
+An agency partner asks: _"Which dataset should I use for pedestrian walkway data in ArcGIS?"_ Retrieve [Which dataset and format should an agency use for pedestrian walkway data in ArcGIS?](workflow/choose-dataset-for-arcgis.md).
 
 ## Assistant Guidance
 
@@ -76,7 +76,7 @@ For cross-product questions, synthesize answers from multiple pages when needed,
 
 ## Related Concepts
 
-- [OS-CONNECT knowledge base](../../os-connect/index.md)
-- [TDEI knowledge base](../../tdei/index.md)
+- [OS-CONNECT knowledge base](../os-connect/index.md)
+- [TDEI knowledge base](../tdei/index.md)
 - [Workspaces knowledge base](../../workspaces/index.md)
 - [Dispatch — full file registry](../dispatch.md)

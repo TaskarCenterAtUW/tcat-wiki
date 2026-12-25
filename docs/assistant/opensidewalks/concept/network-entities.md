@@ -31,7 +31,7 @@ related_pages:
     - network-topology.md
     - adjacent-entities.md
     - custom-entities.md
-    - adjacent-and-custom-entities.md
+    - adjacent-vs-custom-entities.md
 tags:
     - Assistant
 ---

@@ -24,7 +24,7 @@ assistant_behavior:
     requires_citation: true
     abstain_if_missing_context: true
 related_pages:
-    - assistant/walksheds/how-can-walksheds-support-srts.md
+    - assistant/walksheds/concept/safe-routes-to-school.md
     - walksheds/user-manual/scenarios.md
 tags:
     - Assistant

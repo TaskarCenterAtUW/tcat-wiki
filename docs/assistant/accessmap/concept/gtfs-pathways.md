@@ -29,7 +29,7 @@ assistant_behavior:
     abstain_if_missing_context: true
 related_pages:
     - assistant/accessmap/index.md
-    - assistant/support/concept/os-connect-vs-gtfs-pathways.md
+    - assistant/cross-platform/concept/os-connect-vs-gtfs-pathways.md
     - assistant/support/workflow/check-gtfs-feed-pathways.md
     - assistant/support/concept/osm-pedestrian-paths-vs-gtfs-pathways.md
 tags:

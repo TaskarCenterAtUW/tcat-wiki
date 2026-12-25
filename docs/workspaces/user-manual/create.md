@@ -12,7 +12,7 @@ tags:
 
 ## Create a Workspace
 
-This section explains how to create a blank workspace, import a dataset from TDEI, or upload an OpenSidewalks data file.
+This section explains how to create a blank workspace, import a dataset from TDEI, or upload an OpenSidewalks or GTFS Pathways data file.
 
 _For a list of all guides on the TCAT Wiki, refer to the [Guides List](../../guides-list/index.md)._{ .guides-list-ref }
 
@@ -24,7 +24,7 @@ _For a list of all guides on the TCAT Wiki, refer to the [Guides List](../../gui
 2. Review the three available creation methods:
     - **Blank Workspace** creates an empty workspace with no data.
     - **From TDEI** creates a workspace by importing an asset stored in TDEI.
-    - **From File** creates a workspace from an OpenSidewalks data file on your computer.
+    - **From File** creates a workspace from an OpenSidewalks or GTFS Pathways data file on your computer.
 3. Select the button for the method that matches your source data:
     - **Create Blank Workspace**
     - **Create From TDEI**
@@ -80,24 +80,37 @@ The dataset information panel can include the dataset name, description, dataset
 2. Enter a name in **Workspace Title**
 3. Select a **Project Group**
 4. Under **Dataset Type**, select **OpenSidewalks** or **GTFS Pathways**
-5. Under **Dataset File**, **select** **Browse...** and choose the data file from your computer
+5. Under **Dataset File**, **select** **Browse...** and choose the `.zip` file from your computer
 6. **Select** **Create Workspace**
 
 ![Create a Workspace from a File form with Workspace Title, Project Group, Dataset Type, Dataset File, and Create Workspace](../../resources/images/workspaces/user-manual/03-create/04-from-file-light.avif#only-light)
 ![Create a Workspace from a File form with Workspace Title, Project Group, Dataset Type, Dataset File, and Create Workspace](../../resources/images/workspaces/user-manual/03-create/04-from-file-dark.avif#only-dark)
 
+!!! note "File requirements"
+
+    Workspaces accepts only `.zip` files and checks the contents before you can create the workspace:
+
+    - An **OpenSidewalks** `.zip` must contain `.geojson` files.
+    - A **GTFS Pathways** `.zip` must contain GTFS `.txt` files or `.geojson` files.
+
+    A `.zip` that contains `metadata.json` may be a direct TDEI dataset download. Extract it, then upload the dataset `.zip` inside it.
+
 ---
 
 ### Monitor workspace setup
 
-After creating a workspace from a dataset, Workspaces may show the workspace with a **Setting up...** status while the data is being populated. The workspace actions may remain unavailable during setup.
+After you create a workspace from TDEI or from a file, a **Workspace creation initiated** message appears. You can leave the page; setup continues without it. Select **Go to Dashboard** to follow the workspace's status:
+
+- **Setting up...** — the data is still loading, and workspace actions are unavailable.
+- **Ready** — setup is complete.
+- **Setup failed. Select to view details** — setup did not finish. Select the status to see why.
 
 ![Workspaces Dashboard showing a newly created workspace with the Setting up... status](../../resources/images/workspaces/user-manual/03-create/05-setting-up-light.avif#only-light)
 ![Workspaces Dashboard showing a newly created workspace with the Setting up... status](../../resources/images/workspaces/user-manual/03-create/05-setting-up-dark.avif#only-dark)
 
 !!! tip "Wait for setup to finish"
 
-    Refresh the workspace status and wait for setup to finish before trying to open workspace-dependent actions.
+    Select **Refresh workspace status** to get the latest status, and wait for **Ready** before you open Projects or the Rapid Editor.
 
 ---
 

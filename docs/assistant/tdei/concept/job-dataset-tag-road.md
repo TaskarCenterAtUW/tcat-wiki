@@ -25,7 +25,7 @@ assistant_behavior:
     abstain_if_missing_context: true
 related_pages:
     - job-processing.md
-    - ../../../tdei/portal/user-manual/jobs/dataset-tag-road.md
+    - ../../../tdei/portal/user-manual/jobs/index.md
 tags:
     - Assistant
 ---

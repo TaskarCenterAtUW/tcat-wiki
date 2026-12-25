@@ -46,7 +46,7 @@ This section explains how to open TDEI Workspaces, sign in, and find the main Wo
 
 #### [Create a Workspace](create.md)
 
-This section explains how to create a blank workspace, import a dataset from TDEI, or upload an OpenSidewalks data file.
+This section explains how to create a blank workspace, import a dataset from TDEI, or upload an OpenSidewalks or GTFS Pathways data file.
 
 #### [Dashboard](dashboard.md)
 

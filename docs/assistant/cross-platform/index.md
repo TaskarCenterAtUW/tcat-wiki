@@ -99,7 +99,7 @@ Retrieve policy pages proactively for any question involving compliance, data au
 - [Workspaces policies](../workspaces/index.md)
 - [Dispatch — full file registry](../dispatch.md)
 
-## Planned Pages
+## Key Pages
 
 **Concepts**
 

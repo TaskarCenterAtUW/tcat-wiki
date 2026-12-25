@@ -34,7 +34,7 @@ tags:
 
 ## Short Answer
 
-Prepare the required coordinate Comma-Separated Values (CSV), select profiles and budgets, submit the batch, and review each result and failure.
+Prepare a Comma-Separated Values (CSV) file with one row per walkshed, upload it in the **Batch** tab, and select **Run batch**. Each result is saved as a scenario.
 
 ## Significance
 
@@ -42,7 +42,12 @@ Batch processing applies one analysis design to many origins.
 
 ## What This Means
 
-Validate headers and coordinates, configure all profile options, then inspect outputs.
+1. Prepare a CSV with the columns `lon`, `lat`, `maxuphill`, `maxdownhill`, `avoidcurbs`, `reversewalkshed`, and `maxcost`, plus an optional `name`.
+2. Open the **Batch** tab, select **Browse**, and choose the file.
+3. Select **Run batch** and follow the progress indicator.
+4. Review the results in the **Scenarios** tab.
+
+Slope limits, curb avoidance, and budgets are set in each row of the CSV, not in the Batch tab. See the [Batches guide](../../../walksheds/user-manual/batches.md) for the full format.
 
 ## What This Does Not Mean
 
@@ -54,11 +59,11 @@ Keep the input file, settings, failed rows, and output identifiers together.
 
 ## Example
 
-A parks CSV is processed with pedestrian and wheelchair profiles and invalid waypoints are reviewed separately.
+A parks CSV has two rows per park, one with pedestrian settings and one with wheelchair settings. Rows that fail are corrected and run again.
 
 ## Assistant Guidance
 
-Ask for the current interface and exact failure message.
+Ask for the CSV headers, a sample row, and the exact failure message.
 
 ## Related Concepts
 

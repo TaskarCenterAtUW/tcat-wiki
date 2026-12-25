@@ -28,11 +28,11 @@ assistant_behavior:
     requires_citation: true
     abstain_if_missing_context: true
 related_pages:
-    - private-osm
-    - workspace-sandbox
-    - dataset-lineage
-    - workspace-export
-    - collaborative-accessibility-editing
+    - assistant/workspaces/concept/private-osm.md
+    - assistant/workspaces/concept/sandbox.md
+    - assistant/workspaces/concept/dataset-lineage.md
+    - assistant/workspaces/workflow/export-workspace.md
+    - assistant/workspaces/concept/collaborative-editing.md
 tags:
     - Assistant
 ---

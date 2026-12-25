@@ -25,7 +25,7 @@ assistant_behavior:
     requires_citation: true
     abstain_if_missing_context: true
 related_pages:
-    - assistant/tdei/concept/dataset-lineage.md
+    - assistant/workspaces/concept/dataset-lineage.md
     - assistant/tdei/concept/release-versioning.md
     - assistant/tdei/workflow/download-data.md
 tags:

@@ -26,7 +26,7 @@ assistant_behavior:
     abstain_if_missing_context: true
 related_pages:
     - job-processing.md
-    - ../workflow/validate-osw-dataset-in-tdei.md
+    - ../workflow/validate-osw-dataset.md
     - ../../../tdei/portal/user-manual/jobs/osw-validate.md
 tags:
     - Assistant
