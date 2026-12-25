@@ -19,6 +19,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - **Wiki**: Corrected knowledge base articles on OS-CONNECT downloads, AVIV ScoutRoute app access, batch walksheds, quest icons, and QA/QC imagery dates
 - **Wiki**: Fixed references to renamed or missing articles across the knowledge base
 - **Wiki**: Corrected the App Access values in the Workspaces Dashboard guide
+- **Wiki**: Added the Merge action and corrected role permissions, disabled actions, and N/A values in the Workspaces Dashboard guide
 - **Wiki**: Fixed a broken link on the OpenSidewalks page
 
 ## v17.9.3 (2026-12-24)
