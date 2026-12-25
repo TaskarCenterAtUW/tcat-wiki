@@ -11,13 +11,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ### Fixed
 
 - **Wiki**: Added the OpenSidewalks definition of each OS-CONNECT feature type to the knowledge base
-    - Details: _Covers sidewalks, marked and unmarked crossings, footways, lowered, flush, and raised kerbs, traffic islands, and what Others includes, with identifying tags and whether each is drawn as a line or a point_
 - **Wiki**: Spelled out abbreviations at first use across knowledge base articles, using the wiki's abbreviations list
-    - Details: _Covers 793 first uses in 476 articles, including the What is OS-CONNECT? article_
 - **Wiki**: Added the roles needed to create a workspace to the knowledge base
 - **Wiki**: Moved State of the Map US 2026 from Upcoming Events to Past Events
 - **Wiki**: Fixed broken and outdated links on project pages
-    - Details: _OpenSidewalks overview schema link, Mappy Hours meeting notes link text, StreetComplete repository, MaptimeSEA website, OpenSidewalks Schema 0.2 and 0.3 version links, and the Quality Metric Tag job's schema definition link_
 - **Wiki**: Explained the `WSP` (Washington State Proviso) prefix and area suffixes in OS-CONNECT dataset names
 - **Wiki**: Linked the TDEI Performance Dashboard from the TDEI knowledge base article
 - **Wiki**: Added CORS, PBF, RBAC, RFC, SDK, and VPN to the abbreviations list and glossary, and spelled them out at first use in the knowledge base
