@@ -59,6 +59,9 @@ Use the [Element Query Guide](../../element-query.md) for the supported query sy
 
 You can use a matching custom icon after defining it in [Presets and Custom Icons](presets-and-icons.md).
 
+![Quest Definition Creator icon picker filtered to sidewalk icons, below the Element Icon field and Change Icon control](../../../../resources/images/aviv-scoutroute/quests/creator/user-manual/elements/02-icon-picker-light.avif#only-light)
+![Quest Definition Creator icon picker filtered to sidewalk icons, below the Element Icon field and Change Icon control](../../../../resources/images/aviv-scoutroute/quests/creator/user-manual/elements/02-icon-picker-dark.avif#only-dark)
+
 ---
 
 ### Use an Element Preset
