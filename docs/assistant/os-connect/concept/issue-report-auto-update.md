@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-The viewer manual documents how to submit an issue but does not say that submission automatically changes OS-CONNECT, OpenStreetMap, or a TDEI dataset.
+The viewer manual documents how to submit an issue but does not say that submission automatically changes OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT), OpenStreetMap, or a Transportation Data Exchange Initiative (TDEI) dataset.
 
 ## Significance
 

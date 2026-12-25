@@ -50,11 +50,11 @@ tags:
 
 ## Short Answer
 
-After a workspace exists, edit pedestrian and accessibility features using OSM-compatible editors connected to Workspaces — typically **Rapid** (web), **JOSM** (desktop), or **AVIV ScoutRoute** (mobile). You can adjust **geometry** (for example sidewalk alignment), change **attributes/tags** (surface, crossings, curb ramps), and add or update features in the OpenSidewalks-oriented network. Edits stay in the workspace sandbox until review and export; they do not automatically update TDEI, OS-CONNECT, or OpenStreetMap.
+After a workspace exists, edit pedestrian and accessibility features using OSM-compatible editors connected to Workspaces — typically **Rapid** (web), **JOSM** (desktop), or **AVIV ScoutRoute** (mobile). You can adjust **geometry** (for example sidewalk alignment), change **attributes/tags** (surface, crossings, curb ramps), and add or update features in the OpenSidewalks-oriented network. Edits stay in the workspace sandbox until review and export; they do not automatically update Transportation Data Exchange Initiative (TDEI), OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT), or OpenStreetMap.
 
 ## Significance
 
-Workspaces is where per-feature stewardship happens. TDEI handles whole-dataset operations; Workspaces is aimed at GIS staff, contractors, and reviewers who need a map to fix sidewalks, crossings, ramps, and related paths before the next release. Using the same editing patterns as OpenStreetMap lowers training cost and supports coordinated field-to-office workflows (mobile capture, desktop/web correction, manager review).
+Workspaces is where per-feature stewardship happens. TDEI handles whole-dataset operations; Workspaces is aimed at Geographic Information System (GIS) staff, contractors, and reviewers who need a map to fix sidewalks, crossings, ramps, and related paths before the next release. Using the same editing patterns as OpenStreetMap lowers training cost and supports coordinated field-to-office workflows (mobile capture, desktop/web correction, manager review).
 
 ## What This Means
 
@@ -65,13 +65,13 @@ Workspaces is where per-feature stewardship happens. TDEI handles whole-dataset 
 | [Rapid](../../../rapid/index.md)                     | Web-based editing in the browser | Workspaces opens **Rapid 3** by default for OSW workspaces; **Rapid 2** remains available as a legacy choice |
 | [AVIV ScoutRoute](../../../aviv-scoutroute/index.md) | Mobile / field-style capture     | Often used for on-the-ground reporting; managers may follow up in Rapid for geometry                         |
 
-Open the workspace from the Dashboard and select **Rapid Editor**, which opens Rapid 3 for an OSW workspace; its menu also lists **Rapid 2 (legacy)**. Workspaces launches the editor for that dataset type: the GTFS-Pathways editor is a modified Rapid experience distinct from the main OSW Rapid editor. The map shows the selected workspace's data, not the global OSM planet. If you are working through a Tasking project, select a task and choose **Map a Task** instead. Verify the selected workspace before editing.
+Open the workspace from the Dashboard and select **Rapid Editor**, which opens Rapid 3 for an OSW workspace; its menu also lists **Rapid 2 (legacy)**. Workspaces launches the editor for that dataset type: the General Transit Feed Specification, Pathways Extension (GTFS-Pathways) editor is a modified Rapid experience distinct from the main OSW Rapid editor. The map shows the selected workspace's data, not the global OSM planet. If you are working through a Tasking project, select a task and choose **Map a Task** instead. Verify the selected workspace before editing.
 
 **What you can edit**
 
 - **Geometry** — Correct linework (for example remove a spurious bend in a sidewalk polyline).
 - **Attributes / tags** — Update OpenSidewalks-relevant properties on sidewalks, crossings, curb ramps, and related features.
-- **New mapping** — Add missing sidewalks, entrances, pathways, POIs, and connections when supported by your schema and project needs (workshop examples included venue POIs and pathways for event access planning).
+- **New mapping** — Add missing sidewalks, entrances, pathways, Points of Interest (POIs), and connections when supported by your schema and project needs (workshop examples included venue POIs and pathways for event access planning).
 
 **Imagery and context**
 
@@ -87,12 +87,12 @@ Open the workspace from the Dashboard and select **Rapid Editor**, which opens R
 **Review and attribution**
 
 - Use the workspace **Review** view (role-dependent) to walk changesets in an OSM-changeset-style UI: who edited, which editor, sources used, and when.
-- Large initial imports can produce very large changesets; filters and smaller workspaces are easier to QA.
+- Large initial imports can produce very large changesets; filters and smaller workspaces are easier to check with quality assurance (QA).
 
 ## What This Does Not Mean
 
 - **Not a substitute for field ADA inspections** — Tagging a curb ramp in the map does not prove legal compliance or safe real-world conditions.
-- **Not automatic publication** — Saving in Rapid or JOSM does not release data to partners until your export/TDEI workflow completes.
+- **Not automatic publication** — Saving in Rapid or Java OpenStreetMap Editor (JOSM) does not release data to partners until your export/TDEI workflow completes.
 - **Not live sync with TDEI** — Editing does not track a newer TDEI version unless you deliberately open a fresh workspace from that release.
 - **Not identical to editing public OSM** — The private workspace graph is separate from the global OSM database.
 - **Not guaranteed stability of every editor build** — Any editor build can have defects; if Rapid 3 misbehaves for a task, Rapid 2 is still available as the legacy choice, and the issue should be reported.
@@ -108,7 +108,7 @@ Open the workspace from the Dashboard and select **Rapid Editor**, which opens R
     - **Desktop GIS editing** → JOSM or Rapid.
     - **Manager geometry fixes** → Rapid after reviewing ScoutRoute or contractor submissions.
 4. Edit features against imagery; use **reference GeoJSON** only as a guide unless your process explicitly promotes reconciled features into the network.
-5. Run **Review** on changesets before export; document sources where the UI supports it.
+5. Run **Review** on changesets before export; document sources where the User Interface (UI) supports it.
 6. Continue to [review](review-workspace-edits.md) and [export](export-workspace-edits-to-tdei.md) workflows when edits are ready for upstream release.
 
 **Coordination tips**
@@ -126,7 +126,7 @@ A jurisdiction opens a Bremerton OS-CONNECT workspace in Rapid. A planner loads 
 - Clarify **editor choice** (Rapid vs JOSM vs ScoutRoute) and **role** (field vs desktop vs manager).
 - Separate **reference overlay** from **authoritative ingest** (TDEI jobs vs in-map reconciliation).
 - Describe **Rapid 3** as the default editor for OSW workspaces and **Rapid 2** as the legacy choice. Do not promise **drag-to-merge reference data** without checking current release notes.
-- For "is this ADA compliant," redirect to [ADA compliance boundaries](../../cross-platform/concept/ada-compliance-boundaries.md) and abstain on legal proof.
+- For "is this Americans with Disabilities Act (ADA) compliant," redirect to [ADA compliance boundaries](../../cross-platform/concept/ada-compliance-boundaries.md) and abstain on legal proof.
 - If the user describes attribute experiments on walksheds or routing outcomes, note that **Walksheds** and **AccessMap** consume released network data — they are downstream of workspace editing and export, not the same in-browser edit surface.
 - Point procedural detail to [Workspaces overview](../../../workspaces/index.md) and editor manuals; avoid inventing tag keys or UI labels.
 

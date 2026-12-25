@@ -55,7 +55,7 @@ tags:
 
 ## Short Answer
 
-The TDEI Portal manages datasets, services, jobs, and releases. Workspaces supports focused collaborative editing, AVIV ScoutRoute collects targeted mobile answers, and the viewer displays released datasets. In production, the Portal and Workspaces share a single sign-on (SSO) session, while each application creates its own local session.
+The Transportation Data Exchange Initiative (TDEI) Portal manages datasets, services, jobs, and releases. Workspaces supports focused collaborative editing, Accessibility Verification, Improved Validation (AVIV) ScoutRoute collects targeted mobile answers, and the viewer displays released datasets. In production, the Portal and Workspaces share a single sign-on (SSO) session, while each application creates its own local session.
 
 ## Significance
 
@@ -63,7 +63,7 @@ Knowing the product boundaries helps users choose the right tool. It also clarif
 
 ## What This Means
 
-A typical data flow is source dataset to a workspace copy, targeted mobile contributions, review and export to TDEI, then release and viewing. For production sign-in, select **TDEI Login** in the application you want to open. It redirects to the shared TDEI accounts page and returns you to the application that started sign-in. If you already signed in to the other application, SSO normally avoids another credential prompt. Project managers may prepare features in Workspaces for contractors, while source geometry corrections use the OS-CONNECT feedback workflow. Walksheds can model selected attributes in this dataset context, and QA/QC reports analyze a particular dataset and pipeline version. The exact flow depends on project configuration.
+A typical data flow is source dataset to a workspace copy, targeted mobile contributions, review and export to TDEI, then release and viewing. For production sign-in, select **TDEI Login** in the application you want to open. It redirects to the shared TDEI accounts page and returns you to the application that started sign-in. If you already signed in to the other application, SSO normally avoids another credential prompt. Project managers may prepare features in Workspaces for contractors, while source geometry corrections use the OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) feedback workflow. Walksheds can model selected attributes in this dataset context, and Quality Assurance and Quality Control (QA/QC) reports analyze a particular dataset and pipeline version. The exact flow depends on project configuration.
 
 Reports submitted through the TDEI Data Viewer for a dataset appear in the TDEI Portal's Feedback page and in the **Feedback** review list of every open Workspaces workspace created from that same dataset. In Workspaces, include **Feedback** in the review filters and refresh the list to display reports. See the [Data Viewer feedback guidance](../../../tdei/data-viewer/user-manual/feature-inspection-and-feedback.md), [Portal feedback manual](../../../tdei/portal/user-manual/feedback.md), and [Workspace Review manual](../../../workspaces/user-manual/review.md).
 

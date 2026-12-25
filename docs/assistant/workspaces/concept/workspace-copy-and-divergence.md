@@ -48,7 +48,7 @@ Record the source dataset and version when creating a workspace.
 
 ## What This Does Not Mean
 
-A workspace is not a live synchronized view of the TDEI source.
+A workspace is not a live synchronized view of the Transportation Data Exchange Initiative (TDEI) source.
 
 ## How To Use This
 

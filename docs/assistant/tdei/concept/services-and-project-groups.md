@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-A TDEI service describes the type and scope of a shared data sub-document. A project group can contain multiple services when partners maintain different datasets or service areas together.
+A Transportation Data Exchange Initiative (TDEI) service describes the type and scope of a shared data sub-document. A project group can contain multiple services when partners maintain different datasets or service areas together.
 
 ## Significance
 
@@ -44,7 +44,7 @@ The distinction separates collaboration membership from the data being maintaine
 
 ## What This Means
 
-A service can identify a format and scope, such as OpenSidewalks for a city area or GTFS Pathways for a station. The project group provides the shared organizational context.
+A service can identify a format and scope, such as OpenSidewalks for a city area or General Transit Feed Specification (GTFS) Pathways for a station. The project group provides the shared organizational context.
 
 ## What This Does Not Mean
 

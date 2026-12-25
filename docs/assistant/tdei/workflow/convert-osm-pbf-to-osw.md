@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-Create a TDEI conversion job with OSM as the source format and OSW as the target format, then download the result for workspace creation.
+Create a Transportation Data Exchange Initiative (TDEI) conversion job with OpenStreetMap (OSM) as the source format and OpenSidewalks (OSW) as the target format, then download the result for workspace creation.
 
 ## Significance
 
@@ -44,7 +44,7 @@ This bridges selected OSM extracts and OpenSidewalks-oriented editing.
 
 ## What This Means
 
-Submit the PBF, wait for the job, download the OSW archive, and inspect or validate it.
+Submit the Protocolbuffer Binary Format (PBF) file, wait for the job, download the OSW archive, and inspect or validate it.
 
 ## What This Does Not Mean
 

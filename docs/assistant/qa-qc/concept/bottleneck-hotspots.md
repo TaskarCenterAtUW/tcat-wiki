@@ -61,7 +61,7 @@ It is not a confirmed field problem, final design, safety determination, or fund
 
 ## How To Use This
 
-Check the report's formula and eligible comparison set, then review the tile's traversability and betweenness inputs, nearby mapped features, POI context, and local evidence. Treat a top-ranked list as a review queue; inspect the intersection and surrounding data before proposing a correction or project.
+Check the report's formula and eligible comparison set, then review the tile's traversability and betweenness inputs, nearby mapped features, Point of Interest (POI) context, and local evidence. Treat a top-ranked list as a review queue; inspect the intersection and surrounding data before proposing a correction or project.
 
 ## Example
 

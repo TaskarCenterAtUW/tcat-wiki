@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-The OpenSidewalks schema documents field definitions; the OS-CONNECT Data Viewer manual describes attributes shown in feature popups. Consult the applicable schema and dataset version for authoritative meanings.
+The OpenSidewalks schema documents field definitions; the OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) Data Viewer manual describes attributes shown in feature popups. Consult the applicable schema and dataset version for authoritative meanings.
 
 ## Significance
 

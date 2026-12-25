@@ -5,6 +5,7 @@ slug: os-connect
 doc_type: concept
 questions:
     - What is OS-CONNECT?
+    - What does WSP mean in OS-CONNECT dataset names?
 audiences:
     - planner
     - jurisdiction
@@ -27,6 +28,7 @@ assistant_behavior:
 related_pages:
     - assistant/os-connect/index.md
     - assistant/os-connect/concept/viewer-overview.md
+    - assistant/os-connect/concept/included-infrastructure-types.md
 tags:
     - Assistant
 ---
@@ -37,7 +39,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT is a high-resolution, connected pedestrian network dataset for Washington State. It describes sidewalks, crossings, footways, curbs, traffic islands, and related pedestrian infrastructure.
+OS-CONNECT (OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit) is a high-resolution, connected pedestrian network dataset for Washington State. It describes sidewalks, crossings, footways, curbs, traffic islands, and related pedestrian infrastructure. For the full list of feature categories shown in the OS-CONNECT Data Viewer, see [What kinds of pedestrian infrastructure are included?](included-infrastructure-types.md)
 
 ## Significance
 
@@ -45,7 +47,7 @@ Connected network data supports pedestrian routing, accessibility analysis, tran
 
 ## What This Means
 
-Dataset names use suffixes such as `City`, `UGA`, `UI`, `County`, and `CDP` to indicate the covered area. The data is published through TDEI and can be explored using the OS-CONNECT Data Viewer.
+The datasets are produced under the Washington State Proviso (WSP), and each dataset name starts with that prefix. Names follow the pattern `WSP_NAME_TYPE`, for example `WSP_Spokane_City`, where `NAME` is the jurisdiction or area and the `TYPE` suffix indicates the covered area: `City`, `UGA` (Urban Growth Area), `UI` (unincorporated area), `County`, or `CDP` (Census-Designated Place). The data is published through the Transportation Data Exchange Initiative (TDEI) and can be explored using the OS-CONNECT Data Viewer.
 
 ## What This Does Not Mean
 
@@ -53,7 +55,7 @@ OS-CONNECT does not certify legal compliance, physical accessibility, or current
 
 ## How To Use This
 
-Check the dataset or extract for its geographic scope, upload date, version, and its QA/QC report before using data for planning or analysis.
+Check the dataset or extract for its geographic scope, upload date, version, and its quality assurance and quality control (QA/QC) report before using data for planning or analysis.
 
 ## Example
 
@@ -61,9 +63,10 @@ A planner searches for a city dataset, inspects its pedestrian features, opens i
 
 ## Assistant Guidance
 
-Ask for the jurisdiction, dataset ID or name, version, timestamp, and intended use. Do not answer legal compliance questions from OS-CONNECT metrics alone.
+Ask for the jurisdiction, dataset ID or name, version, timestamp, and intended use. When asked which features OS-CONNECT contains, list every category from [What kinds of pedestrian infrastructure are included?](included-infrastructure-types.md) rather than a partial list with a count. Do not answer legal compliance questions from OS-CONNECT metrics alone.
 
 ## Related Concepts
 
 - [What am I looking at in the viewer?](viewer-overview.md)
 - [How should completeness scores be interpreted?](completeness-score-interpretation.md)
+- [What kinds of pedestrian infrastructure are included?](included-infrastructure-types.md)

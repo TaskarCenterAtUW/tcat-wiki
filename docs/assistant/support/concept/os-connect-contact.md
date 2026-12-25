@@ -44,7 +44,7 @@ tags:
 
 ## Short Answer
 
-Use the current OS-CONNECT documentation for documented data questions and workflow guidance. Use the verified support email for unresolved operational issues or issue reports, and use Office Hours when the question benefits from collaborative discussion. The appropriate path depends on whether the question concerns the viewer, a dataset, a correction, or a related product.
+Use the current OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) documentation for documented data questions and workflow guidance. Use the verified support email for unresolved operational issues or issue reports, and use Office Hours when the question benefits from collaborative discussion. The appropriate path depends on whether the question concerns the viewer, a dataset, a correction, or a related product.
 
 ## Significance
 

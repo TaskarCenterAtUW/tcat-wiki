@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT QA/QC walkshed metrics estimate reachable pedestrian-network extent from selected points of interest for an unconstrained pedestrian and a manual-wheelchair profile.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) Quality Assurance and Quality Control (QA/QC) walkshed metrics estimate reachable pedestrian-network extent from selected points of interest for an unconstrained pedestrian and a manual-wheelchair profile.
 
 ## Significance
 

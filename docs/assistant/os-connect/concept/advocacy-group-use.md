@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-Advocacy groups can use OS-CONNECT to understand mapped pedestrian-network conditions, identify possible gaps, compare areas or destinations, support public education, and bring specific questions to agencies or data stewards. The data are evidence for discussion and analysis, not a final statement about community need.
+Advocacy groups can use OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) to understand mapped pedestrian-network conditions, identify possible gaps, compare areas or destinations, support public education, and bring specific questions to agencies or data stewards. The data are evidence for discussion and analysis, not a final statement about community need.
 
 ## Significance
 

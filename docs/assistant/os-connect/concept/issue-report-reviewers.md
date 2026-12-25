@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-Issue reports are reviewed through the applicable OS-CONNECT data or product stewardship process. The responsible reviewer or team can depend on the issue, dataset, jurisdiction, and workflow; do not assume a named person without current documentation.
+Issue reports are reviewed through the applicable OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) data or product stewardship process. The responsible reviewer or team can depend on the issue, dataset, jurisdiction, and workflow; do not assume a named person without current documentation.
 
 ## Significance
 

@@ -61,7 +61,7 @@ A single map or score is not the whole report.
 1. Read the introduction for the report's purpose and stated limits, then check the glossary and provenance.
 2. Use the inventory section to identify the jurisdiction, dataset version, pipeline, area, and mapped feature counts.
 3. Read the attribute section to distinguish project-required fields, baseline graph fields, and additional reported attributes.
-4. Review the walkshed profiles, travel budget and units, POI coverage, islands, and per-profile counts before interpreting reach.
+4. Review the walkshed profiles, travel budget and units, Point of Interest (POI) coverage, islands, and per-profile counts before interpreting reach.
 5. In connectivity sections, identify the metric, tile aggregation, comparison set, and whether the summary or map uses raw, normalized, log-normalized, or z-scored values.
 6. Treat bottleneck rankings as candidates for local review; check their inputs, exclusions, tile location, and field context.
 

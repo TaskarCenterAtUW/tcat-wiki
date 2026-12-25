@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-No. Project completeness measures whether a dataset has the fields required by the project standard; it does not determine ADA compliance.
+No. Project completeness measures whether a dataset has the fields required by the project standard; it does not determine Americans with Disabilities Act (ADA) compliance.
 
 ## Significance
 

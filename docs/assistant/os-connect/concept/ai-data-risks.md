@@ -51,7 +51,7 @@ Risks include uneven imagery coverage, outdated observations, mislabeled trainin
 
 ## What This Does Not Mean
 
-AI assistance does not make data authoritative, current, complete, or legally sufficient. A high confidence score is not the same as field verification or accessibility for every traveler.
+Artificial Intelligence (AI) assistance does not make data authoritative, current, complete, or legally sufficient. A high confidence score is not the same as field verification or accessibility for every traveler.
 
 ## How To Use This
 

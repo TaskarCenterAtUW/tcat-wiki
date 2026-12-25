@@ -6,6 +6,21 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/) and [Conventional Commits](https://www.conventionalcommits.org/).
 
+## v17.9.3 (2026-12-24)
+
+### Fixed
+
+- **Wiki**: Added the OpenSidewalks definition of each OS-CONNECT feature type to the knowledge base
+- **Wiki**: Spelled out abbreviations at first use across knowledge base articles, using the wiki's abbreviations list
+- **Wiki**: Added the roles needed to create a workspace to the knowledge base
+- **Wiki**: Moved State of the Map US 2026 from Upcoming Events to Past Events
+- **Wiki**: Fixed broken and outdated links on project pages
+- **Wiki**: Explained the `WSP` (Washington State Proviso) prefix and area suffixes in OS-CONNECT dataset names
+- **Wiki**: Linked the TDEI Performance Dashboard from the TDEI knowledge base article
+- **Wiki**: Added CORS, PBF, RBAC, RFC, SDK, and VPN to the abbreviations list and glossary, and spelled them out at first use in the knowledge base
+- **Wiki**: Fixed misplaced sections in the crossing and curb ramp attributes knowledge base articles
+- **Wiki**: Added common chatbot phrasings to knowledge base articles on workspace review
+
 ## v17.9.2 (2026-12-24)
 
 ### Changed

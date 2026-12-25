@@ -34,7 +34,7 @@ tags:
 
 ## Short Answer
 
-Workspaces provides a private OSM-like editing environment for TDEI datasets. OSM-compatible tools can work through its configured endpoint.
+Workspaces provides a private OSM-like editing environment for Transportation Data Exchange Initiative (TDEI) datasets. OSM-compatible tools can work through its configured endpoint.
 
 ## Significance
 
@@ -42,7 +42,7 @@ This reuses familiar editors while keeping project data in its workspace context
 
 ## What This Means
 
-Rapid, JOSM, and AVIV ScoutRoute can serve different editing or contribution roles in a workspace.
+Rapid, Java OpenStreetMap Editor (JOSM), and Accessibility Verification, Improved Validation (AVIV) ScoutRoute can serve different editing or contribution roles in a workspace.
 
 ## What This Does Not Mean
 

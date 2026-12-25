@@ -53,7 +53,7 @@ Review the metric definition, feature and attribute scope, connectivity, profile
 
 ## What This Does Not Mean
 
-High completeness is not ADA compliance, proof of accessibility, or evidence that every person can use the network. Low completeness does not prove that infrastructure is absent.
+High completeness is not Americans with Disabilities Act (ADA) compliance, proof of accessibility, or evidence that every person can use the network. Low completeness does not prove that infrastructure is absent.
 
 ## How To Use This
 

@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-A released dataset in TDEI is a version made available through the system's release and visibility process for its intended audience. It is distinct from a private project dataset or an in-progress edit.
+A released dataset in Transportation Data Exchange Initiative (TDEI) is a version made available through the system's release and visibility process for its intended audience. It is distinct from a private project dataset or an in-progress edit.
 
 ## Significance
 
@@ -60,7 +60,7 @@ Use the TDEI release and dataset metadata as the source of truth, and distinguis
 
 ## Example
 
-An analyst selects a released OSW dataset for a planning map, records its version and scope, and cites it separately from a private workspace used for later edits.
+An analyst selects a released OpenSidewalks (OSW) dataset for a planning map, records its version and scope, and cites it separately from a private workspace used for later edits.
 
 ## Assistant Guidance
 

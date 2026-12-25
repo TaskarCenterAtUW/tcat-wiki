@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-OSW and OSM are different formats used for different data workflows. OSW follows the OpenSidewalks schema for pedestrian-network and accessibility data, while OSM represents geographic objects in the OpenStreetMap data model; a conversion can change structure and available fields.
+OpenSidewalks (OSW) and OpenStreetMap (OSM) are different formats used for different data workflows. OSW follows the OpenSidewalks schema for pedestrian-network and accessibility data, while OSM represents geographic objects in the OpenStreetMap data model; a conversion can change structure and available fields.
 
 ## Significance
 

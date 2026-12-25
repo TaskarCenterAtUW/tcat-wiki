@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-Select a primary TDEI dataset, optionally select an extension dataset, choose **Build Router**, and reload the page when the tool reports that the request is fulfilled.
+Select a primary Transportation Data Exchange Initiative (TDEI) dataset, optionally select an extension dataset, choose **Build Router**, and reload the page when the tool reports that the request is fulfilled.
 
 ## Significance
 

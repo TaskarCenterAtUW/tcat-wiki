@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-Workspaces is a collaborative editing and review environment in the TDEI ecosystem. TDEI manages datasets and provides dataset-level processing and release services; Workspaces provides an isolated place to edit selected data before an explicit export to TDEI.
+Workspaces is a collaborative editing and review environment in the Transportation Data Exchange Initiative (TDEI) ecosystem. TDEI manages datasets and provides dataset-level processing and release services; Workspaces provides an isolated place to edit selected data before an explicit export to TDEI.
 
 ## Significance
 

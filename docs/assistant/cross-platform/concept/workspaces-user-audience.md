@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-Workspaces can serve GIS editors, project managers, reviewers, developers, and mobile-contribution teams.
+Workspaces can serve Geographic Information System (GIS) editors, project managers, reviewers, developers, and mobile-contribution teams.
 
 ## Significance
 
@@ -59,7 +59,7 @@ Choose documentation by role and task rather than showing every feature to every
 
 ## Example
 
-A public-works manager uses TDEI inventory tools while a GIS specialist uses Workspaces for geometry edits.
+A public-works manager uses Transportation Data Exchange Initiative (TDEI) inventory tools while a GIS specialist uses Workspaces for geometry edits.
 
 ## Assistant Guidance
 

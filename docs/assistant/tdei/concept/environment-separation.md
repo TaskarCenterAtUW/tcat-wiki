@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-TDEI development, staging, and production use separate gateways and databases. Credentials for one environment may not work in another.
+Transportation Data Exchange Initiative (TDEI) development, staging, and production use separate gateways and databases. Credentials for one environment may not work in another.
 
 ## Significance
 

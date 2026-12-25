@@ -35,7 +35,7 @@ tags:
 
 ## Short Answer
 
-A newly created workspace may have external app access disabled by default. It must be enabled before it appears as an AVIV ScoutRoute destination.
+A newly created workspace may have external app access disabled by default. It must be enabled before it appears as an Accessibility Verification, Improved Validation (AVIV) ScoutRoute destination.
 
 ## Significance
 

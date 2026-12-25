@@ -43,7 +43,7 @@ tags:
 
 ## Short Answer
 
-Open the current GTFS feed archive and check whether it contains a file named `pathways.txt`. Also check related stop, entrance, and pathway records and the publisher's documentation.
+Open the current General Transit Feed Specification (GTFS) feed archive and check whether it contains a file named `pathways.txt`. Also check related stop, entrance, and pathway records and the publisher's documentation.
 
 ## Significance
 

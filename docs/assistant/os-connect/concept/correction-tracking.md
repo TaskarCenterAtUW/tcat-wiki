@@ -61,7 +61,7 @@ When following up, provide the report or feature reference and the dataset versi
 
 ## Example
 
-An agency keeps the issue reference and affected feature ID, then checks a later OS-CONNECT release for the correction. It separately records whether a downstream application has refreshed.
+An agency keeps the issue reference and affected feature ID, then checks a later OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) release for the correction. It separately records whether a downstream application has refreshed.
 
 ## Assistant Guidance
 

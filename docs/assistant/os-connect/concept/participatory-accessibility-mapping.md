@@ -58,7 +58,7 @@ Use accessible methods, compensate or credit contributions as appropriate, prote
 
 ## Example
 
-A group maps difficult crossings and compares the observations with OS-CONNECT, then submits specific data issues and planning priorities for review.
+A group maps difficult crossings and compares the observations with OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT), then submits specific data issues and planning priorities for review.
 
 ## Assistant Guidance
 

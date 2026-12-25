@@ -48,13 +48,13 @@ tags:
 
 ## Short Answer
 
-To create a workspace from TDEI, open a dataset that is already stored in the [TDEI portal](https://portal.tdei.us/) and use **Open in Workspaces** (or the equivalent action on that dataset). This option opens a **copy of that version of the TDEI dataset** in a private editing sandbox. Editing the copy in Workspaces does not update the dataset already stored in TDEI; changes remain in Workspaces until you export or upload through your jurisdiction's publication workflow.
+To create a workspace from Transportation Data Exchange Initiative (TDEI), open a dataset that is already stored in the [TDEI portal](https://portal.tdei.us/) and use **Open in Workspaces** (or the equivalent action on that dataset). This option opens a **copy of that version of the TDEI dataset** in a private editing sandbox. Editing the copy in Workspaces does not update the dataset already stored in TDEI; changes remain in Workspaces until you export or upload through your jurisdiction's publication workflow.
 
 You can also start from the Workspaces dashboard (**Create Workspace** → **From TDEI**), pick a project group, and select the dataset — same outcome, different starting screen.
 
 ## Significance
 
-TDEI is built to manage **whole datasets** (inventory, metadata, jobs, releases). Workspaces is built for **per-feature editing** in an OSM-compatible sandbox. The "open from TDEI" step is the handoff between those roles: planners and data managers find the authoritative release in TDEI; GIS and mapping staff edit a **copy** in Workspaces without risking the stored release until review and export.
+TDEI is built to manage **whole datasets** (inventory, metadata, jobs, releases). Workspaces is built for **per-feature editing** in an OSM-compatible sandbox. The "open from TDEI" step is the handoff between those roles: planners and data managers find the authoritative release in TDEI; Geographic Information System (GIS) and mapping staff edit a **copy** in Workspaces without risking the stored release until review and export.
 
 ## What This Means
 
@@ -71,12 +71,12 @@ TDEI is built to manage **whole datasets** (inventory, metadata, jobs, releases)
 
 **Accounts and access**
 
-- Workspaces uses **TDEI Login** SSO with the same TDEI Portal account used for TDEI and related tools.
+- Workspaces uses **TDEI Login** Single Sign-On (SSO) with the same TDEI Portal account used for TDEI and related tools.
 - You must have access to the relevant **project group** and dataset in TDEI before you can open it in Workspaces.
 
 **After the workspace exists**
 
-- Edit with supported tools (embedded Rapid, JOSM, Aviv ScoutRoute where published, and related workflows).
+- Edit with supported tools (embedded Rapid, Java OpenStreetMap Editor (JOSM), Aviv ScoutRoute where published, and related workflows).
 - Review changes in Workspaces before any publication step.
 - When ready, **export or upload** back to TDEI (see [Export workspace edits to TDEI](export-workspace-edits-to-tdei.md)) or use other approved export paths described in product documentation.
 
@@ -85,7 +85,7 @@ TDEI is built to manage **whole datasets** (inventory, metadata, jobs, releases)
 - **Not live sync** — The workspace is a **copy**. If TDEI metadata or a newer dataset version is published later, the workspace does **not** automatically update to match.
 - **Not in-place editing of TDEI** — **Open in Workspaces** creates a copy. Changing features in that workspace does **not** update the dataset already stored in TDEI; an explicit export/upload and downstream release process is required.
 - **Not public OSM** — Workspaces data is separate from the global OpenStreetMap database unless your organization follows a distinct OSM contribution process.
-- **Not the only creation path** — Partners can also create workspaces from **blank**, **local OpenSidewalks/OSW files**, or pipelines that first register data in TDEI (for example OSM PBF → TDEI convert job → file upload into Workspaces). Those paths are different workflows.
+- **Not the only creation path** — Partners can also create workspaces from **blank**, **local OpenSidewalks/OSW files**, or pipelines that first register data in TDEI (for example OSM Protocolbuffer Binary Format (PBF) → TDEI convert job → file upload into Workspaces). Those paths are different workflows.
 
 ## How To Use This
 
@@ -94,7 +94,7 @@ TDEI is built to manage **whole datasets** (inventory, metadata, jobs, releases)
 1. Confirm the correct **released dataset and version** in the TDEI portal (check project group, release status, and recency).
 2. **Open in Workspaces** from that dataset, or create from TDEI inside Workspaces as described above.
 3. On the workspace dashboard, note **from TDEI dataset ID** and **version** for audit trails and support questions.
-4. Configure workspace settings if needed (title, external app publish toggles, imagery JSON — see the [Workspaces user manual](../../../workspaces/user-manual/settings/index.md)).
+4. Configure workspace settings if needed (title, external app publish toggles, imagery JavaScript Object Notation (JSON) — see the [Workspaces user manual](../../../workspaces/user-manual/settings/index.md)).
 5. Edit in the chosen editor; coordinate teams so multiple groups do not assume they are editing the same live TDEI release without communication.
 6. Run review in Workspaces, then follow your jurisdiction's steps to **export to TDEI** and publish or download as required.
 
@@ -112,15 +112,15 @@ TDEI is built to manage **whole datasets** (inventory, metadata, jobs, releases)
 
 ## Example
 
-A city has an OS-CONNECT pedestrian dataset for its service area stored in TDEI at version 2. A GIS analyst opens that dataset in the TDEI portal and selects **Open in Workspaces**. Workspaces creates a new workspace under the city's project group with **from TDEI dataset ID** and **version 2** shown on the dashboard. The analyst edits curb ramps and crossings in Rapid over several weeks. The TDEI release remains unchanged until the team completes review and performs an export back to TDEI. Meanwhile, if TDEI publishes version 3, the existing workspace still reflects version 2 unless the team deliberately creates a new workspace from the newer release.
+A city has an OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) pedestrian dataset for its service area stored in TDEI at version 2. A GIS analyst opens that dataset in the TDEI portal and selects **Open in Workspaces**. Workspaces creates a new workspace under the city's project group with **from TDEI dataset ID** and **version 2** shown on the dashboard. The analyst edits curb ramps and crossings in Rapid over several weeks. The TDEI release remains unchanged until the team completes review and performs an export back to TDEI. Meanwhile, if TDEI publishes version 3, the existing workspace still reflects version 2 unless the team deliberately creates a new workspace from the newer release.
 
 ## Assistant Guidance
 
 - Lead with the **copy / sandbox** boundary: TDEI stores releases; Workspaces edits a diverging copy.
 - Ask for **project group**, **dataset ID**, and **version** when troubleshooting "wrong" or stale data.
 - Distinguish **TDEI dataset managers** (inventory, releases, jobs) from **Workspaces editors** (feature-level GIS work)—both may be the same person in small agencies.
-- Point procedural detail to the [TCAT Wiki Workspaces section](../../index.md) and TDEI portal user manual for jobs and registration; do not invent UI labels beyond what documentation and the cited workshop materials describe.
-- For export, publication, and legal or ADA claims, defer to [export workflow](export-workspace-edits-to-tdei.md) and [ADA compliance boundaries](../../cross-platform/concept/ada-compliance-boundaries.md).
+- Point procedural detail to the [TCAT Wiki Workspaces section](../../index.md) and TDEI portal user manual for jobs and registration; do not invent User Interface (UI) labels beyond what documentation and the cited workshop materials describe.
+- For export, publication, and legal or Americans with Disabilities Act (ADA) claims, defer to [export workflow](export-workspace-edits-to-tdei.md) and [ADA compliance boundaries](../../cross-platform/concept/ada-compliance-boundaries.md).
 - If environment, permissions, or release timing are unknown, **abstain** from stating what the user will see or when data will go live.
 
 ## Related Concepts

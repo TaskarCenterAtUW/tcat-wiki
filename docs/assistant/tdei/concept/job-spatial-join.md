@@ -60,7 +60,7 @@ A pedestrian network is joined with a jurisdiction boundary layer so features ca
 
 ## Assistant Guidance
 
-Ask which layers, CRS, join predicate, and intended output are involved.
+Ask which layers, Coordinate Reference System (CRS), join predicate, and intended output are involved.
 
 ## Related Concepts
 

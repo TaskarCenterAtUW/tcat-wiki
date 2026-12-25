@@ -42,7 +42,7 @@ tags:
 
 ## Short Answer
 
-Read each QA/QC map with its legend, metric unit, jurisdiction boundary, dataset version, linked detail, and visual accessibility cues such as contrast, shape, and line width. When multiple walkshed profiles are displayed, the report draws the smaller-reach profile over the larger one regardless of the order in which layers were toggled.
+Read each Quality Assurance and Quality Control (QA/QC) map with its legend, metric unit, jurisdiction boundary, dataset version, linked detail, and visual accessibility cues such as contrast, shape, and line width. When multiple walkshed profiles are displayed, the report draws the smaller-reach profile over the larger one regardless of the order in which layers were toggled.
 
 ## Significance
 

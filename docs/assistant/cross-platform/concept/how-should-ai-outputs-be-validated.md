@@ -45,7 +45,7 @@ tags:
 
 ## Short Answer
 
-Validate AI outputs against representative, current, and appropriately authoritative evidence before using them for accessibility, routing, planning, or release decisions. Document the source, model or process, version, test sample, errors, reviewer, and decision.
+Validate Artificial Intelligence (AI) outputs against representative, current, and appropriately authoritative evidence before using them for accessibility, routing, planning, or release decisions. Document the source, model or process, version, test sample, errors, reviewer, and decision.
 
 ## Significance
 

@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-When a jurisdiction disagrees with OS-CONNECT data, document the specific feature, location, release, evidence, and requested correction. The disagreement should be reviewed through the current data or stewardship process rather than resolved by assumption.
+When a jurisdiction disagrees with OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) data, document the specific feature, location, release, evidence, and requested correction. The disagreement should be reviewed through the current data or stewardship process rather than resolved by assumption.
 
 ## Significance
 

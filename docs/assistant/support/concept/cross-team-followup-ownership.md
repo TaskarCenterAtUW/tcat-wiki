@@ -67,7 +67,7 @@ Use the narrowest responsible owner for each action, maintain one clear external
 
 ## Example
 
-A question spans an OS-CONNECT release and an AccessMap route. Support identifies the dataset steward and routing-product owner, then coordinates the handoff while keeping the partner's original context intact.
+A question spans an OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) release and an AccessMap route. Support identifies the dataset steward and routing-product owner, then coordinates the handoff while keeping the partner's original context intact.
 
 ## Assistant Guidance
 

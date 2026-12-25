@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-Provenance identifies the dataset and source context, the processing versions, and the distinct dates associated with a QA/QC report.
+Provenance identifies the dataset and source context, the processing versions, and the distinct dates associated with a Quality Assurance and Quality Control (QA/QC) report.
 
 ## Significance
 
@@ -47,7 +47,7 @@ It lets readers distinguish data changes from report presentation changes.
 
 ## What This Means
 
-Read each provenance field separately: dataset name and version, collection date, imagery reference year, registry-ingest timestamp, report-generation timestamp, QA/QC pipeline version, report-code release tag or commit, and POI sources or snapshot date. Record only fields the report provides; label an absent value “Not provided” rather than filling the gap from another date.
+Read each provenance field separately: dataset name and version, collection date, imagery reference year, registry-ingest timestamp, report-generation timestamp, QA/QC pipeline version, report-code release tag or commit, and Point of Interest (POI) sources or snapshot date. Record only fields the report provides; label an absent value “Not provided” rather than filling the gap from another date.
 
 ## What This Does Not Mean
 

@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-The TDEI data viewer presents released datasets for viewing without the same login flow used by the portal. It is intended for publicly viewable releases.
+The Transportation Data Exchange Initiative (TDEI) data viewer presents released datasets for viewing without the same login flow used by the portal. It is intended for publicly viewable releases.
 
 ## Significance
 

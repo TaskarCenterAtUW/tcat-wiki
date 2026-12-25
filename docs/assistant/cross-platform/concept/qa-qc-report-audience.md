@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-QA/QC reports are designed to help non-technical readers understand mapped pedestrian data and possible priorities.
+Quality Assurance and Quality Control (QA/QC) reports are designed to help non-technical readers understand mapped pedestrian data and possible priorities.
 
 ## Significance
 

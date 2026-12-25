@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-AI may assist pedestrian-data stewardship by finding possible duplicates or gaps, organizing issue reports, comparing releases, suggesting records for review, or summarizing documented changes. The specific capability and current availability must be verified.
+Artificial Intelligence (AI) may assist pedestrian-data stewardship by finding possible duplicates or gaps, organizing issue reports, comparing releases, suggesting records for review, or summarizing documented changes. The specific capability and current availability must be verified.
 
 ## Significance
 

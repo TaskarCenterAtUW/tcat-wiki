@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-In QA/QC reports, an accessibility island represents a group of points of interest (POIs) connected under the report's sidewalk-only pedestrian analysis but not connected to other such groups. The analysis starts forward walksheds at selected POIs; it does not model every possible trip origin.
+In Quality Assurance and Quality Control (QA/QC) reports, an accessibility island represents a group of points of interest (POIs) connected under the report's sidewalk-only pedestrian analysis but not connected to other such groups. The analysis starts forward walksheds at selected POIs; it does not model every possible trip origin.
 
 ## Significance
 

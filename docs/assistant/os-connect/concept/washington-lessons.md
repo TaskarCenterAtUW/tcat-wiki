@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-Washington's OS-CONNECT work illustrates the value of shared pedestrian-network data, explicit quality review, and a process for tracking corrections through later releases. The lessons are operational and context-dependent rather than a universal prescription for every jurisdiction.
+Washington's OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) work illustrates the value of shared pedestrian-network data, explicit quality review, and a process for tracking corrections through later releases. The lessons are operational and context-dependent rather than a universal prescription for every jurisdiction.
 
 ## Significance
 
@@ -46,7 +46,7 @@ Statewide or multi-jurisdictional network data requires coordination among publi
 
 ## What This Means
 
- - Treat data collection, QA/QC, correction tracking, and release as connected activities.
+ - Treat data collection, Quality Assurance and Quality Control (QA/QC), correction tracking, and release as connected activities.
  - Make dataset scope, provenance, and known gaps visible to users.
  - Adapt lessons to local governance, resources, and data conditions.
 

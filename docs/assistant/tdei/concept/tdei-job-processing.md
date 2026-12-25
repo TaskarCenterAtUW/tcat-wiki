@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-TDEI jobs are submitted operations that process datasets. Examples include validation, format conversion, quality metrics, union, and spatial join.
+Transportation Data Exchange Initiative (TDEI) jobs are submitted operations that process datasets. Examples include validation, format conversion, quality metrics, union, and spatial join.
 
 ## Significance
 
@@ -56,7 +56,7 @@ Record the job type, input dataset IDs, parameters, status, and result. Use the 
 
 ## Example
 
-A user runs OSW Validate on an uploaded file, then reviews the validation messages before attempting another processing step.
+A user runs OpenSidewalks (OSW) Validate on an uploaded file, then reviews the validation messages before attempting another processing step.
 
 ## Assistant Guidance
 

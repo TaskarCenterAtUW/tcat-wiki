@@ -59,7 +59,7 @@ Ask for the workspace source, version, creation date, and latest edit or import 
 
 ## Example
 
-A reviewer discovers that a newer TDEI release exists, compares it with the workspace, and decides whether to refresh or re-review before export.
+A reviewer discovers that a newer Transportation Data Exchange Initiative (TDEI) release exists, compares it with the workspace, and decides whether to refresh or re-review before export.
 
 ## Assistant Guidance
 

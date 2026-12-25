@@ -34,7 +34,7 @@ tags:
 
 ## Short Answer
 
-Prepare the required coordinate CSV, select profiles and budgets, submit the batch, and review each result and failure.
+Prepare the required coordinate Comma-Separated Values (CSV), select profiles and budgets, submit the batch, and review each result and failure.
 
 ## Significance
 

@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-POIs may be grouped together in an analysis to organize destinations by category, simplify reporting, and compare network access to similar types of places. The exact grouping rules depend on the source and report.
+Points of Interest (POIs) may be grouped together in an analysis to organize destinations by category, simplify reporting, and compare network access to similar types of places. The exact grouping rules depend on the source and report.
 
 ## Significance
 
@@ -58,7 +58,7 @@ Use the report's definitions, document the source and date, validate important d
 
 ## Example
 
-A QA/QC report groups clinics and hospitals to summarize access, while the analyst checks individual entrances and services before making a facility-specific conclusion.
+A Quality Assurance and Quality Control (QA/QC) report groups clinics and hospitals to summarize access, while the analyst checks individual entrances and services before making a facility-specific conclusion.
 
 ## Assistant Guidance
 

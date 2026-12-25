@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT may be one input to an ADA transition-planning process. Additional data commonly include the public entity's facilities and right-of-way responsibilities, inventories of barriers and accessible features, field evidence, ownership, priorities, costs, schedules, responsible parties, and records of public input. The required evidence depends on the jurisdiction and plan scope.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) may be one input to an Americans with Disabilities Act (ADA) transition-planning process. Additional data commonly include the public entity's facilities and right-of-way responsibilities, inventories of barriers and accessible features, field evidence, ownership, priorities, costs, schedules, responsible parties, and records of public input. The required evidence depends on the jurisdiction and plan scope.
 
 ## Significance
 

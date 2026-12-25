@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-Agencies should validate OS-CONNECT locally by comparing the exact release with authoritative local records, imagery, field observations, and staff or community knowledge for the intended use.
+Agencies should validate OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) locally by comparing the exact release with authoritative local records, imagery, field observations, and staff or community knowledge for the intended use.
 
 ## Significance
 

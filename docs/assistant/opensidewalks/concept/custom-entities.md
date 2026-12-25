@@ -62,7 +62,7 @@ Confirm that no predefined Core or Adjacent entity fits, then choose the custom 
 
 ## Example
 
-A GTFS bus stop can be represented as a Custom Point when the applicable schema version has no predefined entity for that feature. The feature can preserve `ext:stop_id` and `ext:stop_name` alongside its unique `_id` and WGS-84 coordinates. It remains non-routable unless separately represented by appropriate Core Entities.
+A General Transit Feed Specification (GTFS) bus stop can be represented as a Custom Point when the applicable schema version has no predefined entity for that feature. The feature can preserve `ext:stop_id` and `ext:stop_name` alongside its unique `_id` and WGS-84 coordinates. It remains non-routable unless separately represented by appropriate Core Entities.
 
 ## Assistant Guidance
 

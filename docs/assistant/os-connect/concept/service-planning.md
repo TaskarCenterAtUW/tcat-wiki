@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT can provide pedestrian-network context for service-planning and reliability discussions, such as access to stops or connections along a corridor. It does not by itself measure transit operations or guarantee service reliability.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) can provide pedestrian-network context for service-planning and reliability discussions, such as access to stops or connections along a corridor. It does not by itself measure transit operations or guarantee service reliability.
 
 ## Significance
 

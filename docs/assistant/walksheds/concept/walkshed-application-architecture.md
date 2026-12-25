@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-Walksheds is a browser-based analysis tool that loads a TDEI pedestrian network, builds a routing graph, applies preferences and cost functions, and produces walkshed results, scenarios, statistics, and optional edits.
+Walksheds is a browser-based analysis tool that loads a Transportation Data Exchange Initiative (TDEI) pedestrian network, builds a routing graph, applies preferences and cost functions, and produces walkshed results, scenarios, statistics, and optional edits.
 
 ## Significance
 
@@ -60,7 +60,7 @@ Record dataset versions, extension layers, preferences, cost functions, and scen
 
 ## Example
 
-A planner loads an OS-CONNECT dataset, overlays an extension dataset, builds a router, and compares two saved profile scenarios.
+A planner loads an OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) dataset, overlays an extension dataset, builds a router, and compares two saved profile scenarios.
 
 ## Assistant Guidance
 

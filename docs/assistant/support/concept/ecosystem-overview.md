@@ -47,7 +47,7 @@ tags:
 
 ## Short Answer
 
-These names refer to different layers of a transportation-accessibility ecosystem: TDEI manages data and releases, OS-CONNECT provides pedestrian-network data and viewing, OpenSidewalks defines pedestrian-network data structures, OpenStreetMap is a collaborative geographic database, AccessMap performs accessibility-aware routing, Walksheds analyzes reachable areas, and GTFS, GTFS Pathways, and GTFS-Flex describe transit data or services.
+These names refer to different layers of a transportation-accessibility ecosystem: Transportation Data Exchange Initiative (TDEI) manages data and releases, OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) provides pedestrian-network data and viewing, OpenSidewalks defines pedestrian-network data structures, OpenStreetMap is a collaborative geographic database, AccessMap performs accessibility-aware routing, Walksheds analyzes reachable areas, and General Transit Feed Specification (GTFS), GTFS Pathways, and General Transit Feed Specification, Flex Extension (GTFS-Flex) describe transit data or services.
 
 ## Significance
 
@@ -71,7 +71,7 @@ Start with the user's outcome, then explain only the relevant products and bound
 
 ## Example
 
-An agency needs station-internal pathways and surrounding sidewalk access. Staff distinguish GTFS Pathways from OS-CONNECT, then identify which release and routing or GIS workflow is needed for each.
+An agency needs station-internal pathways and surrounding sidewalk access. Staff distinguish GTFS Pathways from OS-CONNECT, then identify which release and routing or Geographic Information System (GIS) workflow is needed for each.
 
 ## Assistant Guidance
 

@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-Project-group points of contact can review dataset feedback in the TDEI Portal. Reports submitted through the TDEI Data Viewer also appear as **Feedback** items in the review lists of all open Workspaces created from the same TDEI dataset.
+Project-group points of contact can review dataset feedback in the Transportation Data Exchange Initiative (TDEI) Portal. Reports submitted through the TDEI Data Viewer also appear as **Feedback** items in the review lists of all open Workspaces created from the same TDEI dataset.
 
 ## Significance
 

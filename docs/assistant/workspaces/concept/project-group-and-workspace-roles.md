@@ -48,7 +48,7 @@ tags:
 
 ## Short Answer
 
-TDEI Project Group **POCs** (admins) have full control of the workspace and its settings. Project Group members can access and modify workspace data; within that workspace, **Owner** and **Validator** roles add review and settings privileges, while **Member** does not include those additional privileges.
+Transportation Data Exchange Initiative (TDEI) Project Group **POCs** (admins) have full control of the workspace and its settings. Project Group members can access and modify workspace data; within that workspace, **Owner** and **Validator** roles add review and settings privileges, while **Member** does not include those additional privileges.
 
 Workspaces **teams** are separate from both. Teams organize contributors and metrics; they do not grant or revoke access.
 
@@ -58,7 +58,7 @@ The layers affect different actions: workspace editing, workspace settings, revi
 
 ## What This Means
 
-- **POC / Project Group Admin** — the Workspaces manual describes POCs as having full control of the workspace and its settings; they can manage member roles when the controls are available.
+- **POC / Project Group Admin** — the Workspaces manual describes Points of Contact (POCs) as having full control of the workspace and its settings; they can manage member roles when the controls are available.
 - **Project Group member** — can access and modify data in the workspace.
 - **Workspace Owner** — can review changesets and modify workspace settings.
 - **Workspace Validator** — can review changesets.

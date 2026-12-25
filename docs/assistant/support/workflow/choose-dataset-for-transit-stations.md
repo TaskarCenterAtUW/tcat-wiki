@@ -43,7 +43,7 @@ tags:
 
 ## Short Answer
 
-Use the transit agency's GTFS-Pathways feed for station-internal pathway data. Use OS-CONNECT or another pedestrian dataset for the surrounding walking network.
+Use the transit agency's General Transit Feed Specification, Pathways Extension (GTFS-Pathways) feed for station-internal pathway data. Use OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) or another pedestrian dataset for the surrounding walking network.
 
 ## Significance
 
@@ -63,7 +63,7 @@ Choose sources by the boundary of the analysis and document each version.
 
 ## Example
 
-A station study joins GTFS pathway records with nearby pedestrian edges and validates the connection at the entrance.
+A station study joins General Transit Feed Specification (GTFS) pathway records with nearby pedestrian edges and validates the connection at the entrance.
 
 ## Assistant Guidance
 

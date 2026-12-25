@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT can support mobility equity by making pedestrian-network conditions and possible access gaps available for comparison, review, and community or agency discussion. It does not create equity or measure lived mobility outcomes by itself.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) can support mobility equity by making pedestrian-network conditions and possible access gaps available for comparison, review, and community or agency discussion. It does not create equity or measure lived mobility outcomes by itself.
 
 ## Significance
 

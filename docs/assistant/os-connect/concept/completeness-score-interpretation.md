@@ -46,7 +46,7 @@ Complete metadata supports more consistent routing, accessibility analysis, and 
 
 ## What This Means
 
-The QA/QC manual describes summary and tag-level completeness for pedestrian features, including fields such as length, surface, incline, width, IDs, and node references. Interpret the report's stated feature types and tags; completeness is about tag presence, not whether values are accurate.
+The Quality Assurance and Quality Control (QA/QC) manual describes summary and tag-level completeness for pedestrian features, including fields such as length, surface, incline, width, IDs, and node references. Interpret the report's stated feature types and tags; completeness is about tag presence, not whether values are accurate.
 
 ## What This Does Not Mean
 
@@ -62,7 +62,7 @@ A sidewalk dataset with width values on 90% of features has higher width complet
 
 ## Assistant Guidance
 
-State whether the metric concerns attribute presence or another quality dimension. Abstain from ADA conclusions.
+State whether the metric concerns attribute presence or another quality dimension. Abstain from Americans with Disabilities Act (ADA) conclusions.
 
 ## Related Concepts
 

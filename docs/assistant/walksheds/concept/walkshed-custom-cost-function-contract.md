@@ -45,7 +45,7 @@ The contract determines whether a custom analysis can calculate, penalize, or ex
 
 ## What This Means
 
-The generator receives the graph and UI preference parameters. The edge function receives incoming node `u`, outgoing node `v`, and an attribute dictionary `d`. A non-negative float is a traversal cost; `None` excludes the edge.
+The generator receives the graph and User Interface (UI) preference parameters. The edge function receives incoming node `u`, outgoing node `v`, and an attribute dictionary `d`. A non-negative float is a traversal cost; `None` excludes the edge.
 
 ## What This Does Not Mean
 

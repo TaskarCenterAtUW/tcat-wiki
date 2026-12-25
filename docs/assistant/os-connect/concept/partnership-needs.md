@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-Sustained pedestrian-data work may require partnerships among technical stewards, jurisdictions, transit agencies, MPOs, disability and advocacy groups, community organizations, researchers, and open-source contributors.
+Sustained pedestrian-data work may require partnerships among technical stewards, jurisdictions, transit agencies, Metropolitan Planning Organizations (MPOs), disability and advocacy groups, community organizations, researchers, and open-source contributors.
 
 ## Significance
 

@@ -37,7 +37,7 @@ tags:
 
 ## Short Answer
 
-Check the dataset's ID, name, version, upload timestamp, project group, service, derived dataset ID, and validity dates in TDEI. Compare its geographic scope and intended use with the decision area, and verify known local changes with the data steward or field checks.
+Check the dataset's ID, name, version, upload timestamp, project group, service, derived dataset ID, and validity dates in Transportation Data Exchange Initiative (TDEI). Compare its geographic scope and intended use with the decision area, and verify known local changes with the data steward or field checks.
 
 ## Significance
 

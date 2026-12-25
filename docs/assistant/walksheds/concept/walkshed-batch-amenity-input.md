@@ -34,7 +34,7 @@ tags:
 
 ## Short Answer
 
-Batch walksheds primarily need the coordinates of the origin or amenity locations, in the current required CSV format.
+Batch walksheds primarily need the coordinates of the origin or amenity locations, in the current required Comma-Separated Values (CSV) format.
 
 ## Significance
 
@@ -58,7 +58,7 @@ A park export is reduced to labeled coordinates for a batch request.
 
 ## Assistant Guidance
 
-Verify the current input schema and preserve the original POI dataset.
+Verify the current input schema and preserve the original Point of Interest (POI) dataset.
 
 ## Related Concepts
 

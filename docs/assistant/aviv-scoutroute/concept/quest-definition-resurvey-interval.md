@@ -49,7 +49,7 @@ The global setting determines when previously submitted features can become avai
 
 ## What This Means
 
-When a quest is submitted for a data element, AVIV ScoutRoute records the element's last-edited time. The `recency_period` value specifies how much elapsed time in days must pass before the quest can be shown for that element again. The check is based on elapsed time, not a calendar-date boundary: with `recency_period: 1`, a survey at 11:59 PM becomes eligible again after 24 hours: at 11:59 PM the following day. With `recency_period: 0`, the recency condition is satisfied immediately, so the quest can be resurveyed without a waiting period.
+When a quest is submitted for a data element, Accessibility Verification, Improved Validation (AVIV) ScoutRoute records the element's last-edited time. The `recency_period` value specifies how much elapsed time in days must pass before the quest can be shown for that element again. The check is based on elapsed time, not a calendar-date boundary: with `recency_period: 1`, a survey at 11:59 PM becomes eligible again after 24 hours: at 11:59 PM the following day. With `recency_period: 0`, the recency condition is satisfied immediately, so the quest can be resurveyed without a waiting period.
 
 Previously submitted answers are not cleared when the interval elapses. When the quest becomes visible again, those answers can be prefilled so a contributor can review and revalidate them. Submitting the confirmed answers creates a changeset and updates `timestampEdited`.
 

@@ -35,7 +35,7 @@ tags:
 
 ## Short Answer
 
-Ownership of OS-CONNECT data and its component sources depends on the dataset's governance, contributors, licenses, and release terms. Do not infer ownership solely from who publishes a viewer or download.
+Ownership of OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) data and its component sources depends on the dataset's governance, contributors, licenses, and release terms. Do not infer ownership solely from who publishes a viewer or download.
 
 ## Significance
 

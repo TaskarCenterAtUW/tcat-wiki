@@ -53,7 +53,7 @@ A survey may record whether an approved allowance applies, the allowed minimum, 
 
 ## What This Does Not Mean
 
-The term does not automatically excuse a nonconforming condition or prove ADA compliance. Legal and engineering interpretations require the responsible authority.
+The term does not automatically excuse a nonconforming condition or prove Americans with Disabilities Act (ADA) compliance. Legal and engineering interpretations require the responsible authority.
 
 ## How To Use This
 

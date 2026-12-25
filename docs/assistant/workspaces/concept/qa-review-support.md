@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-Workspaces can support QA review by providing reviewable changesets, feature history, source and contributor metadata, workspace roles, notes, and interfaces for inspecting edits before export.
+Workspaces can support Quality Assurance (QA) review by providing reviewable changesets, feature history, source and contributor metadata, workspace roles, notes, and interfaces for inspecting edits before export.
 
 ## Significance
 

@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-Workspaces is an editing and collaboration environment; OS-CONNECT is a pedestrian-network data product and viewer. A workspace may be used to work with related data, but OS-CONNECT viewing and release are separate product and workflow contexts.
+Workspaces is an editing and collaboration environment; OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) is a pedestrian-network data product and viewer. A workspace may be used to work with related data, but OS-CONNECT viewing and release are separate product and workflow contexts.
 
 ## Significance
 

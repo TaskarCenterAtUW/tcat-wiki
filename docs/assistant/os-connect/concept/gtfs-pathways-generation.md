@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT and GTFS Pathways describe different kinds of network data. OS-CONNECT does not automatically generate an agency's GTFS Pathways feed; producing station-pathway data requires an appropriate transit-data workflow and agency review.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) and General Transit Feed Specification (GTFS) Pathways describe different kinds of network data. OS-CONNECT does not automatically generate an agency's GTFS Pathways feed; producing station-pathway data requires an appropriate transit-data workflow and agency review.
 
 ## Significance
 
@@ -58,7 +58,7 @@ The distinction prevents a pedestrian inventory from being treated as a transit 
 
 ## How To Use This
 
-Identify whether the goal is surrounding pedestrian access or station-internal pathway data. Consult the current agency and TDEI workflow before proposing a conversion.
+Identify whether the goal is surrounding pedestrian access or station-internal pathway data. Consult the current agency and Transportation Data Exchange Initiative (TDEI) workflow before proposing a conversion.
 
 ## Example
 

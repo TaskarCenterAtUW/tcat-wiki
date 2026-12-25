@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-Batch requests use coordinate-based CSV input with the expected column names, but batch processing does not support every mobility-profile setting available in the Walksheds interface or URL parameters.
+Batch requests use coordinate-based Comma-Separated Values (CSV) input with the expected column names, but batch processing does not support every mobility-profile setting available in the Walksheds interface or URL parameters.
 
 ## Significance
 
@@ -46,7 +46,7 @@ Correct structure prevents avoidable invalid-input failures.
 
 Prepare the file according to the current batch format: `lon`, `lat`, `maxuphill`, `maxdownhill`, `avoidcurbs`, `reversewalkshed`, `maxcost`, and optional `name`. These fields represent the batch settings currently identified for maximum uphill, maximum downhill, avoiding curbs, reverse walksheds, and maximum cost. Validate coordinates, booleans, decimal slope values, and cost units.
 
-Do not assume that a mobility-profile setting exposed in the regular Walksheds UI interface or URL is available in batch processing. For example, the **Avoid street** slider in the interface and the corresponding street-avoidance factor in the URL are not supported in Walksheds batch processing.
+Do not assume that a mobility-profile setting exposed in the regular Walksheds user interface (UI) or URL is available in batch processing. For example, the **Avoid street** slider in the interface and the corresponding street-avoidance factor in the URL are not supported in Walksheds batch processing.
 
 ## What This Does Not Mean
 

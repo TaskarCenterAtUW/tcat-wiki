@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT can support a curb-ramp inventory as a screening or reference input when its coverage, attributes, version, and limitations fit the intended use. A jurisdiction should supplement it with authoritative local records and current field or inspection evidence.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) can support a curb-ramp inventory as a screening or reference input when its coverage, attributes, version, and limitations fit the intended use. A jurisdiction should supplement it with authoritative local records and current field or inspection evidence.
 
 ## Significance
 

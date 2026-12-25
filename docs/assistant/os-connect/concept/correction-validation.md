@@ -53,7 +53,7 @@ Validation protects the quality and traceability of released pedestrian data. It
 
 ## What This Does Not Mean
 
-Validation is not a guarantee that the physical condition has been fully surveyed. A reviewed correction does not automatically update OpenStreetMap, TDEI, or downstream products.
+Validation is not a guarantee that the physical condition has been fully surveyed. A reviewed correction does not automatically update OpenStreetMap, Transportation Data Exchange Initiative (TDEI), or downstream products.
 
 ## How To Use This
 

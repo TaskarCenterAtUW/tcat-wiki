@@ -44,7 +44,7 @@ tags:
 
 ## Short Answer
 
-No. Completeness metrics in OS-CONNECT QA/QC reports is a data coverage and modeling concept. ADA compliance is a legal and technical determination made by professional evaluation of real-world conditions.
+No. Completeness metrics in OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) Quality Assurance and Quality Control (QA/QC) reports is a data coverage and modeling concept. Americans with Disabilities Act (ADA) compliance is a legal and technical determination made by professional evaluation of real-world conditions.
 
 ## Significance
 

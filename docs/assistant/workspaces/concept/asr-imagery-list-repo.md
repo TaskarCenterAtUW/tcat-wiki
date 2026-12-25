@@ -40,11 +40,11 @@ tags:
 
 ## Short Answer
 
-The ASR imagery list repository is the documented source for the schema and examples used to describe custom imagery for AVIV ScoutRoute and related Workspaces configuration. Use the current repository version and examples rather than relying on an older copy.
+The AVIV ScoutRoute (ASR) imagery list repository is the documented source for the schema and examples used to describe custom imagery for Accessibility Verification, Improved Validation (AVIV) ScoutRoute and related Workspaces configuration. Use the current repository version and examples rather than relying on an older copy.
 
 ## Significance
 
-A shared schema helps configuration authors describe imagery consistently and validate JSON before it is used by an app or workspace.
+A shared schema helps configuration authors describe imagery consistently and validate JavaScript Object Notation (JSON) before it is used by an app or workspace.
 
 ## What This Means
 

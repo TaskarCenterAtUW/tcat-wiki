@@ -42,11 +42,11 @@ tags:
 
 ## Short Answer
 
-Reproject source geometry to WGS-84, map source fields to OSW properties, preserve provenance with `ext:` fields, create valid GeoJSON, and validate against the target schema.
+Reproject source geometry to WGS-84, map source fields to OpenSidewalks (OSW) properties, preserve provenance with `ext:` fields, create valid GeoJSON, and validate against the target schema.
 
 ## Significance
 
-Conversion makes existing agency or GIS sidewalk inventories available for pedestrian routing and analysis while preserving source context.
+Conversion makes existing agency or Geographic Information System (GIS) sidewalk inventories available for pedestrian routing and analysis while preserving source context.
 
 ## What This Means
 
@@ -58,7 +58,7 @@ A sample Seattle conversion or a successful geometry transformation does not est
 
 ## How To Use This
 
-Inspect the source CRS and fields, transform geometry, map fields explicitly, check unique IDs and LineString geometry, then run the matching OSW validator before ingestion.
+Inspect the source Coordinate Reference System (CRS) and fields, transform geometry, map fields explicitly, check unique IDs and LineString geometry, then run the matching OSW validator before ingestion.
 
 ## Example
 

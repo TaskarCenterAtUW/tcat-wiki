@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-Check the same location in OS-CONNECT or imagery, identify whether the problem is geometry or attributes, and report source-data errors through OS-CONNECT.
+Check the same location in OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) or imagery, identify whether the problem is geometry or attributes, and report source-data errors through OS-CONNECT.
 
 ## Significance
 

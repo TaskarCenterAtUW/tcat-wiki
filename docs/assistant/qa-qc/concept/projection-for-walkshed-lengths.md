@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-For Pacific Northwest calculations, EPSG:26910 (UTM zone 10N) was found to produce walkshed lengths closer to manual GIS measurements than Web Mercator, EPSG:3857.
+For Pacific Northwest calculations, EPSG:26910, the Universal Transverse Mercator (UTM) zone 10N projection, was found to produce walkshed lengths closer to manual Geographic Information System (GIS) measurements than Web Mercator, EPSG:3857.
 
 ## Significance
 

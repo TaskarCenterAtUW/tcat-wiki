@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT QA/QC intersection metrics use mapped sidewalk availability, crossings, curb-ramp conditions, connectivity, and crossing distance to estimate modeled intersection traversability.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) Quality Assurance and Quality Control (QA/QC) intersection metrics use mapped sidewalk availability, crossings, curb-ramp conditions, connectivity, and crossing distance to estimate modeled intersection traversability.
 
 ## Significance
 
@@ -51,7 +51,7 @@ The QA/QC manual describes IXN scores as modeled indicators of intersection trav
 
 ## What This Does Not Mean
 
-The score represents the modeled dataset and rules. It does not prove that an intersection is safe, accessible to every person, or compliant with ADA requirements.
+The score represents the modeled dataset and rules. It does not prove that an intersection is safe, accessible to every person, or compliant with Americans with Disabilities Act (ADA) requirements.
 
 ## How To Use This
 

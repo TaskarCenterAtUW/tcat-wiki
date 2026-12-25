@@ -53,7 +53,7 @@ The **Members** page lists users in the active project group. A matching account
 ## What This Does Not Mean
 
 - Finding a user in one group's member list does not show that they belong to other project groups.
-- The existence of a user's email address or TDEI account in the system does not, by itself, confirm project-group membership.
+- The existence of a user's email address or Transportation Data Exchange Initiative (TDEI) account in the system does not, by itself, confirm project-group membership.
 - Membership does not automatically grant every dataset, service, workspace, or publishing permission. Review the displayed role and the relevant product workflow.
 
 ## How To Use This
@@ -73,7 +73,7 @@ If the user is not listed, verify the active project group and the user's regist
 
 ## Example
 
-A project administrator needs to confirm that a GIS analyst can access a group's data. The administrator switches to the correct project group, opens **Members**, searches for the analyst, and confirms the analyst's account and assigned role. The administrator then checks the relevant dataset or service permissions separately.
+A project administrator needs to confirm that a Geographic Information System (GIS) analyst can access a group's data. The administrator switches to the correct project group, opens **Members**, searches for the analyst, and confirms the analyst's account and assigned role. The administrator then checks the relevant dataset or service permissions separately.
 
 ## Assistant Guidance
 

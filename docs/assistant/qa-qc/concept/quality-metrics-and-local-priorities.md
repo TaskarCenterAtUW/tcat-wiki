@@ -57,7 +57,7 @@ Validate candidate locations and document why local priorities change an interpr
 
 ## Example
 
-A missing local park is added to the POI context before a connectivity priority is selected.
+A missing local park is added to the Point of Interest (POI) context before a connectivity priority is selected.
 
 ## Assistant Guidance
 

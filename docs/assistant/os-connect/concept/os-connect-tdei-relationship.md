@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT is a pedestrian-network data product or release, while TDEI provides services for datasets, metadata, processing, downloads, and releases. An OS-CONNECT dataset may be distributed or managed through TDEI workflows when the current release documentation says so.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) is a pedestrian-network data product or release, while Transportation Data Exchange Initiative (TDEI) provides services for datasets, metadata, processing, downloads, and releases. An OS-CONNECT dataset may be distributed or managed through TDEI workflows when the current release documentation says so.
 
 ## Significance
 

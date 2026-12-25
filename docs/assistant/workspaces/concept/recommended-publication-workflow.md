@@ -60,7 +60,7 @@ Use current environment-specific instructions and agency criteria, keep edits pr
 
 ## Example
 
-A jurisdiction reviews a workspace, exports the accepted data, validates the resulting TDEI dataset, and records the new version and known limitations.
+A jurisdiction reviews a workspace, exports the accepted data, validates the resulting Transportation Data Exchange Initiative (TDEI) dataset, and records the new version and known limitations.
 
 ## Assistant Guidance
 

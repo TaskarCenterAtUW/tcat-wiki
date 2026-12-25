@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-The OS-CONNECT Data Viewer is for exploring rendered network data, while TDEI provides dataset storage, identifiers, versions, validation, and management workflows.
+The OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) Data Viewer is for exploring rendered network data, while Transportation Data Exchange Initiative (TDEI) provides dataset storage, identifiers, versions, validation, and management workflows.
 
 ## Significance
 
@@ -47,7 +47,7 @@ The distinction helps users choose the right tool for inspection, download, corr
 
 ## What This Means
 
-Use the viewer to search boundaries, inspect features, view QA/QC links, and report issues. Use TDEI context for dataset IDs, versions, uploads, validation, and broader data-management operations.
+Use the viewer to search boundaries, inspect features, view Quality Assurance and Quality Control (QA/QC) links, and report issues. Use TDEI context for dataset IDs, versions, uploads, validation, and broader data-management operations.
 
 ## What This Does Not Mean
 

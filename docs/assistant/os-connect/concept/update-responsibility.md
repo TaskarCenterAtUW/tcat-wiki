@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-Responsibility for OS-CONNECT updates depends on the source, release, governance arrangement, and feature or jurisdiction involved. Publishers, technical stewards, jurisdictions, contributors, and communities may have different roles.
+Responsibility for OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) updates depends on the source, release, governance arrangement, and feature or jurisdiction involved. Publishers, technical stewards, jurisdictions, contributors, and communities may have different roles.
 
 ## Significance
 

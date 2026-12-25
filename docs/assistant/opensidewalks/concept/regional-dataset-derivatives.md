@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-A complete source can remain in TDEI while trimmed or enhanced derivatives serve regional, planning, routing, or public-release needs. OpenSidewalks metadata can identify the source, covered region, data timestamp, and generating pipeline.
+A complete source can remain in Transportation Data Exchange Initiative (TDEI) while trimmed or enhanced derivatives serve regional, planning, routing, or public-release needs. OpenSidewalks metadata can identify the source, covered region, data timestamp, and generating pipeline.
 
 ## Significance
 
@@ -59,7 +59,7 @@ Choose the derivative by purpose and document transformations.
 
 ## Example
 
-A complete WSDOT source remains private while a public derivative includes selected `ext:` fields.
+A complete Washington State Department of Transportation (WSDOT) source remains private while a public derivative includes selected `ext:` fields.
 
 ## Assistant Guidance
 

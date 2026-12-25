@@ -52,7 +52,7 @@ A `required_value` condition matches when the dependent quest's answer equals th
 
 ## What This Does Not Mean
 
-The workaround is not equivalent to native numeric evaluators, and listing several values in `required_value` is not a numeric range: it only matches the listed exact values, not values between or around them. Confirm the current schema and app implementation before editing JSON directly.
+The workaround is not equivalent to native numeric evaluators, and listing several values in `required_value` is not a numeric range: it only matches the listed exact values, not values between or around them. Confirm the current schema and app implementation before editing JavaScript Object Notation (JSON) directly.
 
 ## How To Use This
 

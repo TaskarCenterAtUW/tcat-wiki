@@ -37,7 +37,7 @@ tags:
 
 ## Short Answer
 
-AccessMap is a free, web-based pedestrian trip planner developed by TCAT. It supports accessibility-aware multimodal routing using pedestrian network information such as sidewalks, crossings, curb ramps, barriers, and elevation.
+AccessMap is a free, web-based pedestrian trip planner developed by Taskar Center for Accessible Technology (TCAT). It supports accessibility-aware multimodal routing using pedestrian network information such as sidewalks, crossings, curb ramps, barriers, and elevation.
 
 ## Significance
 

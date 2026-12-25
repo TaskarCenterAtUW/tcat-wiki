@@ -37,7 +37,7 @@ tags:
 
 ## Short Answer
 
-Sign in to TDEI, open Datasets, choose All Released Datasets, filter for OSW and the OS-CONNECT project group, select the intended dataset, and download it in the available format.
+Sign in to Transportation Data Exchange Initiative (TDEI), open Datasets, choose All Released Datasets, filter for OpenSidewalks (OSW) and the OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) project group, select the intended dataset, and download it in the available format.
 
 ## Significance
 
@@ -57,7 +57,7 @@ Confirm the project group, jurisdiction suffix, dataset version, release status,
 
 ## Example
 
-A user filters released OSW datasets for the OS-CONNECT project group, chooses the correct city or UGA dataset, and downloads it as OSW.
+A user filters released OSW datasets for the OS-CONNECT project group, chooses the correct city or Urban Growth Area (UGA) dataset, and downloads it as OSW.
 
 ## Assistant Guidance
 

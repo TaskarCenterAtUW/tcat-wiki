@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-No. Completeness is a data coverage and modeling concept. ADA compliance is a legal and technical determination made with standards, site facts, and often professional evaluation.
+No. Completeness is a data coverage and modeling concept. Americans with Disabilities Act (ADA) compliance is a legal and technical determination made with standards, site facts, and often professional evaluation.
 
 ## Significance
 

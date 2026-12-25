@@ -48,7 +48,7 @@ Public assistants should abstain — clearly stating uncertainty and limits — 
 
 ## Significance
 
-Abstention is a safety and trust control for RAG systems. Without it, models confabulate precision that datasets do not support.
+Abstention is a safety and trust control for Retrieval-Augmented Generation (RAG) systems. Without it, models confabulate precision that datasets do not support.
 
 ## What This Means
 
@@ -65,7 +65,7 @@ Encode triggers from `assistant_behavior` and `risk_level` in retrieval filters 
 
 ## Example
 
-User: "Does OS-CONNECT prove our ADA plan is complete?" Assistant: "No — completeness is a data concept, not legal compliance. For ADA questions, consult qualified counsel," with links to relevant wiki pages.
+User: "Does OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) prove our Americans with Disabilities Act (ADA) plan is complete?" Assistant: "No — completeness is a data concept, not legal compliance. For ADA questions, consult qualified counsel," with links to relevant wiki pages.
 
 ## Assistant Guidance
 

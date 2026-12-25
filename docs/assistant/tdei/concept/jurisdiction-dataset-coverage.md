@@ -52,7 +52,7 @@ A county dataset is not automatically the latest or a superset of every current 
 
 ## How To Use This
 
-Check the dataset name, boundary, version, and portal update metadata. A metadata download may contain a dataset-area polygon nested within the metadata's JSON structure; verify whether it represents the area where work was completed before treating it as a completion boundary.
+Check the dataset name, boundary, version, and portal update metadata. A metadata download may contain a dataset-area polygon nested within the metadata's JavaScript Object Notation (JSON) structure; verify whether it represents the area where work was completed before treating it as a completion boundary.
 
 ## Example
 

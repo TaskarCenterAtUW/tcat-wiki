@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-In an OSW download, nodes represent points in the pedestrian network and edges represent connections or traversable segments between points. Their exact fields and representation depend on the OSW schema and the dataset version.
+In an OpenSidewalks (OSW) download, nodes represent points in the pedestrian network and edges represent connections or traversable segments between points. Their exact fields and representation depend on the OSW schema and the dataset version.
 
 ## Significance
 
@@ -62,7 +62,7 @@ Read the download with its schema and metadata, inspect identifiers and relation
 
 ## Example
 
-A GIS analyst follows an edge between two nodes, then checks the feature attributes to determine whether it represents a sidewalk segment, crossing, or another network relationship.
+A Geographic Information System (GIS) analyst follows an edge between two nodes, then checks the feature attributes to determine whether it represents a sidewalk segment, crossing, or another network relationship.
 
 ## Assistant Guidance
 

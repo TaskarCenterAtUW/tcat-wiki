@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-Jurisdictions stage corrections and contributions through agreed TDEI workflows — datasets, validation jobs, and publication steps — so OS-CONNECT consumers see consistent, versioned updates rather than ad hoc files.
+Jurisdictions stage corrections and contributions through agreed Transportation Data Exchange Initiative (TDEI) workflows — datasets, validation jobs, and publication steps — so OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) consumers see consistent, versioned updates rather than ad hoc files.
 
 ## Significance
 
@@ -62,7 +62,7 @@ Keep an internal changelog mapping local releases to OS-CONNECT versions referen
 
 ## Example
 
-A county imports corrected curb ramp geometries, passes validation, and notifies internal GIS teams when the downstream OS-CONNECT snapshot refresh occurs.
+A county imports corrected curb ramp geometries, passes validation, and notifies internal Geographic Information System (GIS) teams when the downstream OS-CONNECT snapshot refresh occurs.
 
 ## Assistant Guidance
 

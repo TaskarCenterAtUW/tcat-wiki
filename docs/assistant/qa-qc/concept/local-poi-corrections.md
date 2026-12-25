@@ -37,7 +37,7 @@ tags:
 
 ## Short Answer
 
-A jurisdiction can identify important destinations missing from open-data-derived POIs for review and possible inclusion.
+A jurisdiction can identify important destinations missing from open-data-derived Points of Interest (POIs) for review and possible inclusion.
 
 ## Significance
 

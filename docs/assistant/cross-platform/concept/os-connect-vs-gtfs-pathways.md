@@ -45,7 +45,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT is Washington's connected pedestrian network dataset. GTFS-Pathways is an expansion of the General Transit Feed Specification (GTFS) for describing pathways and transfers inside a transit station or stop.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) is Washington's connected pedestrian network dataset. General Transit Feed Specification, Pathways Extension (GTFS-Pathways) is an expansion of the General Transit Feed Specification (GTFS) for describing pathways and transfers inside a transit station or stop.
 
 Use OS-CONNECT for pedestrian-network context outside the station and use a transit agency's GTFS-Pathways data for station-internal connections when the published feed provides those records. A trip-planning analysis may need both datasets because they describe different parts of the journey.
 

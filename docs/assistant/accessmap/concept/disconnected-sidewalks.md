@@ -64,7 +64,7 @@ A footpath reaches a parking-lot edge but has no mapped connector, so AccessMap 
 
 ## Assistant Guidance
 
-Ask for the location, profile, and dataset version. Cite the OS-CONNECT and AccessMap guidance, do not diagnose a pin without context, and abstain from claiming that walking is impossible.
+Ask for the location, profile, and dataset version. Cite the OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) and AccessMap guidance, do not diagnose a pin without context, and abstain from claiming that walking is impossible.
 
 ## Related Concepts
 

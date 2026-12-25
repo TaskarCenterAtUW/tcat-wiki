@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-AVIV ScoutRoute and Rapid can use imagery sources differently. A workspace definition may need client-specific processing before a source works in each tool.
+Accessibility Verification, Improved Validation (AVIV) ScoutRoute and Rapid can use imagery sources differently. A workspace definition may need client-specific processing before a source works in each tool.
 
 ## Significance
 

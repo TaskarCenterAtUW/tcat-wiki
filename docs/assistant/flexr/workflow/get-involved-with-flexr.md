@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-Developers can get involved with TCAT's FleXR project by integrating FleXR into an A-Frame application. The [FleXR demo](https://focused-brattain-eecdaa.netlify.app/) is available to explore. TCAT is not currently running a FleXR user study.
+Developers can get involved with the FleXR project of the Taskar Center for Accessible Technology (TCAT) by integrating FleXR into an A-Frame application. The [FleXR demo](https://focused-brattain-eecdaa.netlify.app/) is available to explore. TCAT is not currently running a FleXR user study.
 
 ## Significance
 
@@ -62,7 +62,7 @@ Real-world A-Frame integrations help developers make use of FleXR and support TC
 
 ## Example
 
-A developer maintaining an A-Frame-based XR training application wants to support users who cannot use standard hand controllers. They review the FleXR specification and add the plugin to their application to support a custom input system.
+A developer maintaining an A-Frame-based Extended Reality (XR) training application wants to support users who cannot use standard hand controllers. They review the FleXR specification and add the plugin to their application to support a custom input system.
 
 ## Assistant Guidance
 

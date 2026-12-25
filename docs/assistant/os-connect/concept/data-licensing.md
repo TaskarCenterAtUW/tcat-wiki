@@ -35,7 +35,7 @@ tags:
 
 ## Short Answer
 
-The license for OS-CONNECT data depends on the published dataset, source data, and release terms. Check the current license, attribution, access, and reuse conditions for the exact file before using or redistributing it.
+The license for OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) data depends on the published dataset, source data, and release terms. Check the current license, attribution, access, and reuse conditions for the exact file before using or redistributing it.
 
 ## Significance
 

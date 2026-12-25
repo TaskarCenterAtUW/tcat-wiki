@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-POI density is the number or relative concentration of mapped points of interest within an analysis area.
+Point of Interest (POI) density is the number or relative concentration of mapped points of interest within an analysis area.
 
 ## Significance
 

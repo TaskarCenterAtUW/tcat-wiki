@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-In the Workspaces export flow, users can upload an export to TDEI or download it as a file. Uploading creates a new TDEI dataset; it does not modify the source dataset from which the workspace was created.
+In the Workspaces export flow, users can upload an export to Transportation Data Exchange Initiative (TDEI) or download it as a file. Uploading creates a new TDEI dataset; it does not modify the source dataset from which the workspace was created.
 
 ## Significance
 

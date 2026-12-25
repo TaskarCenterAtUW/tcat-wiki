@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-Trip planners can use supported sidewalk street-name tags to associate a separated pedestrian path with the road or street it follows and produce more understandable walking instructions. OS-CONNECT does not define a dedicated street-name tag; consumer behavior depends on the source convention, planner data processing, and current tagging support.
+Trip planners can use supported sidewalk street-name tags to associate a separated pedestrian path with the road or street it follows and produce more understandable walking instructions. OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) does not define a dedicated street-name tag; consumer behavior depends on the source convention, planner data processing, and current tagging support.
 
 ## Significance
 
@@ -49,7 +49,7 @@ Clear names help users follow walking directions and help vendors interpret pede
 ## What This Means
 
 - Preserve the mapped pedestrian geometry and its relevant name or street relationship.
-- Follow the current supported tagging pattern when processing OSM or OS-CONNECT data, recognizing that `street:name` is increasingly used in OSM and that consumers may support tags differently.
+- Follow the current supported tagging pattern when processing OpenStreetMap (OSM) or OS-CONNECT data, recognizing that `street:name` is increasingly used in OSM and that consumers may support tags differently.
 - Test instructions in the intended consumer and retain the source version.
 
 ## What This Does Not Mean

@@ -44,7 +44,7 @@ tags:
 
 ## Short Answer
 
-In Workspaces, a **changeset** is a group of edits uploaded together and recorded for review and history. When edits are submitted to a workspace, Workspaces records them in changesets; AVIV ScoutRoute quest answers are committed to the workspace through a changeset when submitted. Available details can include the editor, author, timestamps, comment, source, imagery, and affected elements.
+In Workspaces, a **changeset** is a group of edits uploaded together and recorded for review and history. When edits are submitted to a workspace, Workspaces records them in changesets; Accessibility Verification, Improved Validation (AVIV) ScoutRoute quest answers are committed to the workspace through a changeset when submitted. Available details can include the editor, author, timestamps, comment, source, imagery, and affected elements.
 
 ## Significance
 
@@ -56,12 +56,12 @@ Changesets provide the audit trail for every modification made inside a Workspac
 - Changesets can include geometry or attribute changes affecting one or more features.
 - The review interface can show the editor, author, comment, source, imagery, review status, timestamps, and counts of created, modified, or deleted elements.
 - Reviewers can inspect the changeset, discuss it, and compare previous and current feature versions. Workspace Owners and Validators can mark changesets as reviewed.
-- The API specification documents a changeset augmented-diff `GET` route whose response contains actions with a type and `new` and `old` elements. It also documents a separate changeset `PUT` resolve operation. The specification does not define review states or the business effect of resolving a changeset.
+- The Application Programming Interface (API) specification documents a changeset augmented-diff `GET` route whose response contains actions with a type and `new` and `old` elements. It also documents a separate changeset `PUT` resolve operation. The specification does not define review states or the business effect of resolving a changeset.
 
 ## What This Does Not Mean
 
 - Workspaces changesets are **not** published to the public OpenStreetMap database; they remain private to the workspace sandbox.
-- A changeset does **not** automatically publish or export data to TDEI; the workspace export workflow is separate.
+- A changeset does **not** automatically publish or export data to Transportation Data Exchange Initiative (TDEI); the workspace export workflow is separate.
 - The presence of a changeset does **not** by itself mean the edits have been reviewed or approved. AVIV answers are committed to the workspace before review.
 - Changeset comments are freeform and do **not** constitute a legal attestation of data accuracy; they are editorial notes, not sworn statements.
 

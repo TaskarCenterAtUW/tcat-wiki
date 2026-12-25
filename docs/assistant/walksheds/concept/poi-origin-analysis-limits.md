@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-POI-origin walksheds emphasize areas reachable from the destinations represented in the POI inventory. They do not provide equivalent walkshed metrics for every sidewalk in a jurisdiction.
+POI-origin walksheds emphasize areas reachable from the destinations represented in the Point of Interest (POI) inventory. They do not provide equivalent walkshed metrics for every sidewalk in a jurisdiction.
 
 ## Significance
 

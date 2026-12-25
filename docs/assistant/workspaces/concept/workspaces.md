@@ -38,15 +38,15 @@ tags:
 
 ## Short Answer
 
-Workspaces is a web-based, sandboxed editing platform for TDEI datasets. It provides OpenStreetMap-compatible editing tools for collaborative pedestrian-data work.
+Workspaces is a web-based, sandboxed editing platform for Transportation Data Exchange Initiative (TDEI) datasets. It provides OpenStreetMap-compatible editing tools for collaborative pedestrian-data work.
 
 ## Significance
 
-The sandbox lets jurisdictions, advocates, GIS staff, and other contributors review and enrich data before controlled export and publication.
+The sandbox lets jurisdictions, advocates, Geographic Information System (GIS) staff, and other contributors review and enrich data before controlled export and publication.
 
 ## What This Means
 
-Workspaces can be created from OSM or TDEI data, edited with compatible tools such as Rapid, JOSM, and AVIV ScoutRoute, configured with imagery and external-app settings, reviewed, and exported to TDEI. Web sign-in uses the **TDEI Login** SSO flow; when a session expires, users can authenticate again and return to the page they were using. Login and logout changes synchronize across open Workspaces tabs.
+Workspaces can be created from OSM or TDEI data, edited with compatible tools such as Rapid, Java OpenStreetMap Editor (JOSM), and Accessibility Verification, Improved Validation (AVIV) ScoutRoute, configured with imagery and external-app settings, reviewed, and exported to TDEI. Web sign-in uses the **TDEI Login** Single Sign-On (SSO) flow; when a session expires, users can authenticate again and return to the page they were using. Login and logout changes synchronize across open Workspaces tabs.
 
 ## What This Does Not Mean
 
@@ -62,7 +62,7 @@ A jurisdiction imports a dataset into a workspace, reviews pedestrian edits, and
 
 ## Assistant Guidance
 
-Always state whether a fact concerns the sandbox, source dataset, export, or public release. Ask for the environment when UI behavior may differ.
+Always state whether a fact concerns the sandbox, source dataset, export, or public release. Ask for the environment when User Interface (UI) behavior may differ.
 
 ## Related Concepts
 

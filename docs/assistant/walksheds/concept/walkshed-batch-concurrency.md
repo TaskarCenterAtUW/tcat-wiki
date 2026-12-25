@@ -42,7 +42,7 @@ The current user manual says Walksheds runs at most three batch walksheds concur
 
 ## Significance
 
-Concurrency affects expected processing time and progress interpretation for large CSV inputs.
+Concurrency affects expected processing time and progress interpretation for large Comma-Separated Values (CSV) inputs.
 
 ## What This Means
 
@@ -62,7 +62,7 @@ A 12-row batch runs in groups of up to three and produces saved scenarios as ind
 
 ## Assistant Guidance
 
-Treat concurrency as current UI behavior and ask for app version when troubleshooting.
+Treat concurrency as current User Interface (UI) behavior and ask for app version when troubleshooting.
 
 ## Related Concepts
 

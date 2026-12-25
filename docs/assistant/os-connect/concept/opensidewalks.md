@@ -50,7 +50,7 @@ Use the current project documentation and schema for feature definitions, taggin
 
 ## What This Does Not Mean
 
-OpenSidewalks is not the same as OpenStreetMap, OS-CONNECT, TDEI, AccessMap, or Walksheds. Using an OpenSidewalks schema does not guarantee complete, current, or verified data.
+OpenSidewalks is not the same as OpenStreetMap, OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT), Transportation Data Exchange Initiative (TDEI), AccessMap, or Walksheds. Using an OpenSidewalks schema does not guarantee complete, current, or verified data.
 
 ## How To Use This
 

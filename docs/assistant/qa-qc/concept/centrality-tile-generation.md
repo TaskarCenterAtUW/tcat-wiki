@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-Centrality maps reuse tiles derived from IXN quality-metric processing so different metrics can be compared on a common spatial unit.
+Centrality maps reuse tiles derived from Intersection (IXN) quality-metric processing so different metrics can be compared on a common spatial unit.
 
 ## Significance
 

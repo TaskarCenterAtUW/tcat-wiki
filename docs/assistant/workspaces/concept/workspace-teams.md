@@ -45,11 +45,11 @@ Teams can support event grouping and contribution reporting.
 
 ## What This Means
 
-The API reference documents workspace-scoped team creation, retrieval, update, and deletion, plus member-list and membership operations. Its team schema includes an ID, name, and member count; this contract does not establish user-interface availability or permission effects.
+The Application Programming Interface (API) reference documents workspace-scoped team creation, retrieval, update, and deletion, plus member-list and membership operations. Its team schema includes an ID, name, and member count; this contract does not establish user-interface availability or permission effects.
 
 ## What This Does Not Mean
 
-A team is not the same as a TDEI project group or its permissions.
+A team is not the same as a Transportation Data Exchange Initiative (TDEI) project group or its permissions.
 
 ## How To Use This
 

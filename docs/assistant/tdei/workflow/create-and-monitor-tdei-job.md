@@ -56,7 +56,7 @@ Record input dataset IDs, files, formats, schema versions, job ID, status, and o
 
 ## Example
 
-A producer creates an OSW conversion job, monitors it to completion, downloads the output, and validates the converted dataset.
+A producer creates an OpenSidewalks (OSW) conversion job, monitors it to completion, downloads the output, and validates the converted dataset.
 
 ## Assistant Guidance
 

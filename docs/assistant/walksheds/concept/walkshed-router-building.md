@@ -38,7 +38,7 @@ Building a router prepares a selected pedestrian network for walkshed calculatio
 
 ## Significance
 
-Processing occurs on TCAT infrastructure and may take longer for larger networks.
+Processing occurs on Taskar Center for Accessible Technology (TCAT) infrastructure and may take longer for larger networks.
 
 ## What This Means
 

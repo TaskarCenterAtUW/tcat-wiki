@@ -36,7 +36,7 @@ tags:
 
 ## Short Answer
 
-Model school origins and student-weighted scenarios in Walksheds to visualize accessibility-aware reachability, compare infrastructure alternatives, and export maps for engagement. Follow local SRTS policy for decisions.
+Model school origins and student-weighted scenarios in Walksheds to visualize accessibility-aware reachability, compare infrastructure alternatives, and export maps for engagement. Follow local Safe Routes to School (SRTS) policy for decisions.
 
 ## Significance
 

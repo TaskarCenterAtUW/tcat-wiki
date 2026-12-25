@@ -52,7 +52,7 @@ Station access affects whether a transit trip can be completed, but a map repres
 
 ## What This Does Not Mean
 
-An inaccessible result does not prove that no accessible route exists, and an available result does not guarantee that the station is currently usable. It is not an ADA determination.
+An inaccessible result does not prove that no accessible route exists, and an available result does not guarantee that the station is currently usable. It is not an Americans with Disabilities Act (ADA) determination.
 
 ## How To Use This
 

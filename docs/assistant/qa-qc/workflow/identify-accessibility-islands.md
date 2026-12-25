@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-Use the QA/QC report's connectivity or accessibility outputs to identify candidate islands, then inspect the map, graph, profile, threshold, and data coverage before interpreting the result.
+Use the Quality Assurance and Quality Control (QA/QC) report's connectivity or accessibility outputs to identify candidate islands, then inspect the map, graph, profile, threshold, and data coverage before interpreting the result.
 
 ## Significance
 

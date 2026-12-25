@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-TCAT may be able to help partners think through a sidewalk-mapping project, including scope, data conventions, and community coordination. Current support, project setup, and Tasking Manager responsibilities must be confirmed with TCAT.
+Taskar Center for Accessible Technology (TCAT) may be able to help partners think through a sidewalk-mapping project, including scope, data conventions, and community coordination. Current support, project setup, and Tasking Manager responsibilities must be confirmed with TCAT.
 
 ## Significance
 

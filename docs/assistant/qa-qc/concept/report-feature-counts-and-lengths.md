@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-Use the jurisdiction's QA/QC report to find mapped-feature counts, such as the number of sidewalks. Counts show how many mapped features occur; lengths show linear extent. Walkshed tables report feature counts and lengths inside each modeled profile's reachable network, not jurisdiction-wide inventory totals. The report separates road, footpath, and total lengths from feature counts such as crossings and curbs.
+Use the jurisdiction's Quality Assurance and Quality Control (QA/QC) report to find mapped-feature counts, such as the number of sidewalks. Counts show how many mapped features occur; lengths show linear extent. Walkshed tables report feature counts and lengths inside each modeled profile's reachable network, not jurisdiction-wide inventory totals. The report separates road, footpath, and total lengths from feature counts such as crossings and curbs.
 
 ## Significance
 

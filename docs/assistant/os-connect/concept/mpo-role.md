@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-An MPO could play a coordination, analysis, convening, and planning role for connected pedestrian data across its member jurisdictions. It may help align regional priorities while respecting local authority and community knowledge.
+A Metropolitan Planning Organization (MPO) could play a coordination, analysis, convening, and planning role for connected pedestrian data across its member jurisdictions. It may help align regional priorities while respecting local authority and community knowledge.
 
 ## Significance
 

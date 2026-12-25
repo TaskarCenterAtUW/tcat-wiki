@@ -51,7 +51,7 @@ A selected feature can become a new origin or destination, or its attributes can
 
 ## What This Does Not Mean
 
-A local edit is not automatically a published change to the TDEI source dataset.
+A local edit is not automatically a published change to the Transportation Data Exchange Initiative (TDEI) source dataset.
 
 ## How To Use This
 

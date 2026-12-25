@@ -40,11 +40,11 @@ tags:
 
 ## Short Answer
 
-The IXN job calculates intersection-quality metrics for a TDEI dataset using its dataset ID and, optionally, an intersection-polygon GeoJSON file.
+The Intersection (IXN) job calculates intersection-quality metrics for a Transportation Data Exchange Initiative (TDEI) dataset using its dataset ID and, optionally, an intersection-polygon GeoJSON file.
 
 ## Significance
 
-The result supports QA/QC review of modeled intersection traversability and network structure.
+The result supports Quality Assurance and Quality Control (QA/QC) review of modeled intersection traversability and network structure.
 
 ## What This Means
 

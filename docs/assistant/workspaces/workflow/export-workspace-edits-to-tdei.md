@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-Before exporting workspace edits to TDEI, complete review, confirm the target dataset and version, verify permissions and service configuration, run the current export workflow, and validate the resulting TDEI record. Treat publication or viewer visibility as a separate step.
+Before exporting workspace edits to Transportation Data Exchange Initiative (TDEI), complete review, confirm the target dataset and version, verify permissions and service configuration, run the current export workflow, and validate the resulting TDEI record. Treat publication or viewer visibility as a separate step.
 
 ## Significance
 

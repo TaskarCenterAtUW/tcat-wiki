@@ -52,7 +52,7 @@ Set roles and scope, use supported editors, record sources and uncertainty, coor
 
 ## What This Does Not Mean
 
-Collaboration does not certify an accessibility condition, guarantee agreement, or automatically update TDEI, OpenStreetMap, or downstream products. A shared workspace is not necessarily a public dataset.
+Collaboration does not certify an accessibility condition, guarantee agreement, or automatically update Transportation Data Exchange Initiative (TDEI), OpenStreetMap, or downstream products. A shared workspace is not necessarily a public dataset.
 
 ## How To Use This
 

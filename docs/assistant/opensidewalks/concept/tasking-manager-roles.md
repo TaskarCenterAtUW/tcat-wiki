@@ -42,7 +42,7 @@ tags:
 
 ## Short Answer
 
-The OSM US Tasking Manager organizes users, projects, teams, campaigns, and organizations. OpenSidewalks uses separate mapper, validator, and project-manager teams with different participation paths.
+The OpenStreetMap (OSM) US Tasking Manager organizes users, projects, teams, campaigns, and organizations. OpenSidewalks uses separate mapper, validator, and project-manager teams with different participation paths.
 
 ## Significance
 

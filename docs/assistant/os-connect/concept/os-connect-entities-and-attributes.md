@@ -64,7 +64,7 @@ Knowing which geometry and attributes belong to each feature helps users interpr
 
 ## What This Means
 
-OS-CONNECT data uses the following entities and attributes:
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) data uses the following entities and attributes:
 
 - **Edge entities**
     - **Sidewalks** (centerline):
@@ -93,7 +93,7 @@ OS-CONNECT data uses the following entities and attributes:
 
 ## What This Does Not Mean
 
-The collected-attribute inventory is not itself a universal required-field list. QA/QC reports identify project-required fields as **Required for OS-CONNECT**; that category defines the project's feature-completeness baseline, not every useful attribute or ADA compliance. A missing value does not mean “no,” and a recorded value does not certify accessibility.
+The collected-attribute inventory is not itself a universal required-field list. Quality Assurance and Quality Control (QA/QC) reports identify project-required fields as **Required for OS-CONNECT**; that category defines the project's feature-completeness baseline, not every useful attribute or Americans with Disabilities Act (ADA) compliance. A missing value does not mean “no,” and a recorded value does not certify accessibility.
 
 ## How To Use This
 

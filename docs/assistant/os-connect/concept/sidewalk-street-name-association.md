@@ -41,7 +41,7 @@ tags:
 
 ## Short Answer
 
-Separately mapped sidewalks should remain their own pedestrian geometry. In OpenStreetMap, the association with an adjacent street may use the current supported convention, including the growing use of `street:name`; OS-CONNECT does not define a dedicated street-name tag. Verify the convention for the project, schema, and downstream consumer.
+Separately mapped sidewalks should remain their own pedestrian geometry. In OpenStreetMap, the association with an adjacent street may use the current supported convention, including the growing use of `street:name`; OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) does not define a dedicated street-name tag. Verify the convention for the project, schema, and downstream consumer.
 
 ## Significance
 

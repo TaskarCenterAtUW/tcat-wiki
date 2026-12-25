@@ -50,7 +50,7 @@ Define update triggers, review responsibilities, quality checks, issue tracking,
 
 ## What This Does Not Mean
 
-An update process does not guarantee complete coverage, immediate publication, or synchronization with OpenStreetMap, TDEI, or downstream tools.
+An update process does not guarantee complete coverage, immediate publication, or synchronization with OpenStreetMap, Transportation Data Exchange Initiative (TDEI), or downstream tools.
 
 ## How To Use This
 

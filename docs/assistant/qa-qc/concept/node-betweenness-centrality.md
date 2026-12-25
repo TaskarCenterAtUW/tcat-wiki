@@ -37,7 +37,7 @@ tags:
 
 ## Short Answer
 
-Node betweenness indicates how many modeled routes depend on an intersection. It is calculated from graph node and edge data rather than directly from POIs or walksheds.
+Node betweenness indicates how many modeled routes depend on an intersection. It is calculated from graph node and edge data rather than directly from Points of Interest (POIs) or walksheds.
 
 ## Significance
 

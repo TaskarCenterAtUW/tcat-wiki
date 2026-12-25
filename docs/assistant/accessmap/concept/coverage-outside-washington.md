@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-AccessMap coverage outside Washington depends on available local, partner, or other regional data. OS-CONNECT is a Washington-focused dataset and should not be assumed to provide coverage outside Washington.
+AccessMap coverage outside Washington depends on available local, partner, or other regional data. OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) is a Washington-focused dataset and should not be assumed to provide coverage outside Washington.
 
 ## Significance
 

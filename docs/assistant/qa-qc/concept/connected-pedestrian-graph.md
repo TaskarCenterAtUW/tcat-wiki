@@ -60,7 +60,7 @@ Use graph results to screen for review, document assumptions and versions, and v
 
 ## Example
 
-A graph connects two sidewalk segments through a modeled crossing edge. An analyst uses the connection in a QA/QC review while checking whether the crossing exists and is usable in practice.
+A graph connects two sidewalk segments through a modeled crossing edge. An analyst uses the connection in a Quality Assurance and Quality Control (QA/QC) review while checking whether the crossing exists and is usable in practice.
 
 ## Assistant Guidance
 

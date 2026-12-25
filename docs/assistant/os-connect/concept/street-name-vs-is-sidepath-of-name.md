@@ -53,7 +53,7 @@ Neither tag proves accessibility, ownership, or connectivity. The two patterns s
 
 ## How To Use This
 
-When reading or transforming OSM data, recognize both tags and preserve the source convention where appropriate. When editing, follow the current convention used by the relevant project, schema, and downstream consumer; current TCAT guidance increasingly uses `street:name` for this association.
+When reading or transforming OSM data, recognize both tags and preserve the source convention where appropriate. When editing, follow the current convention used by the relevant project, schema, and downstream consumer; current Taskar Center for Accessible Technology (TCAT) guidance increasingly uses `street:name` for this association.
 
 ## Example
 

@@ -41,7 +41,7 @@ tags:
 
 ## Short Answer
 
-TDEI jobs take datasets as inputs and support operations such as validation, sanitization, format conversion, bounding-box filtering, spatial joins, unions, and quality calculations; check each job's documentation for its inputs and output. Workspaces lets contributors select map features and edit their geometry or attributes, with edits recorded in changesets. This is a difference in operation scope, not an absolute product boundary: TDEI jobs can process feature content across a dataset, while Workspaces also supports broader review and export workflows.
+Transportation Data Exchange Initiative (TDEI) jobs take datasets as inputs and support operations such as validation, sanitization, format conversion, bounding-box filtering, spatial joins, unions, and quality calculations; check each job's documentation for its inputs and output. Workspaces lets contributors select map features and edit their geometry or attributes, with edits recorded in changesets. This is a difference in operation scope, not an absolute product boundary: TDEI jobs can process feature content across a dataset, while Workspaces also supports broader review and export workflows.
 
 ## Significance
 
@@ -61,7 +61,7 @@ Clarify whether the user needs a dataset job or targeted map edits, and ask what
 
 ## Example
 
-A jurisdiction runs an OSW validation job and reviews its result for a dataset; a mapper who needs to correct one sidewalk's geometry edits that feature in a Workspaces editor, where the edit is recorded in a changeset. Exporting workspace results to TDEI is a separate step.
+A jurisdiction runs an OpenSidewalks (OSW) validation job and reviews its result for a dataset; a mapper who needs to correct one sidewalk's geometry edits that feature in a Workspaces editor, where the edit is recorded in a changeset. Exporting workspace results to TDEI is a separate step.
 
 ## Assistant Guidance
 

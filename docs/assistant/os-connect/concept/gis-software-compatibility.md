@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT data can be used with GIS software when the downloaded format, schema, coordinate reference information, and intended workflow are compatible. Confirm the current release and import requirements for ArcGIS or QGIS rather than assuming every download behaves identically.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) data can be used with Geographic Information System (GIS) software when the downloaded format, schema, coordinate reference information, and intended workflow are compatible. Confirm the current release and import requirements for ArcGIS or QGIS rather than assuming every download behaves identically.
 
 ## Significance
 

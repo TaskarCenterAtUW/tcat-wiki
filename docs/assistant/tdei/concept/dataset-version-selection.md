@@ -55,7 +55,7 @@ Compare metadata and record the selected dataset ID.
 
 ## Example
 
-A user distinguishes a city, UGA, county, and completed project dataset before downloading.
+A user distinguishes a city, Urban Growth Area (UGA), county, and completed project dataset before downloading.
 
 ## Assistant Guidance
 

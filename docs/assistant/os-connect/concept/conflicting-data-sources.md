@@ -50,7 +50,7 @@ Compare provenance, currency, coverage, accuracy evidence, stewardship, and auth
 
 ## What This Does Not Mean
 
-A local inventory shows a curb ramp that is absent from an OS-CONNECT release. The analyst records both versions, checks the collection dates and field evidence, and reports or reconciles the difference through the applicable workflow.
+A local inventory shows a curb ramp that is absent from an OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) release. The analyst records both versions, checks the collection dates and field evidence, and reports or reconciles the difference through the applicable workflow.
 
 ## How To Use This
 

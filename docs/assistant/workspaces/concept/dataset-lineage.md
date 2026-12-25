@@ -57,7 +57,7 @@ Lineage does not mean that a workspace remains synchronized with its source or t
 
 ## How To Use This
 
-Use the workspace metadata and current TDEI records to identify the source and release. Ask for the workspace and dataset version when lineage affects an answer.
+Use the workspace metadata and current Transportation Data Exchange Initiative (TDEI) records to identify the source and release. Ask for the workspace and dataset version when lineage affects an answer.
 
 ## Example
 

@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-The glossary defines technical terms as they are used in a QA/QC report, helping readers interpret its profiles, data categories, maps, and metrics.
+The glossary defines technical terms as they are used in a Quality Assurance and Quality Control (QA/QC) report, helping readers interpret its profiles, data categories, maps, and metrics.
 
 ## Significance
 

@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-Very small datasets may not contain many points of interest or enough network structure for full routing and QA/QC metrics. These cases require interpreting the report in light of the dataset's size and coverage.
+Very small datasets may not contain many points of interest or enough network structure for full routing and Quality Assurance and Quality Control (QA/QC) metrics. These cases require interpreting the report in light of the dataset's size and coverage.
 
 ## Significance
 

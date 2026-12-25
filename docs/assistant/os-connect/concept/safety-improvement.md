@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT can support safety work by making pedestrian-network geometry, crossings, barriers, and possible gaps available for screening, analysis, and review. Data alone do not improve safety; verified findings must inform appropriate local action.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) can support safety work by making pedestrian-network geometry, crossings, barriers, and possible gaps available for screening, analysis, and review. Data alone do not improve safety; verified findings must inform appropriate local action.
 
 ## Significance
 

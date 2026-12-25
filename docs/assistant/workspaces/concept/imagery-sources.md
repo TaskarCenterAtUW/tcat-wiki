@@ -48,7 +48,7 @@ Different sources offer different dates, coverage, resolution, licensing, and vi
 
 ## What This Means
 
-Check the workspace's active layers, source metadata, date, coverage, resolution, attribution, access, and configuration. Use the current settings and ASR imagery documentation for custom sources.
+Check the workspace's active layers, source metadata, date, coverage, resolution, attribution, access, and configuration. Use the current settings and AVIV ScoutRoute (ASR) imagery documentation for custom sources.
 
 ## What This Does Not Mean
 

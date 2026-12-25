@@ -38,7 +38,7 @@ tags:
 
 ## Short Answer
 
-OpenStreetMap is a broad collaborative geographic database, while OS-CONNECT is a connected pedestrian-data product or release with its own scope, schema, processing, and publication context. OS-CONNECT may use or relate to OSM data, but the two should not be treated as the same dataset.
+OpenStreetMap is a broad collaborative geographic database, while OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) is a connected pedestrian-data product or release with its own scope, schema, processing, and publication context. OS-CONNECT may use or relate to OSM data, but the two should not be treated as the same dataset.
 
 ## Significance
 
@@ -46,7 +46,7 @@ The distinction helps users understand source, authority, update path, schema, c
 
 ## What This Means
 
-Check the source, release, identifiers, schema, date, licensing, and processing history. Treat an OSM edit, an OS-CONNECT correction, and a TDEI release as separate workflow events unless documented otherwise.
+Check the source, release, identifiers, schema, date, licensing, and processing history. Treat an OSM edit, an OS-CONNECT correction, and a Transportation Data Exchange Initiative (TDEI) release as separate workflow events unless documented otherwise.
 
 ## What This Does Not Mean
 

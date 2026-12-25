@@ -58,7 +58,7 @@ Record source, license, and intended disposition before incorporating anything.
 
 ## Example
 
-A city sidewalk layer is displayed over OS-CONNECT to identify possible gaps.
+A city sidewalk layer is displayed over OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) to identify possible gaps.
 
 ## Assistant Guidance
 

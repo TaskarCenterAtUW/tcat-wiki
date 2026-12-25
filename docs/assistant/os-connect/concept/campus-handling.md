@@ -46,11 +46,11 @@ Campuses often contain internal paths, private areas, controlled entrances, and 
 
 ## What This Means
 
-Review the dataset boundary, ownership, access restrictions, internal paths, buildings, entrances, crossings, and collection date. Combine OS-CONNECT with campus records and local verification when analyzing access to a campus destination.
+Review the dataset boundary, ownership, access restrictions, internal paths, buildings, entrances, crossings, and collection date. Combine OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) with campus records and local verification when analyzing access to a campus destination.
 
 ## What This Does Not Mean
 
-Do not infer that all campus paths are public, accessible, or covered. Campus handling does not establish institutional responsibility or ADA compliance.
+Do not infer that all campus paths are public, accessible, or covered. Campus handling does not establish institutional responsibility or Americans with Disabilities Act (ADA) compliance.
 
 ## How To Use This
 

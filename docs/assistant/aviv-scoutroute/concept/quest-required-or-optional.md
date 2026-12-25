@@ -41,7 +41,7 @@ tags:
 
 ## Short Answer
 
-AVIV ScoutRoute and the long form quest definition schema currently do not provide a way to enforce required or optional questions. A quest title can communicate that a question is optional or required, but that wording is not enforced by the app or the schema.
+Accessibility Verification, Improved Validation (AVIV) ScoutRoute and the long form quest definition schema currently do not provide a way to enforce required or optional questions. A quest title can communicate that a question is optional or required, but that wording is not enforced by the app or the schema.
 
 ## Significance
 

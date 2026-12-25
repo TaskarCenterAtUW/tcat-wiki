@@ -48,11 +48,11 @@ tags:
 
 ## Short Answer
 
-Yes. OS-CONNECT can support pedestrian access analysis around destinations such as schools, clinics, grocery stores, transit stops, parks, civic buildings, and other essential services when it is used with tools such as Walksheds, AccessMap, and related TDEI workflows.
+Yes. OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) can support pedestrian access analysis around destinations such as schools, clinics, grocery stores, transit stops, parks, civic buildings, and other essential services when it is used with tools such as Walksheds, AccessMap, and related Transportation Data Exchange Initiative (TDEI) workflows.
 
 OS-CONNECT provides a connected pedestrian network that can be used to evaluate how people may reach destinations through sidewalks, crossings, curb ramps, paths, slopes, and other pedestrian infrastructure features.
 
-This kind of analysis is stronger than simple distance-based analysis because it can account for the actual pedestrian network and accessibility-related barriers. However, results should be interpreted as planning and decision-support outputs, not as guarantees of accessibility, safety, ADA compliance, or current field conditions.
+This kind of analysis is stronger than simple distance-based analysis because it can account for the actual pedestrian network and accessibility-related barriers. However, results should be interpreted as planning and decision-support outputs, not as guarantees of accessibility, safety, Americans with Disabilities Act (ADA) compliance, or current field conditions.
 
 ## Significance
 
@@ -89,7 +89,7 @@ In practice, destination analysis can combine:
 - destination points such as schools, clinics, grocery stores, parks, libraries, or transit stops,
 - Walksheds analysis,
 - AccessMap routing profiles,
-- local GIS data,
+- local Geographic Information System (GIS) data,
 - community observations,
 - and field validation.
 

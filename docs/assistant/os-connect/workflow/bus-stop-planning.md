@@ -41,7 +41,7 @@ tags:
 
 ## Short Answer
 
-Yes, OS-CONNECT can support bus stop planning when selected as the pedestrian network dataset in Walksheds. Walksheds uses the TDEI dataset selected by the user, which may be OS-CONNECT when its coverage fits the analysis.
+Yes, OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) can support bus stop planning when selected as the pedestrian network dataset in Walksheds. Walksheds uses the Transportation Data Exchange Initiative (TDEI) dataset selected by the user, which may be OS-CONNECT when its coverage fits the analysis.
 
 ## Significance
 

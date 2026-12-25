@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-A test dataset may appear in the TDEI Portal because it supports development, validation, demonstration, or a project workflow. Check its label, project group, release status, scope, and metadata before using it.
+A test dataset may appear in the Transportation Data Exchange Initiative (TDEI) Portal because it supports development, validation, demonstration, or a project workflow. Check its label, project group, release status, scope, and metadata before using it.
 
 ## Significance
 

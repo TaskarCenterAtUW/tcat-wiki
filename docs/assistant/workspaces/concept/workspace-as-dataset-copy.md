@@ -41,7 +41,7 @@ tags:
 
 ## Short Answer
 
-A workspace created from TDEI is a separate editable copy, not the original source dataset. Creating or editing that workspace does not change the TDEI source; a later result requires a deliberate export workflow.
+A workspace created from Transportation Data Exchange Initiative (TDEI) is a separate editable copy, not the original source dataset. Creating or editing that workspace does not change the TDEI source; a later result requires a deliberate export workflow.
 
 ## Significance
 

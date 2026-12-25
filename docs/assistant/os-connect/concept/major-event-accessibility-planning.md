@@ -39,7 +39,7 @@ tags:
 
 ## Short Answer
 
-OS-CONNECT can provide pedestrian-network data and accessibility context for major-event planning. Use it to understand modeled access and identify places for verification; it does not by itself plan event operations or guarantee safe access.
+OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) can provide pedestrian-network data and accessibility context for major-event planning. Use it to understand modeled access and identify places for verification; it does not by itself plan event operations or guarantee safe access.
 
 ## Significance
 

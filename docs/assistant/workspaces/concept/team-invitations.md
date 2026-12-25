@@ -45,7 +45,7 @@ To invite people to a Workspaces team, create the team in an existing workspace 
 
 ## Significance
 
-A team invitation can help a manager organize contributions from different groups working in one workspace. Separating team attribution supports review of work by task or group, while keeping team invitations distinct from TDEI Project Group membership and workspace permissions.
+A team invitation can help a manager organize contributions from different groups working in one workspace. Separating team attribution supports review of work by task or group, while keeping team invitations distinct from Transportation Data Exchange Initiative (TDEI) Project Group membership and workspace permissions.
 
 ## What This Means
 
@@ -57,9 +57,9 @@ A team invitation can help a manager organize contributions from different group
 
 ## What This Does Not Mean
 
-- A team invitation is not a permission grant or an RBAC role.
+- A team invitation is not a permission grant or a Role-Based Access Control (RBAC) role.
 - Joining a team is not the same as joining a TDEI Project Group.
-- The workflow does not establish that QR codes or links automatically expire or can be revoked from the UI.
+- The workflow does not establish that QR codes or links automatically expire or can be revoked from the User Interface (UI).
 - The stage workflow does not establish production availability.
 
 ## How To Use This

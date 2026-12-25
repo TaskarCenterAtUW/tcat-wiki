@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-Editing a workspace does not by itself change the original TDEI dataset. A workspace is a separate editing environment; changes reach a managed TDEI destination only through an authorized export or publication workflow.
+Editing a workspace does not by itself change the original Transportation Data Exchange Initiative (TDEI) dataset. A workspace is a separate editing environment; changes reach a managed TDEI destination only through an authorized export or publication workflow.
 
 ## Significance
 

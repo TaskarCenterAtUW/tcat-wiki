@@ -43,7 +43,7 @@ A scenario may remain disconnected even after an attribute is changed.
 
 ## What This Means
 
-Use the OS-CONNECT viewer or source workflow to report missing geometry.
+Use the OpenSidewalks COnsistent Network for accessible Navigation and Equitable Connectivity through Transit (OS-CONNECT) viewer or source workflow to report missing geometry.
 
 ## What This Does Not Mean
 
