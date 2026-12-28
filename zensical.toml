@@ -1279,6 +1279,20 @@ nav = [
                 {"Validate for a Project" = "workspaces/user-manual/projects/validate.md"}
             ]}
         ]},
+        {"Mapping Momentum" = [
+            "workspaces/mapping-momentum/index.md",
+            {"User Manual" = [
+                "workspaces/mapping-momentum/user-manual/index.md",
+                {"Report Library" = "workspaces/mapping-momentum/user-manual/report-library.md"},
+                {"Event Reports" = "workspaces/mapping-momentum/user-manual/event-reports.md"},
+                {"Aggregate Reports" = "workspaces/mapping-momentum/user-manual/aggregate-reports.md"},
+                {"Setup" = "workspaces/mapping-momentum/user-manual/setup.md"},
+                {"Event Configuration" = "workspaces/mapping-momentum/user-manual/event-configuration.md"},
+                {"Generate Reports" = "workspaces/mapping-momentum/user-manual/generate-reports.md"},
+                {"Publish Reports" = "workspaces/mapping-momentum/user-manual/publish-reports.md"},
+                {"Command Reference" = "workspaces/mapping-momentum/user-manual/command-reference.md"}
+            ]}
+        ]},
         {"Tutorial" = [
             {"Workspaces JOSM Settings Guide" = "workspaces/tutorial/connect-josm.md"},
             {"Import OSM Data into Workspaces" = "workspaces/tutorial/osm-to-workspaces.md"},

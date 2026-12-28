@@ -56,3 +56,11 @@ This tutorial explains how to directly export a dataset in `.osm` format from Wo
 #### [Workspaces User Manual](user-manual/index.md)
 
 This user manual explains how to use the TDEI Workspaces platform.
+
+#### [Mapping Momentum](mapping-momentum/index.md) Guides
+
+[Mapping Momentum](https://taskarcenteratuw.github.io/mapping-momentum/) turns the mapping done in [TDEI Workspaces](https://workspaces.sidewalks.washington.edu/) during an event into a contribution report. A report shows how many questions were answered, who took part, and where the mapping happened. Published reports are anonymized and open to everyone, with no account or sign-in.
+
+##### [Mapping Momentum User Manual](mapping-momentum/user-manual/index.md)
+
+This user manual explains how to read Mapping Momentum reports, and how Taskar Center for Accessible Technology (TCAT) staff create and publish them.
