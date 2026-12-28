@@ -6,7 +6,7 @@ TCAT Wiki is a Zensical documentation site for Taskar Center for Accessible Tech
 
 ## Non-negotiable rules
 
-- Activate the repository virtual environment before Python, Zensical, pip, or utility commands:
+- Manage the virtual environment with uv (`uv venv`, `uv pip`), not `python -m venv` or pip. Activate it before Python, Zensical, or utility commands:
 
     ```powershell
     .\.venv\Scripts\Activate.ps1

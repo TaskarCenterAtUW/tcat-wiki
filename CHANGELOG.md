@@ -6,6 +6,13 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/) and [Conventional Commits](https://www.conventionalcommits.org/).
 
+## v17.9.7 (2026-12-28)
+
+### Changed
+
+- **Core**: Switched Python environment and package management to uv
+    - Details: _The deploy workflow and setup instructions now use uv, on Python 3.15_
+
 ## v17.9.6 (2026-12-28)
 
 ### Fixed

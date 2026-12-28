@@ -40,7 +40,7 @@ try:
     from PIL import Image, ImageDraw, ImageFilter
 except ImportError:
     print(
-        "Error: Pillow is required. Install with: pip install pillow",
+        "Error: Pillow is required. Install with: uv pip install pillow",
         file=sys.stderr,
     )
     sys.exit(1)

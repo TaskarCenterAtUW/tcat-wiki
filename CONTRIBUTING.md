@@ -120,14 +120,16 @@ This section of the guide explains how to set up a Windows environment for contr
     cd tcat-wiki
     ```
 
-3. Install [Python](https://www.python.org/downloads/)
+3. Install [uv](https://docs.astral.sh/uv/getting-started/installation/), which manages Python and the virtual environment
 
 4. Set up Python virtual environment
-    1. Create the virtual environment
+    1. Create the virtual environment (uv downloads Python if needed)
 
         ```powershell
-        python3 -m venv .venv
+        uv venv .venv --python 3.15
         ```
+
+        To rebuild a broken or outdated environment, add `--clear`.
 
     2. Activate the virtual environment
 
@@ -138,7 +140,7 @@ This section of the guide explains how to set up a Windows environment for contr
 5. Install requirements
 
     ```powershell
-    pip install -r requirements.txt
+    uv pip install -r requirements.txt
     ```
 
 ### Editing Instructions
