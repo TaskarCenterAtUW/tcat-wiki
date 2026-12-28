@@ -3,8 +3,11 @@
 from __future__ import annotations
 
 import importlib.util
+import ntpath
+import os
 import sys
 from pathlib import Path
+from types import SimpleNamespace
 
 import pytest
 
@@ -221,7 +224,10 @@ def test_is_user_manual_and_tutorial_directory(tmp_path: Path):
     assert ggl.is_tutorial_directory(manual_dir) is False
 
 
-def test_get_relative_markdown_path_uses_forward_slashes():
+def test_get_relative_markdown_path_uses_forward_slashes(monkeypatch: pytest.MonkeyPatch):
+    # Use Windows path rules on every operating system.
+    monkeypatch.setattr(
+        ggl, "os", SimpleNamespace(path=ntpath, fspath=os.fspath))
     assert ggl.get_relative_markdown_path(
         Path(r"C:\docs\section"), Path(r"C:\docs\section\page.md")) == "page.md"
     assert ggl.get_relative_markdown_path(Path(r"C:\docs\section\subsection"), Path(
