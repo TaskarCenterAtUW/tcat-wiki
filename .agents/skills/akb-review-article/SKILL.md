@@ -46,4 +46,4 @@ Exactly `Pass` or `Fail`; any Error means `Fail`.
 
 ### Human follow-up
 
-Say whether the page appears ready for editorial sign-off. If a later approved change affects registry inventory/metadata, regenerate `docs/assistant/dispatch.md` with `python utilities/akb_generate_dispatch.py`; never edit it manually.
+Say whether the page appears ready for editorial sign-off. If a later approved change affects registry inventory/metadata, regenerate `docs/assistant/dispatch.md` with `uv run python utilities/akb_generate_dispatch.py`; never edit it manually.

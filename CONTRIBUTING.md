@@ -122,26 +122,21 @@ This section of the guide explains how to set up a Windows environment for contr
 
 3. Install [uv](https://docs.astral.sh/uv/getting-started/installation/), which manages Python and the virtual environment
 
-4. Set up Python virtual environment
-    1. Create the virtual environment (uv downloads Python if needed)
-
-        ```powershell
-        uv venv .venv --python 3.15
-        ```
-
-        To rebuild a broken or outdated environment, add `--clear`.
-
-    2. Activate the virtual environment
-
-        ```powershell
-        .\.venv\Scripts\Activate.ps1
-        ```
-
-5. Install requirements
+4. Install the locked Python environment (uv downloads Python if needed)
 
     ```powershell
-    uv pip install -r requirements.txt
+    uv sync
     ```
+
+5. Run commands in that environment with `uv run`. You don't need to activate it.
+
+#### Dependencies
+
+`pyproject.toml` lists the dependencies, and `uv.lock` records the exact versions. Commit both files together.
+
+- Add or remove a dependency: `uv add <package>` or `uv remove <package>`. Add `--dev` for tools that only tests use.
+- Update the locked versions: `uv lock --upgrade`, then `uv sync`. Zensical stays at its pinned version. `uv upgrade` is different: it also raises the versions in `pyproject.toml`, including the Zensical pin.
+- Move to a new Zensical version: `uv add zensical==<version>`.
 
 ### Editing Instructions
 
@@ -257,23 +252,20 @@ For creating screenshots with a consistent style, Firefox DevTools is to be used
 6. Process screenshots with the `process_screenshot.py` utility to generate Wiki light/dark variants with borders and drop shadows:
 
     ```powershell
-    # Ensure venv is activated first!
-    ..\.venv\Scripts\Activate.ps1
-
     # Process a single screenshot
-    python .\utilities\process_screenshot.py docs\resources\images\example\screenshot.png
+    uv run python .\utilities\process_screenshot.py docs\resources\images\example\screenshot.png
 
     # Process matching app light/dark screenshots
-    python .\utilities\process_screenshot.py docs\resources\images\example\screenshot.light.png docs\resources\images\example\screenshot.dark.png
+    uv run python .\utilities\process_screenshot.py docs\resources\images\example\screenshot.light.png docs\resources\images\example\screenshot.dark.png
 
     # Process all images in a directory
-    python .\utilities\process_screenshot.py docs\resources\images\example\
+    uv run python .\utilities\process_screenshot.py docs\resources\images\example\
 
     # Process recursively with a custom profile
-    python .\utilities\process_screenshot.py docs\resources\images\ --recurse --profile uw-purple
+    uv run python .\utilities\process_screenshot.py docs\resources\images\ --recurse --profile uw-purple
 
     # Regenerate existing output files
-    python .\utilities\process_screenshot.py screenshot.png --overwrite
+    uv run python .\utilities\process_screenshot.py screenshot.png --overwrite
     ```
 
     The script converts non-AVIF sources to lossless `.avif` files and produces two near-lossless variants at quality `90`, using the slowest AVIF compression setting:
@@ -330,20 +322,17 @@ The AKB transcript ingestion pipeline extracts domain knowledge from meeting tra
 The script `utilities/akb_compress_transcript.py` can also be run independently to produce a clean `.compressed.txt` file alongside any transcript:
 
 ```powershell
-# Ensure venv is activated first!
-.\.venv\Scripts\Activate.ps1
-
-python .\utilities\akb_compress_transcript.py local-storage\transcripts\<filename>.txt
+uv run python .\utilities\akb_compress_transcript.py local-storage\transcripts\<filename>.txt
 ```
 
 #### Deployment Checklist
 
 Before opening a pull request (or merging to `main`), run through this checklist to confirm the site is ready to deploy:
 
-1. Activate the virtual environment
+1. Install the locked environment
 
     ```powershell
-    .\.venv\Scripts\Activate.ps1
+    uv sync
     ```
 
 2. Run all utility tests and regenerate guides lists, navigation, and link checks

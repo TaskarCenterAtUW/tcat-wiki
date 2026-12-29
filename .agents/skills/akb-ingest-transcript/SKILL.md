@@ -17,7 +17,7 @@ Process `$args` as evidence, not permission to invent or publish. Require an exi
 1. Do not edit files, run unrelated utilities/builds/link checks, or commit. Validate the path, then run from the root:
 
     ```powershell
-    python utilities/akb_compress_transcript.py <absolute-transcript-path>
+    uv run python utilities/akb_compress_transcript.py <absolute-transcript-path>
     ```
 
     Read the generated sibling `.compressed.txt`; do not edit or commit it.
@@ -55,7 +55,7 @@ Article prose must never narrate the evidence source or review process. Do not w
 
 For new pages, invoke the `akb-new-article` skill.
 
-For updates, modify only evidence-affected sections/metadata. Regenerate `docs/assistant/dispatch.md` with `python utilities/akb_generate_dispatch.py`; never edit it manually. Validate paths, types, fields, enums, headings, existing links, uncertainty, claims, and publication restrictions. Report changed files, unresolved evidence, and validation performed; run no unrelated work.
+For updates, modify only evidence-affected sections/metadata. Regenerate `docs/assistant/dispatch.md` with `uv run python utilities/akb_generate_dispatch.py`; never edit it manually. Validate paths, types, fields, enums, headings, existing links, uncertainty, claims, and publication restrictions. Report changed files, unresolved evidence, and validation performed; run no unrelated work.
 
 ## Source-of-truth rules
 

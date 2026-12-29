@@ -18,18 +18,17 @@ Use for a new page under `docs/assistant/`.
 4. Generate a new UID from the repository root; never copy or derive one:
 
     ```powershell
-    .\.venv\Scripts\Activate.ps1
-    python utilities/akb_generate_uid.py
+    uv run python utilities/akb_generate_uid.py
     ```
 
-    Alternatively use `python utilities/akb_generate_uid.py --file <path>`.
+    Alternatively use `uv run python utilities/akb_generate_uid.py --file <path>`.
 
 5. Preserve the UID on later edits, moves, and renames. For a true deletion, add it to `utilities/akb-retired-uuids.txt`.
 6. Validate and regenerate the registry:
 
     ```powershell
-    python utilities/akb_backfill_uids.py --validate
-    python utilities/akb_generate_dispatch.py
+    uv run python utilities/akb_backfill_uids.py --validate
+    uv run python utilities/akb_generate_dispatch.py
     ```
 
 ## Completion checks

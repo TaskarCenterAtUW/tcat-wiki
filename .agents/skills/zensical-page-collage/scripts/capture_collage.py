@@ -90,7 +90,7 @@ async def main() -> None:
             f"Directory must be under {docs_root} or {site_root}: {source}")
     if not pages_root.is_dir():
         parser.error(
-            f"Built site directory not found: {pages_root}; run python utilities/build_site.py --build first")
+            f"Built site directory not found: {pages_root}; build it first with: uv run python utilities/build_site.py --build")
     html_files = sorted(pages_root.rglob("*.html"))
     if not html_files:
         parser.error(f"No built HTML pages found under {pages_root}")

@@ -29,14 +29,13 @@
     Prepares the two-layer build, then serves it at http://localhost:8000
 
 .NOTES
-    Requires the Python virtual environment to be activated first:
-        .\.venv\Scripts\Activate.ps1
+    Requires uv, which installs the locked environment if needed.
 #>
 
 $repoRoot = Split-Path -Parent $PSScriptRoot
 Push-Location $repoRoot
 try {
-    python utilities/build_site.py --serve
+    uv run python utilities/build_site.py --serve
 } finally {
     Pop-Location
 }

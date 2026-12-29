@@ -11,7 +11,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ### Changed
 
 - **Core**: Switched Python environment and package management to uv
-    - Details: _The deploy workflow and setup instructions now use uv, on Python 3.15_
+    - Details: _`pyproject.toml` and `uv.lock` replace `requirements.txt`. The deploy workflow, Dependabot, and setup instructions now use uv, on Python 3.15_
 
 ## v17.9.6 (2026-12-28)
 

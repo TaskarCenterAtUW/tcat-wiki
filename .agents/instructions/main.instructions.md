@@ -9,8 +9,8 @@ applyTo: "**"
 
 ## Environment and generated files
 
-- Before running Python, Zensical, or utility commands, activate the repository virtual environment with `.\.venv\Scripts\Activate.ps1`. Do not assume it is already active.
-- Manage the virtual environment and its packages with uv (`uv venv`, `uv pip`), not `python -m venv` or pip.
+- Run Python, Zensical, and utility commands with `uv run`, which uses the locked environment without activating it.
+- Install the environment with `uv sync`. Change dependencies with `uv add` or `uv remove`, not `uv pip` or pip.
 - Do not edit generated or build-output directories: `site/`, `human-docs/`, `agent-docs/`, or the generated `zensical.build.toml`. Make source changes in `docs/`, `includes/`, `overrides/`, `resources/`, `templates/`, or `utilities/` instead.
 - Use `.\utilities\serve.ps1` for local previews. Do not run `zensical serve` directly against the committed `zensical.toml`; the wrapper creates the deploy-equivalent human and agent documentation layers.
 
