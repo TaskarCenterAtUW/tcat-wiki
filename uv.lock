@@ -264,6 +264,7 @@ wheels = [
 name = "tcat-wiki"
 version = "0.0.0"
 source = { virtual = "." }
+default-groups = ["dev", "test"]
 dependencies = [
     { name = "pillow" },
     { name = "pyyaml" },
@@ -274,6 +275,8 @@ dependencies = [
 [package.dev-dependencies]
 dev = [
     { name = "playwright" },
+]
+test = [
     { name = "pytest" },
 ]
 
@@ -286,10 +289,8 @@ requires-dist = [
 ]
 
 [package.metadata.requires-dev]
-dev = [
-    { name = "playwright", specifier = ">=1.66.1" },
-    { name = "pytest", specifier = ">=9.2.0" },
-]
+dev = [{ name = "playwright", specifier = ">=1.66.1" }]
+test = [{ name = "pytest", specifier = ">=9.2.0" }]
 
 [[package]]
 name = "tomli"

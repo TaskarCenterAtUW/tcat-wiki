@@ -15,9 +15,12 @@ dependencies = [
 
 [tool.uv]
 package = false
+default-groups = ["dev", "test"]
 
 [dependency-groups]
 dev = [
     "playwright>=1.66.1",
+]
+test = [
     "pytest>=9.2.0",
 ]

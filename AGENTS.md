@@ -56,7 +56,7 @@ uv run python check_links.py --internal
 uv run python check_links.py --external --no-cache
 ```
 
-External-link results are cached for 12 hours; `--no-cache` bypasses the cache. `run-utils.ps1` supports `-TestsOnly`, `-SkipTests`, `-SkipInternalLinksCheck`, `-SkipExternalLinksCheck`, and `-NoCache`; `-SkipExternalLinksCheck` and `-NoCache` are mutually exclusive. Python utility tests (including for `generate_guides_lists.py`, `generate_nav.py`, and `check_links.py`) run with `uv run python -m pytest utilities -q`; the `run-utils.Tests.ps1` self-check requires Pester v5+.
+External-link results are cached for 12 hours; `--no-cache` bypasses the cache. `run-utils.ps1` supports `-TestsOnly`, `-SkipTests`, `-SkipInternalLinksCheck`, `-SkipExternalLinksCheck`, and `-NoCache`; `-SkipExternalLinksCheck` and `-NoCache` are mutually exclusive. Python utility tests (including for `generate_guides_lists.py`, `generate_nav.py`, and `check_links.py`) run with `uv run python -m pytest utilities -q`, and on every push to a pull request; the `run-utils.Tests.ps1` self-check requires Pester v5+.
 
 ## Specialized workflows
 

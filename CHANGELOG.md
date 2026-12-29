@@ -8,6 +8,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## v17.9.7 (2026-12-28)
 
+### Added
+
+- **Core**: Added a workflow that runs the utility tests on every push to a pull request
+
 ### Changed
 
 - **Core**: Switched Python environment and package management to uv

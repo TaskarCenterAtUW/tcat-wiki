@@ -134,7 +134,7 @@ This section of the guide explains how to set up a Windows environment for contr
 
 `pyproject.toml` lists the dependencies, and `uv.lock` records the exact versions. Commit both files together.
 
-- Add or remove a dependency: `uv add <package>` or `uv remove <package>`. Add `--dev` for tools that the site build doesn't need.
+- Add or remove a dependency: `uv add <package>` or `uv remove <package>`. For tools that the site build doesn't need, add `--group test` for the tests or `--dev` for anything else.
 - Update the locked versions: `uv lock --upgrade`, then `uv sync`. Zensical stays at its pinned version. `uv upgrade` is different: it also raises the versions in `pyproject.toml`, including the Zensical pin.
 - Move to a new Zensical version: `uv add zensical==<version>`.
 
@@ -351,7 +351,7 @@ Before opening a pull request (or merging to `main`), run through this checklist
 
 4. Commit any generated changes (e.g., updated `guides-list/` indices or `zensical.toml` nav) alongside your content changes
 
-5. Push the branch and open a pull request to `main`
+5. Push the branch and open a pull request to `main`. The **Python tests** check runs the utility tests on every push
 
 ### Markdown Guide
 
