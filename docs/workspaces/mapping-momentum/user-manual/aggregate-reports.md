@@ -28,6 +28,9 @@ The cards at the top add up the included events:
 
 For what each number means, refer to [Event Reports > Summary Numbers](event-reports.md#summary-numbers).
 
+![Aggregate report showing the combined summary cards, Contributions by event, and Contribution mix by element type](../../../resources/images/workspaces/mapping-momentum/user-manual/05-aggregate-report-light.avif#only-light)
+![Aggregate report showing the combined summary cards, Contributions by event, and Contribution mix by element type](../../../resources/images/workspaces/mapping-momentum/user-manual/05-aggregate-report-dark.avif#only-dark)
+
 ---
 
 ### Contributions by Event

@@ -22,6 +22,9 @@ _For a list of all guides on the TCAT Wiki, refer to the [Guides List](../../../
 
 Open the [Mapping Momentum report library](https://taskarcenteratuw.github.io/mapping-momentum/) in a web browser. No account is needed.
 
+![Mapping Momentum report library with the map of events beside the lists of event and aggregate reports](../../../resources/images/workspaces/mapping-momentum/user-manual/01-report-library-light.avif#only-light)
+![Mapping Momentum report library with the map of events beside the lists of event and aggregate reports](../../../resources/images/workspaces/mapping-momentum/user-manual/01-report-library-dark.avif#only-dark)
+
 Every report in the library is anonymized. If you need a full report for your organization's event, ask your contact at the Taskar Center for Accessible Technology (TCAT).
 
 ---

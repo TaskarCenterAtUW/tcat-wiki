@@ -33,6 +33,9 @@ Some activity inside the window is also left out:
 
 The cards at the top of the report summarize the event. Select a card to go to the related part of the report.
 
+![Event report showing the summary cards above the map and the Picture Gallery](../../../resources/images/workspaces/mapping-momentum/user-manual/02-event-report-light.avif#only-light)
+![Event report showing the summary cards above the map and the Picture Gallery](../../../resources/images/workspaces/mapping-momentum/user-manual/02-event-report-dark.avif#only-dark)
+
 | Card                   | What it shows                                                                               |
 | :--------------------- | :------------------------------------------------------------------------------------------ |
 | **Questions answered** | Answers to multiple-choice questions on the features that were edited during the event      |
@@ -65,6 +68,10 @@ The map opens with every mapped location in view. Each symbol is one feature or 
     - **Quest** shows the questions' answers in plain language.
     - **Tag diff** shows which tags changed in this edit.
     - **Tags** shows all of the feature's tags.
+
+    ![Event report map with a selected feature's details open and the Quest, Tag diff, and Tags buttons](../../../resources/images/workspaces/mapping-momentum/user-manual/03-map-popup-light.avif#only-light)
+    ![Event report map with a selected feature's details open and the Quest, Tag diff, and Tags buttons](../../../resources/images/workspaces/mapping-momentum/user-manual/03-map-popup-dark.avif#only-dark)
+
 4. If the feature was edited more than once, use the **Older version** and **Newer version** arrow buttons to step through its edits.
 
 Selecting a sidewalk, crossing, or other line also highlights it on the map.
@@ -82,6 +89,9 @@ Select the expand button in the map's top-right corner. Select it again to retur
 ### Picture Gallery
 
 The **Picture Gallery** beside the map shows photos that contributors attached to features and notes. The photos are hosted by KartaView or Panoramax.
+
+![Picture Gallery beside the event report map, with contributor photos labeled by category and photo source](../../../resources/images/workspaces/mapping-momentum/user-manual/04-picture-gallery-light.avif#only-light)
+![Picture Gallery beside the event report map, with contributor photos labeled by category and photo source](../../../resources/images/workspaces/mapping-momentum/user-manual/04-picture-gallery-dark.avif#only-dark)
 
 - Select a photo to enlarge it. Use the `Left Arrow` and `Right Arrow` keys to move between photos, and `Esc` to close.
 - Select the map pin on a photo to see where it belongs on the map.
