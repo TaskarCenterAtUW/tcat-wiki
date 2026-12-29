@@ -20,13 +20,13 @@ _For a list of all guides on the TCAT Wiki, refer to the [Guides List](../../../
 
 ### Before You Run a Command
 
-Run commands from the repository's root folder with the [virtual environment active](setup.md#install-mapping-momentum). Add `--help` to any command to see its options.
+After you [install Mapping Momentum](setup.md#install-mapping-momentum), run commands from the repository's root folder. Add `--help` to any command to see its options.
 
 In the tables below, options marked _required_ must be included.
 
 ---
 
-### `mapping-momentum capture-quests`
+### `uv run mapping-momentum capture-quests`
 
 Downloads an event's quest definition to `quest-definition.json` in its folder.
 
@@ -36,7 +36,7 @@ Downloads an event's quest definition to `quest-definition.json` in its folder.
 
 ---
 
-### `mapping-momentum event`
+### `uv run mapping-momentum event`
 
 Generates a report for each activity in one event. It requires signing in to the Transportation Data Exchange Initiative (TDEI), except with `--render-from-stats`.
 
@@ -53,7 +53,7 @@ Generates a report for each activity in one event. It requires signing in to the
 
 ---
 
-### `mapping-momentum aggregate`
+### `uv run mapping-momentum aggregate`
 
 Combines full event reports into one aggregate report.
 
@@ -67,7 +67,7 @@ Combines full event reports into one aggregate report.
 
 ---
 
-### `mapping-momentum publish`
+### `uv run mapping-momentum publish`
 
 Prepares, checks, and approves a public snapshot. Refer to [Publish Reports](publish-reports.md).
 
@@ -79,7 +79,7 @@ Prepares, checks, and approves a public snapshot. Refer to [Publish Reports](pub
 
 ---
 
-### `mapping-momentum capture`
+### `uv run mapping-momentum capture`
 
 Saves a workspace's raw data for automated tests, in `tests/golden/fixtures/<name>/`. It replaces an existing folder with the same name. This command is for developers and is not needed to make reports.
 
@@ -94,7 +94,7 @@ The saved data contains usernames, and Git does not ignore the folder. Do not co
 
 ---
 
-### `python utilities/generate_all.py`
+### `uv run python utilities/generate_all.py`
 
 Generates full and anonymized versions of every published event and aggregate report. It requires a TDEI sign-in.
 

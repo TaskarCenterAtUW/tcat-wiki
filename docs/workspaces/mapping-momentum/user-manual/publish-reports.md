@@ -36,7 +36,7 @@ Each snapshot is identified by a Secure Hash Algorithm (SHA) value, the long cod
 2. Prepare the snapshot:
 
     ```powershell
-    mapping-momentum publish prepare
+    uv run mapping-momentum publish prepare
     ```
 
 3. Copy the SHA from the first line of the output and save it for the next steps:
@@ -50,7 +50,7 @@ Each snapshot is identified by a Secure Hash Algorithm (SHA) value, the long cod
 ### Step 2: Check the Snapshot
 
 ```powershell
-mapping-momentum publish check --sha $BetaSha
+uv run mapping-momentum publish check --sha $BetaSha
 ```
 
 The check opens every report in a browser. It confirms that the numbers match the data, looks for accessibility problems, tests the keyboard controls and **Export**, and takes a screenshot. The results are saved in `local-output/v<version>/report-checks/<sha>/`:
@@ -85,7 +85,7 @@ To hide the text of an event's notes, set `redact_note_content` to `true` in its
 1. Start the approval:
 
     ```powershell
-    mapping-momentum publish approve --sha $BetaSha
+    uv run mapping-momentum publish approve --sha $BetaSha
     ```
 
 2. If the review is complete, type this sentence exactly:

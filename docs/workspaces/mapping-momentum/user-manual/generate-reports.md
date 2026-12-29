@@ -20,7 +20,7 @@ _For a list of all guides on the TCAT Wiki, refer to the [Guides List](../../../
 
 ### Before You Begin
 
-1. [Set up Mapping Momentum](setup.md) and activate the virtual environment.
+1. [Set up Mapping Momentum](setup.md).
 2. [Configure each event](event-configuration.md) and save its quest definition.
 
 !!! danger "Full reports identify contributors"
@@ -36,13 +36,13 @@ Use this for a new event, or for an event that you will not publish.
 1. Check the numbers without saving any files:
 
     ```powershell
-    mapping-momentum event --config configs/events/2027-04-10-example-walk --dry-run
+    uv run mapping-momentum event --config configs/events/2027-04-10-example-walk --dry-run
     ```
 
 2. Generate the full report:
 
     ```powershell
-    mapping-momentum event --config configs/events/2027-04-10-example-walk --quest-answer-log
+    uv run mapping-momentum event --config configs/events/2027-04-10-example-walk --quest-answer-log
     ```
 
 3. Open `local-output/events/2027-04-10-example-walk/aviv-scoutroute/index.html` in a web browser.
@@ -50,7 +50,7 @@ Use this for a new event, or for an event that you will not publish.
 To make the anonymized version, add `--anonymize` and a different output folder, so that it does not replace the full report:
 
 ```powershell
-mapping-momentum event --config configs/events/2027-04-10-example-walk --quest-answer-log --anonymize --output-dir local-output/anonymized
+uv run mapping-momentum event --config configs/events/2027-04-10-example-walk --quest-answer-log --anonymize --output-dir local-output/anonymized
 ```
 
 ---
@@ -60,13 +60,13 @@ mapping-momentum event --config configs/events/2027-04-10-example-walk --quest-a
 Use this to prepare a new version of the report library. It generates every event that is not marked `"publish": false`, and every aggregate report, in both full and anonymized versions.
 
 ```powershell
-python utilities/generate_all.py
+uv run python utilities/generate_all.py
 ```
 
 The command prints the location of the full and anonymized reports when it finishes. If it stops partway, continue with the events that are left:
 
 ```powershell
-python utilities/generate_all.py --resume
+uv run python utilities/generate_all.py --resume
 ```
 
 `--resume` reuses every event report that is already complete, even if its config or workspace has changed since. To refresh one of those events, delete its folder under `full/events/` first.
@@ -107,7 +107,7 @@ The log starts at the beginning of the event's time window. If a feature already
 To combine reports that are not part of the full run, pass their folders to the `aggregate` command:
 
 ```powershell
-mapping-momentum aggregate --reports local-output/events/2027-04-10-example-walk/aviv-scoutroute local-output/events/2027-05-08-example-walk/aviv-scoutroute --report-id example-series --title "Example Series Aggregate Contribution Report"
+uv run mapping-momentum aggregate --reports local-output/events/2027-04-10-example-walk/aviv-scoutroute local-output/events/2027-05-08-example-walk/aviv-scoutroute --report-id example-series --title "Example Series Aggregate Contribution Report"
 ```
 
 The result is saved in `local-output/aggregates/example-series/`. Always combine full reports, because contributors are matched by username. To share the result, add `--anonymize` and a different `--output-dir`.
@@ -119,7 +119,7 @@ The result is saved in `local-output/aggregates/example-series/`. Always combine
 After changing a report template, or a report title in `event.json`, rebuild the page from its saved data instead of reading the workspace again:
 
 ```powershell
-mapping-momentum event --config configs/events/2027-04-10-example-walk --render-from-stats local-output/events/2027-04-10-example-walk/aviv-scoutroute/stats.json
+uv run mapping-momentum event --config configs/events/2027-04-10-example-walk --render-from-stats local-output/events/2027-04-10-example-walk/aviv-scoutroute/stats.json
 ```
 
 This does not update numbers, pictures, quotes, or video. For those, generate the report again.

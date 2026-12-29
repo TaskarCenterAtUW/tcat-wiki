@@ -38,7 +38,7 @@ The cards at the top of the report summarize the event. Select a card to go to t
 
 | Card                   | What it shows                                                                               |
 | :--------------------- | :------------------------------------------------------------------------------------------ |
-| **Questions answered** | Answers to multiple-choice questions on the features that were edited during the event      |
+| **Questions answered** | Answers to questions on the features edited during the event                                 |
 | **Contributors**       | People credited with at least one feature or note                                           |
 | **Changesets**         | Groups of edits submitted together                                                          |
 | **Notes**              | Notes added to the map during the event                                                     |

@@ -21,8 +21,7 @@ _For a list of all guides on the TCAT Wiki, refer to the [Guides List](../../../
 ### Requirements
 
 - [Git](https://git-scm.com/)
-- [Python](https://www.python.org/downloads/) 3.14 or later
-- [uv](https://docs.astral.sh/uv/getting-started/installation/), which installs the project's dependencies
+- [uv](https://docs.astral.sh/uv/getting-started/installation/), which installs Python and the project's dependencies
 - A TDEI account that belongs to the project group of each workspace you report on
 - To publish reports: write access to the [Mapping Momentum repository](https://github.com/TaskarCenterAtUW/mapping-momentum) and the [GitHub CLI](https://cli.github.com/) (`gh`), signed in to GitHub
 
@@ -42,27 +41,20 @@ If the account cannot open a workspace, ask an administrator of its project grou
 2. Run the setup script:
 
     ```powershell
-    python utilities/initial_setup.py
+    uv run python utilities/initial_setup.py
     ```
 
-    The script installs the dependencies in a virtual environment, the Chromium browser used to check reports, and the axe-core accessibility checker. It ends with `The local report check will find the axe-core asset automatically.`
+    uv downloads Python first if your computer does not have version 3.14 or later. The script then installs the dependencies in a virtual environment, the Chromium browser used to check reports, and the axe-core accessibility checker. It ends with `The local report check will find the axe-core asset automatically.`
 
-3. Activate the virtual environment:
-
-    ```powershell
-    Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
-    .\.venv\Scripts\Activate.ps1
-    ```
-
-4. Confirm that the command works:
+3. Confirm that the command works:
 
     ```powershell
-    mapping-momentum --help
+    uv run mapping-momentum --help
     ```
 
 !!! info "Each time you return"
 
-    Run every command in this manual from the repository's root folder. Activate the virtual environment again whenever you open a new PowerShell window.
+    Run every command in this manual from the repository's root folder. `uv run` uses the project's virtual environment, so you do not need to activate it.
 
 ---
 
@@ -91,7 +83,7 @@ Set both variables or neither. If only one is set, the command stops with an err
 The repository includes two made-up events that need no sign-in or internet connection. To make a report from the larger one, run:
 
 ```powershell
-python example/run_offline.py --config example/maximal --output-dir local-output/example
+uv run python example/run_offline.py --config example/maximal --output-dir local-output/example
 ```
 
 Then open `local-output/example/events/example-maximal/aviv-scoutroute/index.html` in a web browser. The map needs an internet connection, and the sample's slideshow and video are placeholders that do not load.

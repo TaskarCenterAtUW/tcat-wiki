@@ -82,7 +82,7 @@ This event ran from 10:00 AM to 1:00 PM Pacific Daylight Time, which is 17:00 to
 Reports use the quest definition to turn stored values into readable questions and answers. Save a copy before you generate the report:
 
 ```powershell
-mapping-momentum capture-quests --config configs/events/2027-04-10-example-walk
+uv run mapping-momentum capture-quests --config configs/events/2027-04-10-example-walk
 ```
 
 The command downloads the file at `quest_definition_url` to `quest-definition.json` in the event's folder, then adds the download time to `event.json` as `quest_definition_retrieval_date`. Run it again if the quest definition changes.
