@@ -16,7 +16,7 @@ Expand the user's minimal answer into one complete page under `docs/assistant/`.
 
 1. Read the target stub and `docs/assistant/schema.md` fresh. Existing frontmatter takes precedence.
 2. Fill required metadata:
-    - Preserve `uid`; generate a new canonical UUIDv4 with `python utilities/akb_generate_uid.py` only for a new page.
+    - Preserve `uid`; generate a new canonical UUIDv4 with `uv run python utilities/akb_generate_uid.py` only for a new page.
     - `title` mirrors the filename in title case if absent; `slug` is the unchanged file stem.
     - `doc_type`: `concept/` = `concept`, `workflow/` = `workflow`, `index.md` = `policy`.
     - Use schema-controlled `products`, `audiences`, and `topics` (no more than five topics); infer only when supported by the content.
@@ -37,7 +37,7 @@ Expand the user's minimal answer into one complete page under `docs/assistant/`.
 5. Write the file, then regenerate the generated registry from the repository root:
 
     ```powershell
-    python utilities/akb_generate_dispatch.py
+    uv run python utilities/akb_generate_dispatch.py
     ```
 
 ## Rules and report

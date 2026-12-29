@@ -6,6 +6,17 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/) and [Conventional Commits](https://www.conventionalcommits.org/).
 
+## v17.9.7 (2026-12-28)
+
+### Added
+
+- **Core**: Added a workflow that runs the utility tests on every push to a pull request
+
+### Changed
+
+- **Core**: Switched Python environment and package management to uv
+    - Details: _`pyproject.toml` and `uv.lock` replace `requirements.txt`. The deploy workflow, Dependabot, and setup instructions now use uv, on Python 3.15_
+
 ## v17.9.6 (2026-12-28)
 
 ### Fixed

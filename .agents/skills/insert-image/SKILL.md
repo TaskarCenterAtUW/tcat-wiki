@@ -32,10 +32,10 @@ For a mode-tagged input, find the other theme source in this order: matching mod
 
 ## Process
 
-From the repository root, activate the environment and process each selected source once:
+From the repository root, process each selected source once:
 
 ```powershell
-.\.venv\Scripts\Activate.ps1; python utilities\process_screenshot.py "<source-image-path>" --overwrite
+uv run python utilities\process_screenshot.py "<source-image-path>" --overwrite
 ```
 
 Confirm every expected output exists. On failure, report it and do not insert broken Markdown. Non-AVIF sources are replaced by a lossless AVIF after successful processing.
