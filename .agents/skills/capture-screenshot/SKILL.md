@@ -49,16 +49,14 @@ Do not use a generic source alongside a complete `.light.png`/`.dark.png` pair; 
 ## Save and process
 
 1. Inspect neighboring files, create the destination directory, and save the themed pair or single generic source under `docs/resources/images/...`; never write to `site/`, `human-docs/`, or `agent-docs/`.
-2. From the repository root, activate the environment and process the source image(s):
+2. From the repository root, process the source image(s):
 
     ```powershell
-    .\.venv\Scripts\Activate.ps1
-
     # Site has light/dark controls
-    python utilities\process_screenshot.py "<basename>.light.png" "<basename>.dark.png"
+    uv run python utilities\process_screenshot.py "<basename>.light.png" "<basename>.dark.png"
 
     # Site has no theme control
-    python utilities\process_screenshot.py "<basename>.png"
+    uv run python utilities\process_screenshot.py "<basename>.png"
     ```
 
     Add `--overwrite` only when replacement is authorized. A generic source produces `<basename>.avif` plus both `<basename>-light.avif` and `<basename>-dark.avif`; these variants share the original page appearance and differ in Wiki border/shadow treatment. A `.light.png`/`.dark.png` pair produces mode-specific AVIF variants. Non-AVIF sources are removed only after successful processing. Use only the dash-suffixed variants in Markdown, with `#only-light` and `#only-dark`. If processing/output validation fails, do not edit Markdown.

@@ -11,7 +11,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ### Added
 
 - **Wiki**: Added the Mapping Momentum User Manual
-    - Details: _Explains how to read event and aggregate reports, and how TCAT staff configure, generate, and publish them with v1.15.0. The User Manual link in every report now opens this page_
+
+## v17.9.7 (2026-12-28)
+
+### Added
+
+- **Core**: Added a workflow that runs the utility tests on every push to a pull request
+
+### Changed
+
+- **Core**: Switched Python environment and package management to uv
+    - Details: _`pyproject.toml` and `uv.lock` replace `requirements.txt`. The deploy workflow, Dependabot, and setup instructions now use uv, on Python 3.15_
 
 ## v17.9.6 (2026-12-28)
 
