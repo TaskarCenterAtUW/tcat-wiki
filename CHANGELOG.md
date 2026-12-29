@@ -13,6 +13,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - **Wiki**: Added the Mapping Momentum User Manual
     - Details: _Explains how to read event and aggregate reports, and how TCAT staff configure, generate, and publish them with v1.15.0. The User Manual link in every report now opens this page_
 
+## v17.9.6 (2026-12-28)
+
+### Fixed
+
+- **Utilities**: Fixed the guides list path test failing on Linux
+
 ## v17.9.5 (2026-12-24)
 
 ### Changed
