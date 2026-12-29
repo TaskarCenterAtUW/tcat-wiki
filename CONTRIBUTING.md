@@ -134,7 +134,7 @@ This section of the guide explains how to set up a Windows environment for contr
 
 `pyproject.toml` lists the dependencies, and `uv.lock` records the exact versions. Commit both files together.
 
-- Add or remove a dependency: `uv add <package>` or `uv remove <package>`. Add `--dev` for tools that only tests use.
+- Add or remove a dependency: `uv add <package>` or `uv remove <package>`. Add `--dev` for tools that the site build doesn't need.
 - Update the locked versions: `uv lock --upgrade`, then `uv sync`. Zensical stays at its pinned version. `uv upgrade` is different: it also raises the versions in `pyproject.toml`, including the Zensical pin.
 - Move to a new Zensical version: `uv add zensical==<version>`.
 
