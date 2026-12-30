@@ -126,7 +126,7 @@ Create a mapping between your dataset fields and OSW properties:
 | `PRIMARYCROSSSLOPE`      | `ext:cross_slope`      | Cross slope percentage                              |
 | `LAST_VERIFY_DATE`       | `ext:last_verify_date` | Convert to ISO 8601 format                          |
 
-OSW 0.4 adds a standard `cross_slope` field for Edges. It is a ratio rather than a percentage (`0.053` for 5.3%), and its sign shows direction: facing from the start of the Edge to its end, a positive value means the right side is higher than the left. The sample value above has no sign, so this example keeps it in `ext:cross_slope`. If your data records which side is higher, convert the value and use `cross_slope`.
+OSW 0.4 adds a standard [`cross_slope`](index.md#cross-slope) field for Edges. Facing from `_u_id` to `_v_id`, a 5.3% rise from left to right is `0.053`, and a 5.3% fall from left to right is `-0.053`. Seattle's data doesn't say which side is higher, so this example keeps the original percentage in `ext:cross_slope`.
 
 **Required OSW Core Entity Fields:**
 

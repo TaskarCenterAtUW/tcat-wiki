@@ -50,7 +50,7 @@ Conversion makes existing agency or Geographic Information System (GIS) sidewalk
 
 ## What This Means
 
-Create unique `_id` values, set `_u_id` and `_v_id` to the `_id` of the Node at each end of the line, use `highway=footway` and `footway=sidewalk` for sidewalk Edges, convert measurements such as width to meters, normalize surface values, and preserve source identifiers and descriptions with `ext:` fields. In OpenSidewalks 0.4, `cross_slope` is a standard Edge field: a ratio whose sign shows which side is higher. Keep a source value without a known direction in an `ext:` field. Include dataset metadata such as `$schema`, `dataSource`, and `dataTimestamp`.
+Create unique `_id` values, set `_u_id` and `_v_id` to the `_id` of the Node at each end of the line, use `highway=footway` and `footway=sidewalk` for sidewalk Edges, convert measurements such as width to meters, normalize surface values, and preserve source identifiers and descriptions with `ext:` fields. In OpenSidewalks 0.4, `cross_slope` is a standard Edge field. Facing from `_u_id` to `_v_id`, a 5.3% rise from left to right is `0.053`, and a 5.3% fall from left to right is `-0.053`. Keep a source value without a known direction in an `ext:` field. Include dataset metadata such as `$schema`, `dataSource`, and `dataTimestamp`.
 
 ## What This Does Not Mean
 
