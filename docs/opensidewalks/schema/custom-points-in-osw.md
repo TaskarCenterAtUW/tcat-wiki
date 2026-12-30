@@ -4,7 +4,7 @@ tags:
     - Guide
     - External
     - Developer
-    - OSW 0.3
+    - OSW 0.4
 ---
 
 <!-- @format -->
@@ -31,7 +31,7 @@ This approach allows for immediately adding custom data, preserving data from ex
 
 Custom Points are perfect for adding:
 
-- **Transit infrastructure**: Bus stops, public transport shelters
+- **Transit infrastructure**: Bus stops
 - **Accessibility features**: Accessible parking spaces, wheelchair-accessible entrances, elevators
 - **Wayfinding aids**: Information kiosks, signage
 - **Points of interest**: Water fountains, ATMs, restrooms
@@ -41,6 +41,10 @@ Custom Points are perfect for adding:
 ### Case Study: GTFS Bus Stops to OSW Custom Points
 
 In this example, we'll convert bus stop data from a GTFS `stops.txt` file into OpenSidewalks Custom Points. This is a common scenario for transit agencies and cities wanting to integrate public transportation data with pedestrian network information.
+
+!!! note "Transit platforms and shelters in OSW 0.4"
+
+    OSW 0.4 adds predefined Points for a [Public Transport Platform](index.md#public-transport-platform) (`public_transport=platform`) and a [Public Transport Shelter](index.md#public-transport-shelter) (`public_transport=shelter`). If your data describes one of these features, use the predefined Point and keep its other attributes in `ext:` fields.
 
 #### Understanding the Source Data
 
@@ -118,7 +122,7 @@ Your Custom Points need to be formatted as GeoJSON Features within a FeatureColl
 
 ```json
 {
-    "$schema": "https://sidewalks.washington.edu/opensidewalks/0.3/schema.json",
+    "$schema": "https://sidewalks.washington.edu/opensidewalks/0.4/schema.json",
     "type": "FeatureCollection",
     "features": [
         {
@@ -150,7 +154,7 @@ Include required OpenSidewalks metadata at the dataset level:
 
 ```json
 {
-    "$schema": "https://sidewalks.washington.edu/opensidewalks/0.3/schema.json",
+    "$schema": "https://sidewalks.washington.edu/opensidewalks/0.4/schema.json",
     "type": "FeatureCollection",
     "dataSource": {
         "name": "Metro Transit GTFS",
@@ -191,6 +195,7 @@ Before using your Custom Points, verify:
 3. **Unique IDs**: Each `_id` appears only once
 4. **Required fields**: Every Custom Point has an `_id` and valid coordinates
 5. **Custom fields**: All additional data uses the `ext:` prefix
+6. **Schema version**: The validator supports the version in `$schema` (refer to [Validation](index.md#validation))
 
 #### Common Issues and Fixes
 

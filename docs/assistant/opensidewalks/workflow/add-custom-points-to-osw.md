@@ -53,7 +53,7 @@ Place longitude before latitude, preserve source identifiers and descriptions in
 
 ## What This Does Not Mean
 
-A Custom Point does not create a sidewalk, crossing, or connected route. Source coordinates and IDs still require quality checks.
+A Custom Point is not needed for a feature that the schema already defines. For example, OpenSidewalks 0.4 has predefined Points for public transport platforms, public transport shelters, bicycle parking, and street cabinets. A Custom Point does not create a sidewalk, crossing, or connected route. Source coordinates and IDs still require quality checks.
 
 ## How To Use This
 

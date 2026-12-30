@@ -61,7 +61,7 @@ First decide whether the feature belongs in the Core network. If it does not, ch
 
 ## Example
 
-A bench uses a predefined Adjacent Point type. A General Transit Feed Specification (GTFS) bus stop, if it does not match a predefined type in the applicable schema version, can be represented as a Custom Point with a unique `_id`, WGS-84 coordinates in GeoJSON order, and fields such as `ext:stop_id` and `ext:stop_name`. Neither feature creates an Edge or connects to the pedestrian graph.
+A bench uses a predefined Adjacent Point type. A General Transit Feed Specification (GTFS) bus stop, if it does not match a predefined type in the applicable schema version, can be represented as a Custom Point with a unique `_id`, WGS-84 coordinates in GeoJSON order, and fields such as `ext:stop_id` and `ext:stop_name`. OpenSidewalks 0.4 has predefined Points for a public transport platform and a public transport shelter, so those features do not need a Custom Point in a 0.4 dataset. Neither feature creates an Edge or connects to the pedestrian graph.
 
 ## Assistant Guidance
 

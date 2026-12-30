@@ -4,7 +4,7 @@ tags:
     - Guide
     - External
     - Developer
-    - OSW 0.3
+    - OSW 0.4
 ---
 
 <!-- @format -->
@@ -39,7 +39,7 @@ As of January 2026, the TDEI system hosts **over 5600 complete OpenSidewalks-val
 
 #### Validation
 
-An OpenSideWalks Schema validator is available as a Python library and as a Job Type in the TDEI Portal:
+An OpenSidewalks Schema validator is available as a Python library and as a Job Type in the TDEI Portal:
 
 - Library:
     - [PyPI: python-osw-validation](https://pypi.org/project/python-osw-validation/)
@@ -50,6 +50,12 @@ An OpenSideWalks Schema validator is available as a Python library and as a Job 
     - [TDEI Portal: Create Job](https://portal.tdei.us/CreateJob): "OSW - Validate" (Dataset-Validate)
 
     - [GitHub: TaskarCenterAtUW/TDEI-python-osw-validation](https://github.com/TaskarCenterAtUW/TDEI-python-osw-validation)
+
+Starting with version 0.6.0, the library validates OSW 0.2, 0.3, and 0.4 datasets. It chooses the schema for each file from the version in the file's `$schema` field, and rejects a dataset that mixes 0.4 files with 0.2 or 0.3 files.
+
+!!! note "OSW 0.4 in the TDEI Portal"
+
+    As of December 2026, the **OSW - Validate** job uses library version 0.5.2, which accepts OSW 0.2 and 0.3 only. To validate an OSW 0.4 dataset, use version 0.6.0 or later of the Python library.
 
 ---
 
@@ -203,7 +209,7 @@ The following is a sample snippet demonstrating the use of these metadata fields
 
 ```json
 {
-    "$schema": "https://sidewalks.washington.edu/opensidewalks/0.2/schema.json",
+    "$schema": "https://sidewalks.washington.edu/opensidewalks/0.4/schema.json",
     "dataSource": {
         "name": "OpenStreetMap",
         "copyright": "https://www.openstreetmap.org/copyright",
@@ -323,7 +329,7 @@ Edges are Lines (their serializable geometries are representable by LineStrings)
     <tr><td>Subtype of</td><td><em>None</em></td></tr>
     <tr><td>Geometry</td><td>LineString</td></tr>
     <tr><td>Identifying Fields</td><td><code>highway=footway</code><br><em>(and no <code>footway=*</code> subtag)</em></td></tr>
-    <tr><td>Optional Fields</td><td><a href="#width">width</a><br><a href="#surface">surface</a><br><a href="#incline">incline</a><br><a href="#length">length</a><br><a href="#description">description</a><br><a href="#name">name</a><br><a href="#foot">foot</a></td></tr>
+    <tr><td>Optional Fields</td><td><a href="#width">width</a><br><a href="#surface">surface</a><br><a href="#incline">incline</a><br><a href="#cross-slope">cross_slope</a><br><a href="#length">length</a><br><a href="#description">description</a><br><a href="#name">name</a><br><a href="#foot">foot</a></td></tr>
     </table>
 
 <div id="sidewalk"></div>
@@ -362,18 +368,6 @@ Edges are Lines (their serializable geometries are representable by LineStrings)
     <tr><td>Optional Fields</td><td>All <a href="#footway-plain">optional fields of footway</a></td></tr>
     </table>
 
-<div id="pedestrian-road"></div>
-
-??? abstract "Pedestrian Road"
-
-    <table class="schema-table">
-    <tr><td>Description</td><td>The centerline of a road or an area mainly or exclusively for pedestrians in which some vehicle traffic may be authorized.</td></tr>
-    <tr><td>Subtype of</td><td><em>None</em></td></tr>
-    <tr><td>Geometry</td><td>LineString</td></tr>
-    <tr><td>Identifying Fields</td><td><code>highway=pedestrian</code></td></tr>
-    <tr><td>Optional Fields</td><td><a href="#width">width</a><br><a href="#surface">surface</a><br><a href="#incline">incline</a><br><a href="#length">length</a><br><a href="#description">description</a><br><a href="#name">name</a><br><a href="#foot">foot</a></td></tr>
-    </table>
-
 <div id="steps"></div>
 
 ??? abstract "Steps"
@@ -383,19 +377,19 @@ Edges are Lines (their serializable geometries are representable by LineStrings)
     <tr><td>Subtype of</td><td><em>None</em></td></tr>
     <tr><td>Geometry</td><td>LineString</td></tr>
     <tr><td>Identifying Fields</td><td><code>highway=steps</code></td></tr>
-    <tr><td>Optional Fields</td><td><a href="#width">width</a><br><a href="#surface">surface</a><br><a href="#incline">incline</a><br><a href="#length">length</a><br><a href="#description">description</a><br><a href="#name">name</a><br><a href="#step-count">step_count</a><br><a href="#climb">climb</a><br><a href="#foot">foot</a></td></tr>
+    <tr><td>Optional Fields</td><td><a href="#width">width</a><br><a href="#surface">surface</a><br><a href="#incline">incline</a><br><a href="#cross-slope">cross_slope</a><br><a href="#length">length</a><br><a href="#description">description</a><br><a href="#name">name</a><br><a href="#step-count">step_count</a><br><a href="#climb">climb</a><br><a href="#foot">foot</a></td></tr>
     </table>
 
-<div id="living-street"></div>
+<div id="cycleway"></div>
 
-??? abstract "Living Street"
+??? abstract "Cycleway"
 
     <table class="schema-table">
-    <tr><td>Description</td><td>A street designed with the interests of pedestrians and cyclists in mind by providing enriching and experiential spaces.</td></tr>
+    <tr><td>Description</td><td>A path dedicated to cyclists and physically separated from vehicle traffic.</td></tr>
     <tr><td>Subtype of</td><td><em>None</em></td></tr>
     <tr><td>Geometry</td><td>LineString</td></tr>
-    <tr><td>Identifying Fields</td><td><code>highway=living_street</code></td></tr>
-    <tr><td>Optional Fields</td><td><a href="#width">width</a><br><a href="#surface">surface</a><br><a href="#incline">incline</a><br><a href="#length">length</a><br><a href="#description">description</a><br><a href="#name">name</a><br><a href="#foot">foot</a></td></tr>
+    <tr><td>Identifying Fields</td><td><code>highway=cycleway</code></td></tr>
+    <tr><td>Optional Fields</td><td><a href="#width">width</a><br><a href="#surface">surface</a><br><a href="#incline">incline</a><br><a href="#cross-slope">cross_slope</a><br><a href="#length">length</a><br><a href="#description">description</a><br><a href="#name">name</a><br><a href="#foot">foot</a></td></tr>
     </table>
 
 <div id="motor-vehicle-roads"></div>
@@ -410,6 +404,18 @@ Edges are Lines (their serializable geometries are representable by LineStrings)
 
     In order to simplify the job of OpenSidewalks consuming applications when attempting to route pedestrians, we have included a [foot](#foot) field in all Edges and Zones to indicate whether an entity is safe to traverse by a pedestrian. We recommend applications clearly communicate the risk to pedestrians if they route users on entities with missing [foot](#foot) field or with `foot=no`.
 
+    <div id="trunk-road"></div>
+
+    ??? abstract "Trunk Road"
+
+        <table class="schema-table">
+        <tr><td>Description</td><td>A high-performance or high-importance road that doesn't meet the requirements for motorway, but is not classified as highway=primary either.</td></tr>
+        <tr><td>Subtype of</td><td><em>None</em></td></tr>
+        <tr><td>Geometry</td><td>LineString</td></tr>
+        <tr><td>Identifying Fields</td><td><code>highway=trunk</code></td></tr>
+        <tr><td>Optional Fields</td><td><a href="#width">width</a><br><a href="#surface">surface</a><br><a href="#incline">incline</a><br><a href="#cross-slope">cross_slope</a><br><a href="#length">length</a><br><a href="#description">description</a><br><a href="#name">name</a><br><a href="#foot">foot</a><br><a href="#roadside-fields">Roadside fields</a></td></tr>
+        </table>
+
     <div id="primary-street"></div>
 
     ??? abstract "Primary Street"
@@ -419,7 +425,7 @@ Edges are Lines (their serializable geometries are representable by LineStrings)
         <tr><td>Subtype of</td><td><em>None</em></td></tr>
         <tr><td>Geometry</td><td>LineString</td></tr>
         <tr><td>Identifying Fields</td><td><code>highway=primary</code></td></tr>
-        <tr><td>Optional Fields</td><td><a href="#width">width</a><br><a href="#surface">surface</a><br><a href="#incline">incline</a><br><a href="#length">length</a><br><a href="#description">description</a><br><a href="#name">name</a><br><a href="#foot">foot</a></td></tr>
+        <tr><td>Optional Fields</td><td>All <a href="#trunk-road">optional fields of a trunk road</a>.</td></tr>
         </table>
 
     <div id="secondary-street"></div>
@@ -431,7 +437,7 @@ Edges are Lines (their serializable geometries are representable by LineStrings)
         <tr><td>Subtype of</td><td><em>None</em></td></tr>
         <tr><td>Geometry</td><td>LineString</td></tr>
         <tr><td>Identifying Fields</td><td><code>highway=secondary</code></td></tr>
-        <tr><td>Optional Fields</td><td>All <a href="#primary-street">optional fields of a primary street</a>.</td></tr>
+        <tr><td>Optional Fields</td><td>All <a href="#trunk-road">optional fields of a trunk road</a>.</td></tr>
         </table>
 
     <div id="tertiary-street"></div>
@@ -443,67 +449,7 @@ Edges are Lines (their serializable geometries are representable by LineStrings)
         <tr><td>Subtype of</td><td><em>None</em></td></tr>
         <tr><td>Geometry</td><td>LineString</td></tr>
         <tr><td>Identifying Fields</td><td><code>highway=tertiary</code></td></tr>
-        <tr><td>Optional Fields</td><td>All <a href="#primary-street">optional fields of a primary street</a>.</td></tr>
-        </table>
-
-    <div id="residential-street"></div>
-
-    ??? abstract "Residential Street"
-
-        <table class="schema-table">
-        <tr><td>Description</td><td>A residential street.</td></tr>
-        <tr><td>Subtype of</td><td><em>None</em></td></tr>
-        <tr><td>Geometry</td><td>LineString</td></tr>
-        <tr><td>Identifying Fields</td><td><code>highway=residential</code></td></tr>
-        <tr><td>Optional Fields</td><td>All <a href="#primary-street">optional fields of a primary street</a>.</td></tr>
-        </table>
-
-    <div id="service-road"></div>
-
-    ??? abstract "Service Road"
-
-        <table class="schema-table">
-        <tr><td>Description</td><td>A road intended for service use.</td></tr>
-        <tr><td>Subtype of</td><td><em>None</em></td></tr>
-        <tr><td>Geometry</td><td>LineString</td></tr>
-        <tr><td>Identifying Fields</td><td><code>highway=service</code></td></tr>
-        <tr><td>Optional Fields</td><td>All <a href="#primary-street">optional fields of a primary street</a>.</td></tr>
-        </table>
-
-    <div id="driveway"></div>
-
-    ??? abstract "Driveway"
-
-        <table class="schema-table">
-        <tr><td>Description</td><td>The centerline of a driveway. Typically connects a residence or business to another road.</td></tr>
-        <tr><td>Subtype of</td><td><a href="#service-road">Service road</a></td></tr>
-        <tr><td>Geometry</td><td>LineString</td></tr>
-        <tr><td>Identifying Fields</td><td><code>highway=service</code>, <code>service=driveway</code></td></tr>
-        <tr><td>Optional Fields</td><td>All <a href="#primary-street">optional fields of a primary street</a>.</td></tr>
-        </table>
-
-    <div id="alley"></div>
-
-    ??? abstract "Alley"
-
-        <table class="schema-table">
-        <tr><td>Description</td><td>The centerline of an alley. An alley is usually located between properties and provides access to utilities and private entrances.</td></tr>
-        <tr><td>Subtype of</td><td><a href="#service-road">Service road</a></td></tr>
-        <tr><td>Geometry</td><td>LineString</td></tr>
-        <tr><td>Identifying Fields</td><td><code>highway=service</code>, <code>service=alley</code></td></tr>
-        <tr><td>Optional Fields</td><td>All <a href="#primary-street">optional fields of a primary street</a>.</td></tr>
-        </table>
-
-    <div id="parking-aisle"></div>
-
-    ??? abstract "Parking Aisle"
-
-        <table class="schema-table">
-        <tr><td>Description</td><td>The centerline of a subordinated way in a parking lot: vehicles drive on parking aisles to reach parking spaces in a parking lot.</td></tr>
-        <tr><td>Subtype of</td><td><a href="#service-road">Service road</a></td></tr>
-        <tr><td>Geometry</td><td>LineString</td></tr>
-        <tr><td>Identifying Fields</td><td><code>highway=service</code>, <code>service=parking_aisle</code></td></tr>
-        <tr><td>Optional Fields</td><td>All <a href="#primary-street">optional fields of a primary street</a>.</td></tr>
+        <tr><td>Optional Fields</td><td>All <a href="#trunk-road">optional fields of a trunk road</a>.</td></tr>
         </table>
 
     <div id="unclassified-road"></div>
@@ -515,19 +461,103 @@ Edges are Lines (their serializable geometries are representable by LineStrings)
         <tr><td>Subtype of</td><td><em>None</em></td></tr>
         <tr><td>Geometry</td><td>LineString</td></tr>
         <tr><td>Identifying Fields</td><td><code>highway=unclassified</code></td></tr>
-        <tr><td>Optional Fields</td><td>All <a href="#primary-street">optional fields of a primary street</a>.</td></tr>
+        <tr><td>Optional Fields</td><td>All <a href="#trunk-road">optional fields of a trunk road</a>.</td></tr>
         </table>
 
-    <div id="trunk-road"></div>
+    <div id="residential-street"></div>
 
-    ??? abstract "Trunk Road"
+    ??? abstract "Residential Street"
 
         <table class="schema-table">
-        <tr><td>Description</td><td>A high-performance or high-importance road that doesn't meet the requirements for motorway, but is not classified as highway=primary either.</td></tr>
+        <tr><td>Description</td><td>A residential street.</td></tr>
         <tr><td>Subtype of</td><td><em>None</em></td></tr>
         <tr><td>Geometry</td><td>LineString</td></tr>
-        <tr><td>Identifying Fields</td><td><code>highway=trunk</code></td></tr>
-        <tr><td>Optional Fields</td><td>All <a href="#primary-street">optional fields of a primary street</a>.</td></tr>
+        <tr><td>Identifying Fields</td><td><code>highway=residential</code></td></tr>
+        <tr><td>Optional Fields</td><td>All <a href="#trunk-road">optional fields of a trunk road</a>.</td></tr>
+        </table>
+
+    <div id="living-street"></div>
+
+    ??? abstract "Living Street"
+
+        <table class="schema-table">
+        <tr><td>Description</td><td>A street designed with the interests of pedestrians and cyclists in mind by providing enriching and experiential spaces.</td></tr>
+        <tr><td>Subtype of</td><td><em>None</em></td></tr>
+        <tr><td>Geometry</td><td>LineString</td></tr>
+        <tr><td>Identifying Fields</td><td><code>highway=living_street</code></td></tr>
+        <tr><td>Optional Fields</td><td>All <a href="#trunk-road">optional fields of a trunk road</a>.</td></tr>
+        </table>
+
+    <div id="pedestrian-road"></div>
+
+    ??? abstract "Pedestrian Road"
+
+        <table class="schema-table">
+        <tr><td>Description</td><td>The centerline of a road or an area mainly or exclusively for pedestrians in which some vehicle traffic may be authorized.</td></tr>
+        <tr><td>Subtype of</td><td><em>None</em></td></tr>
+        <tr><td>Geometry</td><td>LineString</td></tr>
+        <tr><td>Identifying Fields</td><td><code>highway=pedestrian</code></td></tr>
+        <tr><td>Optional Fields</td><td>All <a href="#trunk-road">optional fields of a trunk road</a>.</td></tr>
+        </table>
+
+    <div id="service-road"></div>
+
+    ??? abstract "Service Road"
+
+        <table class="schema-table">
+        <tr><td>Description</td><td>A road intended for service use.</td></tr>
+        <tr><td>Subtype of</td><td><em>None</em></td></tr>
+        <tr><td>Geometry</td><td>LineString</td></tr>
+        <tr><td>Identifying Fields</td><td><code>highway=service</code></td></tr>
+        <tr><td>Optional Fields</td><td>All <a href="#trunk-road">optional fields of a trunk road</a>.</td></tr>
+        </table>
+
+    <div id="alley"></div>
+
+    ??? abstract "Alley"
+
+        <table class="schema-table">
+        <tr><td>Description</td><td>The centerline of an alley. An alley is usually located between properties and provides access to utilities and private entrances.</td></tr>
+        <tr><td>Subtype of</td><td><a href="#service-road">Service road</a></td></tr>
+        <tr><td>Geometry</td><td>LineString</td></tr>
+        <tr><td>Identifying Fields</td><td><code>highway=service</code>, <code>service=alley</code></td></tr>
+        <tr><td>Optional Fields</td><td>All <a href="#trunk-road">optional fields of a trunk road</a>.</td></tr>
+        </table>
+
+    <div id="driveway"></div>
+
+    ??? abstract "Driveway"
+
+        <table class="schema-table">
+        <tr><td>Description</td><td>The centerline of a driveway. Typically connects a residence or business to another road.</td></tr>
+        <tr><td>Subtype of</td><td><a href="#service-road">Service road</a></td></tr>
+        <tr><td>Geometry</td><td>LineString</td></tr>
+        <tr><td>Identifying Fields</td><td><code>highway=service</code>, <code>service=driveway</code></td></tr>
+        <tr><td>Optional Fields</td><td>All <a href="#trunk-road">optional fields of a trunk road</a>.</td></tr>
+        </table>
+
+    <div id="parking-aisle"></div>
+
+    ??? abstract "Parking Aisle"
+
+        <table class="schema-table">
+        <tr><td>Description</td><td>The centerline of a subordinated way in a parking lot: vehicles drive on parking aisles to reach parking spaces in a parking lot.</td></tr>
+        <tr><td>Subtype of</td><td><a href="#service-road">Service road</a></td></tr>
+        <tr><td>Geometry</td><td>LineString</td></tr>
+        <tr><td>Identifying Fields</td><td><code>highway=service</code>, <code>service=parking_aisle</code></td></tr>
+        <tr><td>Optional Fields</td><td>All <a href="#trunk-road">optional fields of a trunk road</a>.</td></tr>
+        </table>
+
+    <div id="track"></div>
+
+    ??? abstract "Track"
+
+        <table class="schema-table">
+        <tr><td>Description</td><td>A road for agricultural, forestry, or similar use, often unpaved.</td></tr>
+        <tr><td>Subtype of</td><td><em>None</em></td></tr>
+        <tr><td>Geometry</td><td>LineString</td></tr>
+        <tr><td>Identifying Fields</td><td><code>highway=track</code></td></tr>
+        <tr><td>Optional Fields</td><td>All <a href="#trunk-road">optional fields of a trunk road</a>.</td></tr>
         </table>
 
 ##### Zones
@@ -650,6 +680,54 @@ Points are features that are geometrically defined by a single latitude-longitud
     <tr><td>Optional Fields</td><td><a href="#leaf-cycle">leaf_cycle</a><br><a href="#leaf-type">leaf_type</a></td></tr>
     </table>
 
+<div id="bicycle-parking"></div>
+
+??? abstract "Bicycle Parking"
+
+    <table class="schema-table">
+    <tr><td>Description</td><td>A facility for securing and parking bicycles.</td></tr>
+    <tr><td>Subtype of</td><td><em>None</em></td></tr>
+    <tr><td>Geometry</td><td>Point</td></tr>
+    <tr><td>Identifying Fields</td><td><code>amenity=bicycle_parking</code></td></tr>
+    <tr><td>Optional Fields</td><td><em>None</em></td></tr>
+    </table>
+
+<div id="street-cabinet"></div>
+
+??? abstract "Street Cabinet"
+
+    <table class="schema-table">
+    <tr><td>Description</td><td>A ground-level utility equipment enclosure.</td></tr>
+    <tr><td>Subtype of</td><td><em>None</em></td></tr>
+    <tr><td>Geometry</td><td>Point</td></tr>
+    <tr><td>Identifying Fields</td><td><code>man_made=street_cabinet</code></td></tr>
+    <tr><td>Optional Fields</td><td><em>None</em></td></tr>
+    </table>
+
+<div id="public-transport-shelter"></div>
+
+??? abstract "Public Transport Shelter"
+
+    <table class="schema-table">
+    <tr><td>Description</td><td>A shelter for waiting public transit passengers.</td></tr>
+    <tr><td>Subtype of</td><td><em>None</em></td></tr>
+    <tr><td>Geometry</td><td>Point</td></tr>
+    <tr><td>Identifying Fields</td><td><code>public_transport=shelter</code></td></tr>
+    <tr><td>Optional Fields</td><td><em>None</em></td></tr>
+    </table>
+
+<div id="public-transport-platform"></div>
+
+??? abstract "Public Transport Platform"
+
+    <table class="schema-table">
+    <tr><td>Description</td><td>A place for passengers to wait for or board public transport.</td></tr>
+    <tr><td>Subtype of</td><td><em>None</em></td></tr>
+    <tr><td>Geometry</td><td>Point</td></tr>
+    <tr><td>Identifying Fields</td><td><code>public_transport=platform</code></td></tr>
+    <tr><td>Optional Fields</td><td><em>None</em></td></tr>
+    </table>
+
 #### Lines
 
 Lines are features that are geometrically defined by a series of coordinates forming a LineString. They are explicitly **not** elements of the pedestrian network definition (i.e. the graph structure described by Nodes, Edges and Zones), but they are still highly relevant to the physical pedestrian network. All Lines must have a unique `_id` field.
@@ -703,7 +781,19 @@ Polygons describe 2-dimensional areas which are adjacent to pedestrian paths. Th
     <tr><td>Subtype of</td><td><em>None</em></td></tr>
     <tr><td>Geometry</td><td>Polygon</td></tr>
     <tr><td>Identifying Fields</td><td><code>natural=wood</code></td></tr>
-    <tr><td>Optional Fields</td><td><a href="#leaf-cycle">leaf_cycle</a><br><a href="#leaf-type">leaf_type</a><br><a href="#name">name</a><br><a href="#opening-hours">opening_hours</a></td></tr>
+    <tr><td>Optional Fields</td><td><a href="#leaf-cycle">leaf_cycle</a><br><a href="#leaf-type">leaf_type</a><br><a href="#name">name</a></td></tr>
+    </table>
+
+<div id="public-transport-shelter-polygon"></div>
+
+??? abstract "Public Transport Shelter"
+
+    <table class="schema-table">
+    <tr><td>Description</td><td>A shelter for waiting public transit passengers.</td></tr>
+    <tr><td>Subtype of</td><td><em>None</em></td></tr>
+    <tr><td>Geometry</td><td>Polygon</td></tr>
+    <tr><td>Identifying Fields</td><td><code>public_transport=shelter</code></td></tr>
+    <tr><td>Optional Fields</td><td><em>None</em></td></tr>
     </table>
 
 #### List of Custom Entities
@@ -798,6 +888,26 @@ OpenSidewalks Schema fields are typed key-value pairs. Keys are always strings a
 - `numeric`: a number, either integer or decimal
 - `opening_hours`: serialized as a string, a specialized format for describing when a facility or asset is "open", as in accessible to the public.
 
+##### Roadside Fields
+
+Roadway edges can carry `sidewalk:left` and `sidewalk:right` (`separate`, `no`, or `unknown`), `roadside:left`, and `roadside:right` (`yes`, `no`, or `unknown` for the presence of a traversable roadside area), and `roadside:<side>:total_width`. Sides are relative to the roadway edge's forward direction, from `_u_id` to `_v_id`.
+
+Use `sidewalk:left=separate` or `sidewalk:right=separate` when the sidewalk on that side is mapped as a separate [Sidewalk](#sidewalk) edge. The tag does not replace the sidewalk edge.
+
+`roadside:<side>:total_width` measures the full traversable area on that side, including any traversable shoulder and sideslope (0–500 meters or `unknown`). Follow project mapping guidelines for the outer boundary; by default, if there is a ditch, use its lowest point before the backslope.
+
+Roadside feature keys are `bike_lane` (a lane dedicated to cyclists within the roadway, not a separate [Cycleway](#cycleway)), `paved_shoulder`, `unpaved_shoulder`, and `sideslope` (traversable ground sloping away from the roadway). Presence uses `<feature>:<side>` with `yes`, `no`, or `unknown`. Attributes use `<feature>:<side>:<attribute>`, where `<side>` is `left` or `right`.
+
+Roadside `surface`, `width`, `incline`, and `cross_slope` attributes accept the corresponding base field's values plus `unknown`.
+
+| Attribute | Values |
+| :--- | :--- |
+| `surface` | [surface](#surface) values or `unknown`. |
+| `width` | [width](#width) values or `unknown`. |
+| `incline` | [incline](#incline) values or `unknown`. Positive values rise in the roadway edge's forward direction. |
+| `cross_slope` | [cross_slope](#cross-slope) values or `unknown`, but measured from the feature's inner edge toward its outer edge. Positive values rise away from the roadway centerline; a 2% outward fall is `-0.02` on either side. |
+| `separation` | Primary separation along the feature's inner edge (closest to the roadway centerline): `yes`, `bollard`, `fence`, `flex_post`, `guard_rail`, `jersey_barrier`, `kerb`, `painted_line`, `parking_lane`, `upright_reflector`, `none`, or `unknown`. Use `none` only when absence is confirmed. |
+
 #### List of fields
 
 <div id="description"></div>
@@ -823,8 +933,17 @@ OpenSidewalks Schema fields are typed key-value pairs. Keys are always strings a
 ??? abstract "incline"
 
     <table class="schema-table">
-    <tr><td>Description</td><td>The estimated incline over a particular path, i.e. slope, i.e. grade, i.e. rise over run. If derived from OpenStreetMap data, this is the maximum incline over the path. If derived from DEM data, it is more likely to be an underestimation. Positive values indicate an uphill climb while negative are downhill. For example, a 45 degree downhill value for incline would be -1.0. For steps, you can use "up" or "down" to indicate the direction of the climb relative to the direction of the Edge.</td></tr>
-    <tr><td>Value type</td><td>numeric</td></tr>
+    <tr><td>Description</td><td>The running slope as rise divided by horizontal run. Positive values are uphill in the Edge's forward direction; a 45-degree descent is <code>-1.0</code>. If derived from OpenStreetMap data, this is the maximum incline over the path. If derived from DEM data, it is more likely to be an underestimation. For steps, use <a href="#climb">climb</a> for <code>up</code> or <code>down</code>.</td></tr>
+    <tr><td>Value type</td><td>Numeric from −1 to 1.</td></tr>
+    </table>
+
+<div id="cross-slope"></div>
+
+??? abstract "cross_slope"
+
+    <table class="schema-table">
+    <tr><td>Description</td><td>The slope across an Edge, expressed as rise divided by horizontal run. Facing the Edge's forward direction from <code>_u_id</code> to <code>_v_id</code>, a positive value means the right side is higher than the left. For example, <code>0.02</code> means a 2% rise from left to right.</td></tr>
+    <tr><td>Value type</td><td>Numeric from −1 to 1.</td></tr>
     </table>
 
 <div id="surface"></div>
@@ -832,9 +951,9 @@ OpenSidewalks Schema fields are typed key-value pairs. Keys are always strings a
 ??? abstract "surface"
 
     <table class="schema-table">
-    <tr><td>Description</td><td>The surface material of the path. Derived directly from the surface tag from OpenStreetMap.</td></tr>
+    <tr><td>Description</td><td>The surface material. Can be derived from the OpenStreetMap <code>surface</code> tag.</td></tr>
     <tr><td>Value type</td><td>enum</td></tr>
-    <tr><td>Enumerated Values</td><td>- <em>asphalt</em><br>- <em>concrete</em><br>- <em>gravel</em><br>- <em>grass</em><br>- <em>paved</em><br>- _paving_stones_<br>- <em>unpaved</em><br>- <em>dirt</em><br>- _grass_paver_</td></tr>
+    <tr><td>Enumerated Values</td><td>- <em>asphalt</em><br>- <em>chipseal</em><br>- <em>concrete</em><br>- <em>gravel</em><br>- <em>grass</em><br>- <em>paved</em><br>- <em>paving_stones</em><br>- <em>unpaved</em><br>- <em>dirt</em><br>- <em>grass_paver</em><br>- <em>sand</em></td></tr>
     </table>
 
 <div id="length"></div>
@@ -852,7 +971,7 @@ OpenSidewalks Schema fields are typed key-value pairs. Keys are always strings a
 
     <table class="schema-table">
     <tr><td>Description</td><td>The width of an Edge in meters.</td></tr>
-    <tr><td>Value type</td><td>numeric</td></tr>
+    <tr><td>Value type</td><td>Numeric from 0 to 500.</td></tr>
     </table>
 
 <div id="tactile-paving"></div>
@@ -1070,7 +1189,7 @@ OpenSidewalks Schema fields are typed key-value pairs. Keys are always strings a
     <table class="schema-table">
     <tr><td>Description</td><td>A field that indicates whether an Edge can be used by pedestrians.</td></tr>
     <tr><td>Value type</td><td>enum</td></tr>
-    <tr><td>Enumerated Values</td><td>- <em>yes</em>: Roads and other objects where the public has a legally-enshrined right for access on foot<br>- <em>no</em>: Access on foot or by pedestrians is prohibited.<br>- <em>designated</em>: A preferred or designated route for pedestrians.<br>- <em>permissive</em>: Access by pedestrians is permitted but permission may be withdrawn at any time.<br>- _use_sidepath_: Use compulsory parallel footpath instead.<br>- <em>private</em>: indicates that walking is not allowed for general public, but the owner may make exceptions at will.<br>- <em>destination</em>: Transit traffic forbidden for pedestrians, non-transit to a local destination allowed.</td></tr>
+    <tr><td>Enumerated Values</td><td>- <em>yes</em>: Roads and other objects where the public has a legally-enshrined right for access on foot<br>- <em>no</em>: Access on foot or by pedestrians is prohibited.<br>- <em>designated</em>: A preferred or designated route for pedestrians.<br>- <em>permissive</em>: Access by pedestrians is permitted but permission may be withdrawn at any time.<br>- <em>use_sidepath</em>: Use compulsory parallel footpath instead.<br>- <em>private</em>: indicates that walking is not allowed for general public, but the owner may make exceptions at will.<br>- <em>destination</em>: Transit traffic forbidden for pedestrians, non-transit to a local destination allowed.</td></tr>
     </table>
 
 <div id="leaf-cycle"></div>
@@ -1102,6 +1221,7 @@ OpenSidewalks Schema fields are typed key-value pairs. Keys are always strings a
 | 0.1 | 2023-08-11 | [GitHub](https://github.com/OpenSidewalks/OpenSidewalks-Schema/tree/32dad18) | - Minimal initial beta release of schema to unblock development of schema consuming applications |
 | 0.2 | 2024-01-30 | [GitHub](https://github.com/OpenSidewalks/OpenSidewalks-Schema/tree/0.2) | - Add required `_id` Field to [Edges](#edges)<br>- Update the documentation with regards to the [coordinate reference system](#coordinate-reference-system)<br>- Introduce the concept of [Core Entities](#1-core-entities) and [Adjacent Entities](#2-adjacent-entities) (formerly called "Extensions")<br>- Add [Zones](#zones) to [Core Entities](#1-core-entities)<br>- Add [Lines](#lines) and [Polygons](#polygons) to [Adjacent Entities](#2-adjacent-entities)<br>- Add [Schema Versions](#schema-versions) and [OpenSidewalks Dataset Metadata](#opensidewalks-dataset-metadata)<br>- Add [Pedestrian Zone](#pedestrian-zone) to [Zones](#zones_1)<br>- Add [Fence](#fence) to [Lines](#lines_1)<br>- Add [Building](#building) to [Polygons](#polygons_1)<br>- Add _additional fields_ to [Entity Attributes](#entity-attributes)<br>- Add [Motor Vehicle Roads](#motor-vehicle-roads) to [Edges](#edges_1) with justification<br>- Add [Climb](#climb) Field to [Steps](#steps) Edge in addition to the existing [Incline](#incline) Field<br>- Add [Opening Hours](#opening-hours) Field and include it to the existing [Building](#building-field) Fields<br>- Add [Generic Curb](#generic-curb) entity to [Nodes](#nodes)<br>- Add [Foot](#foot) Field to all [Edges](#edges) and [Zones](#zones)<br>- Change [Entity Type Inference](#entity-type-inference) to include the _geometry type_<br>- Fix lossiness of [Tactile Paving](#tactile-paving) Field<br>- Remove _crossing_ Field in favor of [crossing:markings](#crossing-markings) Field<br>- Add [Living Street](#living-street) to [Edges](#edges)<br>- Add [Unclassified Road](#unclassified-road) to [Motor Vehicle Roads](#motor-vehicle-roads)<br>- Add [Trunk Road](#trunk-road) to [Motor Vehicle Roads](#motor-vehicle-roads)<br>- Require that the `_id` Field for all entities has at least one character |
 | 0.3 | 2026-01-27 | [GitHub](https://github.com/OpenSidewalks/OpenSidewalks-Schema/tree/0.3) | - Add [Custom Nodes](#custom-node), [Custom Edges](#custom-edge), and [Custom Zones](#custom-zone)<br>- Add [Custom Points](#custom-point), [Custom Lines](#custom-line), and [Custom Polygons](#custom-polygon)<br>- Add [Tree](#tree) to [Points](#points)<br>- Add [Tree Row](#tree-row) to [Lines](#lines)<br>- Add [Wood](#wood) to [Polygons](#polygons)<br>- Add [Leaf Type](#leaf-type) Field<br>- Add [Leaf Cycle](#leaf-cycle) Field<br>- Update documentation to improve clarity with regards to [Adjacent Entities](#2-adjacent-entities) (formerly called "Extensions") |
+| 0.4 | 2026-12-21 | [GitHub](https://github.com/OpenSidewalks/OpenSidewalks-Schema/tree/0.4) | - Add [Roadside Fields](#roadside-fields) to roadway Edges for presence, width, surface, incline, cross slope, and separation<br>- Allow [Roadside Fields](#roadside-fields) on [Pedestrian Road](#pedestrian-road) and [Living Street](#living-street) Edges<br>- Add [Track](#track) to [Edges](#edges_1)<br>- Add [Cycleway](#cycleway) to [Edges](#edges_1)<br>- Add [Bicycle Parking](#bicycle-parking) to [Points](#points_1)<br>- Add [Street Cabinet](#street-cabinet) to [Points](#points_1)<br>- Add [Public Transport Platform](#public-transport-platform) to [Points](#points_1)<br>- Add [Public Transport Shelter](#public-transport-shelter) to [Points](#points_1)<br>- Add [Public Transport Shelter](#public-transport-shelter-polygon) to [Polygons](#polygons_1)<br>- Add [Cross Slope](#cross-slope) Field to all predefined [Edges](#edges_1)<br>- Add `chipseal` and `sand` to the [Surface](#surface) Field<br>- Add an [OpenStreetMap Taginfo project file](https://github.com/OpenSidewalks/OpenSidewalks-Schema/blob/0.4/taginfo.json)<br>- Update project license to [CC BY 4.0](https://github.com/OpenSidewalks/OpenSidewalks-Schema/blob/0.4/LICENSE) |
 
 ---
 
