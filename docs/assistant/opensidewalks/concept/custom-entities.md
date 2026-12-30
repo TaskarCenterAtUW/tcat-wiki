@@ -40,7 +40,7 @@ tags:
 
 ## Short Answer
 
-Custom Entities are user-defined schema types for features that do not fit predefined entity types. In OpenSidewalks 0.3, Custom Nodes, Edges, and Zones extend the traversable Core Entity models, while Custom Points, Lines, and Polygons extend the non-network Adjacent Entity models.
+Custom Entities are user-defined schema types for features that do not fit predefined entity types. In OpenSidewalks 0.3 and later, Custom Nodes, Edges, and Zones extend the traversable Core Entity models, while Custom Points, Lines, and Polygons extend the non-network Adjacent Entity models.
 
 ## Significance
 
@@ -63,6 +63,8 @@ Confirm that no predefined Core or Adjacent entity fits, then choose the custom 
 ## Example
 
 A General Transit Feed Specification (GTFS) bus stop can be represented as a Custom Point when the applicable schema version has no predefined entity for that feature. The feature can preserve `ext:stop_id` and `ext:stop_name` alongside its unique `_id` and WGS-84 coordinates. It remains non-routable unless separately represented by appropriate Core Entities.
+
+OpenSidewalks 0.4 adds predefined Points for a public transport platform (`public_transport=platform`) and a public transport shelter (`public_transport=shelter`). In a 0.4 dataset, use those types instead of a Custom Point when the source data describes a platform or shelter.
 
 ## Assistant Guidance
 

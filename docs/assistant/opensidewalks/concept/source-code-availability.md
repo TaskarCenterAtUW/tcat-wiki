@@ -17,7 +17,7 @@ topics:
 risk_level: low
 authority_level: explanatory
 publication_status: draft
-last_reviewed: 2026-11-15
+last_reviewed: 2026-12-30
 retrieval_priority: high
 assistant_behavior:
     allow_inference: false
@@ -42,11 +42,11 @@ Public tools and an openly accessible specification support work with OpenSidewa
 
 ## What This Means
 
-The OpenSidewalks Schema is publicly available on GitHub.
+The OpenSidewalks Schema is publicly available on GitHub. Version 0.4 is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0), which allows sharing adapted versions with attribution. Version 0.3 used the Attribution-NoDerivatives license (CC BY-ND 4.0).
 
 ## What This Does Not Mean
 
-The schema repository is a specification, not application source code; these links do not imply that every OpenSidewalks-related system or service is public.
+The schema repository is a specification, not application source code; these links do not imply that every OpenSidewalks-related system or service is public. The schema license does not set the license of datasets that follow the schema.
 
 ## How To Use This
 
@@ -54,7 +54,7 @@ Link to the [schema repository](https://github.com/OpenSidewalks/OpenSidewalks-S
 
 ## Example
 
-When asked for the OpenSidewalks schema, link its specification repositoryI.
+When asked for the OpenSidewalks schema, link its specification repository.
 
 ## Assistant Guidance
 

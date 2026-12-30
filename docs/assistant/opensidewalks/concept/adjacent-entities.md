@@ -19,7 +19,7 @@ topics:
 risk_level: medium
 authority_level: explanatory
 publication_status: draft
-last_reviewed: 2026-07-29
+last_reviewed: 2026-12-30
 retrieval_priority: high
 assistant_behavior:
     allow_inference: false
@@ -47,7 +47,7 @@ Adjacent Entities let a dataset preserve useful environmental context, such as n
 
 ## What This Means
 
-Adjacent Entities have three geometry models: Points, Lines, and Polygons. Examples include a bench or hydrant as an adjacent Point, a wall or fence as an adjacent Line, and a building as an adjacent Polygon. Their relationship to Core Entities is spatial rather than defined by network endpoint metadata.
+Adjacent Entities have three geometry models: Points, Lines, and Polygons. Examples include a bench or hydrant as an adjacent Point, a wall or fence as an adjacent Line, and a building as an adjacent Polygon. OpenSidewalks 0.4 adds bicycle parking, street cabinets, public transport platforms, and public transport shelters as Points, and public transport shelters as Polygons. Their relationship to Core Entities is spatial rather than defined by network endpoint metadata.
 
 Adjacent Entities are optional; they are not required to produce a valid OpenSidewalks dataset. Schema-defined Adjacent Entities use the fields and semantics of the applicable schema version, including a unique `_id` for each entity.
 

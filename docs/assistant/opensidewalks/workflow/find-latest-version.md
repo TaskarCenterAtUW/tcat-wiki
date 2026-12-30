@@ -45,7 +45,7 @@ Schema versions define the fields and interpretations that validation and downst
 
 ## What This Means
 
-The wiki includes pages labeled `OSW 0.3`, but labels can become outdated. Use the current schema repository and the `$schema` field in the dataset as the authoritative version references for a given workflow.
+As of December 2026, the latest release is OpenSidewalks (OSW) 0.4. The wiki includes pages labeled `OSW 0.4`, but labels can become outdated. Use the current schema repository and the `$schema` field in the dataset as the authoritative version references for a given workflow.
 
 ## What This Does Not Mean
 

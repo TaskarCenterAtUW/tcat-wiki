@@ -19,7 +19,7 @@ topics:
 risk_level: medium
 authority_level: provisional
 publication_status: draft
-last_reviewed: 2026-12-02
+last_reviewed: 2026-12-30
 retrieval_priority: high
 assistant_behavior:
     allow_inference: false
@@ -50,6 +50,13 @@ The graph model allows routing and analysis tools to construct network relations
 
 Core entities include Nodes, Edges, and Zones. Custom Nodes, Edges, and Zones extend those graph models; Custom Points, Lines, and Polygons extend the non-network Adjacent models. Edges reference endpoint Nodes with `_u_id` and `_v_id`; Zones reference Nodes with `_w_id`. Data is intended to be largely compatible with OpenStreetMap but may come from other sources. Tags' keys and values follow the maximum of 255 UTF-8 Unicode code points set by the OpenStreetMap Application Programming Interface (API).
 
+Version 0.4, released on December 21, 2026, adds to version 0.3:
+
+- Roadside fields on roadway Edges, which describe sidewalk presence, bike lanes, paved and unpaved shoulders, and sideslopes on each side of the road
+- A `cross_slope` field on all predefined Edges
+- The `chipseal` and `sand` surface values
+- New entity types: Cycleway, Track, Bicycle Parking, Street Cabinet, Public Transport Platform, and Public Transport Shelter
+
 ## What This Does Not Mean
 
 Schema compatibility does not guarantee complete coverage, current conditions, or identical interpretation by every tool. Always check the dataset's `$schema` and the target consumer.
@@ -70,3 +77,4 @@ Do not infer a field's meaning across schema versions. Distinguish OSM tag keys 
 
 - [What are the OpenSidewalks network entities?](network-entities.md)
 - [What topology rules apply?](network-topology.md)
+- [OpenSidewalks Schema: Schema Versions](../../../opensidewalks/schema/index.md#schema-versions)

@@ -4,7 +4,7 @@ tags:
     - Guide
     - External
     - Developer
-    - OSW 0.3
+    - OSW 0.4
 ---
 
 <!-- @format -->
@@ -80,6 +80,8 @@ We want to convert each sidewalk centerline into an OpenSidewalks footway that l
     },
     "properties": {
         "_id": "sidewalk_sdw_35269",
+        "_u_id": "node_1",
+        "_v_id": "node_2",
         "highway": "footway",
         "footway": "sidewalk",
         "width": 3.78,
@@ -114,6 +116,7 @@ Create a mapping between your dataset fields and OSW properties:
 | :----------------------- | :--------------------- | :-------------------------------------------------- |
 | `<geometry coordinates>` | `geometry.coordinates` | Must be EPSG:4326 (WGS84)                           |
 | `UNITID`                 | `_id`                  | Create unique OSW ID (e.g., "sidewalk\_" + unit_id) |
+| `<start and end points>` | `_u_id`, `_v_id`       | `_id` of the Node at each end of the line           |
 | `UNITID`                 | `ext:unit_id`          | Keep original ID for reference                      |
 | `UNITDESC`               | `ext:description`      | Preserve location description                       |
 | `SW_WIDTH`               | `width`                | Convert to meters if in different units             |
@@ -123,9 +126,12 @@ Create a mapping between your dataset fields and OSW properties:
 | `PRIMARYCROSSSLOPE`      | `ext:cross_slope`      | Cross slope percentage                              |
 | `LAST_VERIFY_DATE`       | `ext:last_verify_date` | Convert to ISO 8601 format                          |
 
+OSW 0.4 adds a standard [`cross_slope`](index.md#cross-slope) field for Edges. Facing from `_u_id` to `_v_id`, a 5.3% rise from left to right is `0.053`, and a 5.3% fall from left to right is `-0.053`. Seattle's data doesn't say which side is higher, so this example keeps the original percentage in `ext:cross_slope`.
+
 **Required OSW Core Entity Fields:**
 
 - `_id`: Unique identifier (string, letters/numbers/underscores)
+- `_u_id` and `_v_id`: The `_id` values of the Nodes where the Edge starts and ends. If an endpoint has no other Node type, add a [Bare Node](index.md#bare-node) at its exact coordinates
 - `geometry`: LineString coordinates in WGS84
 - `highway=footway` + `footway=sidewalk`: Sidewalk Core Entity tag
 
@@ -150,7 +156,7 @@ Build the complete OSW dataset:
 
 ```json
 {
-    "$schema": "https://sidewalks.washington.edu/opensidewalks/0.3/schema.json",
+    "$schema": "https://sidewalks.washington.edu/opensidewalks/0.4/schema.json",
     "type": "FeatureCollection",
     "dataSource": {
         "name": "Seattle Department of Transportation",
@@ -169,6 +175,8 @@ Build the complete OSW dataset:
             },
             "properties": {
                 "_id": "sidewalk_sdw_35269",
+                "_u_id": "node_1",
+                "_v_id": "node_2",
                 "highway": "footway",
                 "footway": "sidewalk",
                 "width": 3.78,
@@ -208,7 +216,7 @@ ogr2ogr -f GeoJSON output.geojson sidewalks_epsg4326.geojson -sql "SELECT UNITID
 
 1. **Coordinate System**: Verify all coordinates are in WGS84 decimal degrees
 2. **Unique IDs**: Ensure all `_id` values are unique across the dataset
-3. **Required Fields**: Every feature must have `_id`, `highway=footway`, and `footway=sidewalk`
+3. **Required Fields**: Every sidewalk Edge must have `_id`, `_u_id`, `_v_id`, `highway=footway`, and `footway=sidewalk`
 4. **Geometry Validity**: All LineStrings should have at least 2 coordinate pairs
 
 #### Common Issues and Fixes
@@ -224,7 +232,7 @@ ogr2ogr -f GeoJSON output.geojson sidewalks_epsg4326.geojson -sql "SELECT UNITID
 #### Validation Tools
 
 - **GeoJSON validation**: Use geojson.io or offline validators
-- **OSW schema validation**: Check against OpenSidewalks schema
+- **OSW schema validation**: Check against the OpenSidewalks Schema version declared in `$schema`. Refer to [Validation](index.md#validation) for the versions that each validator supports
 - **Visual inspection**: Load in QGIS or web mapping tools
 - **Attribute completeness**: Verify required and optional fields
 
@@ -257,11 +265,13 @@ Enhance OSW data with additional accessibility information:
 ```json
 "properties": {
   "_id": "sidewalk_001",
+  "_u_id": "node_1",
+  "_v_id": "node_2",
   "highway": "footway",
   "footway": "sidewalk",
-  "incline": "2%",
+  "incline": 0.02,
+  "cross_slope": 0.018,
   "ext:condition": "good",
-  "ext:cross_slope": 1.8,
   "ext:ada_compliance": "yes"
 }
 ```

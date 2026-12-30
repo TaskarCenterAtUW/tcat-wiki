@@ -19,7 +19,7 @@ topics:
 risk_level: medium
 authority_level: provisional
 publication_status: draft
-last_reviewed: 2026-07-14
+last_reviewed: 2026-12-30
 retrieval_priority: high
 assistant_behavior:
     allow_inference: false
@@ -48,9 +48,11 @@ Different people tolerate surfaces differently, especially with mobility devices
 
 More granular schema fields can support configurable routing preferences.
 
+OpenSidewalks 0.4 adds roadside fields to roadway Edges. For each side of a road, a dataset can record whether a paved shoulder, unpaved shoulder, bike lane, or sideslope is present, along with its surface, width, incline, cross slope, and separation. For example, `unpaved_shoulder:right=yes` and `unpaved_shoulder:right:surface=gravel` describe a gravel shoulder on the right side of the road.
+
 ## What This Does Not Mean
 
-A surface label does not guarantee current traction, firmness, or accessibility.
+A surface label does not guarantee current traction, firmness, or accessibility. A field in the schema does not mean that a dataset includes it or that a routing application uses it.
 
 ## How To Use This
 
@@ -67,3 +69,5 @@ Avoid treating preferences as universal accessibility judgments.
 ## Related Concepts
 
 - [How does AccessMap respond to mobility profiles?](../../accessmap/concept/profile-responsive-map.md)
+- [What is the OpenSidewalks data schema?](opensidewalks-schema.md)
+- [OpenSidewalks Schema: Roadside Fields](../../../opensidewalks/schema/index.md#roadside-fields)

@@ -6,6 +6,26 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/) and [Conventional Commits](https://www.conventionalcommits.org/).
 
+## v17.11.0 (2026-12-30)
+
+### Added
+
+- **Wiki**: Added the OpenSidewalks Schema 0.4 entities, roadside fields, `cross_slope` field, and surface values to the OpenSidewalks Schema page
+    - Details: _New entities are Cycleway, Track, Bicycle Parking, Street Cabinet, Public Transport Platform, and Public Transport Shelter_
+
+### Changed
+
+- **Wiki**: Documented which OpenSidewalks Schema versions the Python validator and the TDEI Portal's OSW - Validate job support
+- **Wiki**: Updated the Core Edges in OSW and Custom Points in OSW guides to OpenSidewalks Schema 0.4
+- **Wiki**: Updated knowledge base articles on OpenSidewalks entities, versions, validation, and licensing for OpenSidewalks Schema 0.4
+
+### Fixed
+
+- **Wiki**: Added the required `_u_id` and `_v_id` fields to the Core Edges in OSW guide's examples
+- **Wiki**: Corrected the heading hierarchy on the OpenSidewalks Schema page, so that Custom Entities and Fields are no longer listed under Adjacent Entities
+- **Wiki**: Corrected the `incline` example in the Core Edges in OSW guide from a percentage string to a number
+- **Wiki**: Removed `opening_hours` from the Wood entity's optional fields, because the schema doesn't allow it
+
 ## v17.10.0 (2026-12-28)
 
 ### Added
