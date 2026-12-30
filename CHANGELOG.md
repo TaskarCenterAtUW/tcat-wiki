@@ -22,6 +22,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ### Fixed
 
 - **Wiki**: Added the required `_u_id` and `_v_id` fields to the Core Edges in OSW guide's examples
+- **Wiki**: Corrected the heading hierarchy on the OpenSidewalks Schema page, so that Custom Entities and Fields are no longer listed under Adjacent Entities
 - **Wiki**: Corrected the `incline` example in the Core Edges in OSW guide from a percentage string to a number
 - **Wiki**: Removed `opening_hours` from the Wood entity's optional fields, because the schema doesn't allow it
 

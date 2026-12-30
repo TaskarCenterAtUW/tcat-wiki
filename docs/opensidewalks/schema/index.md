@@ -65,7 +65,7 @@ The OpenSidewalks Schema defines network and non-network data using a set of vec
 
 #### Entity Categories
 
-There are currently two major categories of OpenSidewalks Schema entities: Core Entities and Adjacent Entities.
+There are currently three major categories of OpenSidewalks Schema entities: Core Entities, Adjacent Entities, and Custom Entities.
 
 ##### 1. Core Entities
 
@@ -576,11 +576,9 @@ Zones are features that are geometrically defined by a Polygon (a closed ring of
     <tr><td>Optional Fields</td><td><a href="#surface">surface</a><br><a href="#description">description</a><br><a href="#name">name</a><br><a href="#foot">foot</a></td></tr>
     </table>
 
----
+#### List of Adjacent Entities
 
-### List of Adjacent Entities
-
-#### Points
+##### Points
 
 Points are features that are geometrically defined by a single latitude-longitude pair: a point on the planet. They are explicitly **not** elements of the pedestrian network definition (i.e. the graph structure described by Nodes and Edges), but they are still highly relevant to the physical pedestrian network. All Points must have a unique `_id` field.
 
@@ -728,7 +726,7 @@ Points are features that are geometrically defined by a single latitude-longitud
     <tr><td>Optional Fields</td><td><em>None</em></td></tr>
     </table>
 
-#### Lines
+##### Lines
 
 Lines are features that are geometrically defined by a series of coordinates forming a LineString. They are explicitly **not** elements of the pedestrian network definition (i.e. the graph structure described by Nodes, Edges and Zones), but they are still highly relevant to the physical pedestrian network. All Lines must have a unique `_id` field.
 
@@ -756,7 +754,7 @@ Lines are features that are geometrically defined by a series of coordinates for
     <tr><td>Optional Fields</td><td><a href="#leaf-cycle">leaf_cycle</a><br><a href="#leaf-type">leaf_type</a><br><a href="#length">length</a></td></tr>
     </table>
 
-#### Polygons
+##### Polygons
 
 Polygons describe 2-dimensional areas which are adjacent to pedestrian paths. They are explicitly **not** elements of the pedestrian network definition (i.e. the graph structure described by Nodes, Edges and Zones), but they are still highly relevant to the physical pedestrian network. All Polygons must have a unique `_id` field.
 
@@ -908,7 +906,7 @@ Roadside `surface`, `width`, `incline`, and `cross_slope` attributes accept the 
 | `cross_slope` | [cross_slope](#cross-slope) values or `unknown`, but measured from the feature's inner edge toward its outer edge. Positive values rise away from the roadway centerline; a 2% outward fall is `-0.02` on either side. |
 | `separation` | Primary separation along the feature's inner edge (closest to the roadway centerline): `yes`, `bollard`, `fence`, `flex_post`, `guard_rail`, `jersey_barrier`, `kerb`, `painted_line`, `parking_lane`, `upright_reflector`, `none`, or `unknown`. Use `none` only when absence is confirmed. |
 
-#### List of fields
+##### List of fields
 
 <div id="description"></div>
 
