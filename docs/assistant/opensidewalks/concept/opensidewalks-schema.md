@@ -19,7 +19,7 @@ topics:
 risk_level: medium
 authority_level: provisional
 publication_status: draft
-last_reviewed: 2026-12-02
+last_reviewed: 2026-12-30
 retrieval_priority: high
 assistant_behavior:
     allow_inference: false
