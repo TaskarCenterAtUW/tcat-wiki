@@ -576,9 +576,9 @@ Zones are features that are geometrically defined by a Polygon (a closed ring of
     <tr><td>Optional Fields</td><td><a href="#surface">surface</a><br><a href="#description">description</a><br><a href="#name">name</a><br><a href="#foot">foot</a></td></tr>
     </table>
 
-#### List of Adjacent Entities
+### List of Adjacent Entities
 
-##### Points
+#### Points
 
 Points are features that are geometrically defined by a single latitude-longitude pair: a point on the planet. They are explicitly **not** elements of the pedestrian network definition (i.e. the graph structure described by Nodes and Edges), but they are still highly relevant to the physical pedestrian network. All Points must have a unique `_id` field.
 
@@ -726,7 +726,7 @@ Points are features that are geometrically defined by a single latitude-longitud
     <tr><td>Optional Fields</td><td><em>None</em></td></tr>
     </table>
 
-##### Lines
+#### Lines
 
 Lines are features that are geometrically defined by a series of coordinates forming a LineString. They are explicitly **not** elements of the pedestrian network definition (i.e. the graph structure described by Nodes, Edges and Zones), but they are still highly relevant to the physical pedestrian network. All Lines must have a unique `_id` field.
 
@@ -754,7 +754,7 @@ Lines are features that are geometrically defined by a series of coordinates for
     <tr><td>Optional Fields</td><td><a href="#leaf-cycle">leaf_cycle</a><br><a href="#leaf-type">leaf_type</a><br><a href="#length">length</a></td></tr>
     </table>
 
-##### Polygons
+#### Polygons
 
 Polygons describe 2-dimensional areas which are adjacent to pedestrian paths. They are explicitly **not** elements of the pedestrian network definition (i.e. the graph structure described by Nodes, Edges and Zones), but they are still highly relevant to the physical pedestrian network. All Polygons must have a unique `_id` field.
 
