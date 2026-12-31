@@ -6,6 +6,13 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/) and [Conventional Commits](https://www.conventionalcommits.org/).
 
+## v17.11.1 (2026-12-30)
+
+### Added
+
+- **Wiki**: Added 13 abbreviations to the abbreviations list and glossary
+    - Details: _ACS, CTAA, CZ, ERS, FIPS, HUD, mIoU, OEO, PRRS, RIMS, RMSE, SOGR, and UMTA_
+
 ## v17.11.0 (2026-12-30)
 
 ### Added

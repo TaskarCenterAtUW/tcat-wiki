@@ -48,7 +48,7 @@ topics:
 risk_level: low
 authority_level: official
 publication_status: published
-last_reviewed: 2026-12-24
+last_reviewed: 2026-12-30
 retrieval_priority: high
 assistant_behavior:
     allow_inference: false
@@ -65,7 +65,7 @@ tags:
 
 ## Short Answer
 
-This page lists all 434 abbreviations, acronyms, and initialisms used across TCAT Wiki documentation and TCAT platforms and tools.
+This page lists all 447 abbreviations, acronyms, and initialisms used across TCAT Wiki documentation and TCAT platforms and tools.
 
 ## Significance
 
@@ -89,6 +89,7 @@ The table below maps each abbreviated form to its full expansion. Entries are so
 | ABA | Architectural Barriers Act |
 | ACL | Association for Computational Linguistics |
 | ACM | Association for Computing Machinery |
+| ACS | American Community Survey |
 | ADA | Americans with Disabilities Act |
 | ADS | Aging and Disability Services |
 | AFDC | Aid to Families with Dependent Children |
@@ -155,10 +156,12 @@ The table below maps each abbreviated form to its full expansion. Entries are so
 | CSS | Cascading Style Sheets |
 | CSUN | California State University, Northridge |
 | CSV | Comma-Separated Values |
+| CTAA | Community Transportation Association of America |
 | CTANW | Community Transportation Association of the Northwest |
 | CUGOS | Cascadia Users of Geospatial Open Source |
 | CVPR | Conference on Computer Vision and Pattern Recognition |
 | CWCoG | Cowlitz-Wahkiakum Council of Governments |
+| CZ | Commuting Zone |
 | DARTS | Delta Area Rural Transportation System |
 | DB | Design-Build / Database |
 | dBA | Decibels Adjusted |
@@ -181,6 +184,7 @@ The table below maps each abbreviated form to its full expansion. Entries are so
 | EPA | Environmental Protection Agency |
 | EPSG | European Petroleum Survey Group |
 | EPV | Events Per Variable |
+| ERS | Economic Research Service |
 | ETL | Extract, Transform, Load |
 | ETRS89 | European Terrestrial Reference System 1989 |
 | EVLOS | Extended Visual Line of Sight |
@@ -193,6 +197,7 @@ The table below maps each abbreviated form to its full expansion. Entries are so
 | FGTS | Freight & Goods Transportation System |
 | FHWA | Federal Highway Administration |
 | FIFA | Fédération Internationale de Football Association |
+| FIPS | Federal Information Processing Standard |
 | FNS | Food and Nutrition Service |
 | FQHC | Federally Qualified Health Center |
 | FRA | Federal Railroad Administration |
@@ -230,6 +235,7 @@ The table below maps each abbreviated form to its full expansion. Entries are so
 | HOV | High Occupancy Vehicle |
 | HTH | Health Through Housing |
 | HTML | Hypertext Markup Language |
+| HUD | U.S. Department of Housing and Urban Development |
 | HuskyADAPT | Accessible Design And Play Technology |
 | HxGN | Hexagon (aerial imagery provider) |
 | ICCV | International Conference on Computer Vision |
@@ -282,6 +288,7 @@ The table below maps each abbreviated form to its full expansion. Entries are so
 | MEF | Maximum Extent Feasible |
 | MGRS | Military Grid Reference System |
 | MIC | Manufacturing Industrial Center / Mobility Innovation Center |
+| mIoU | Mean Intersection over Union |
 | MIRE | Model Inventory of Roadway Elements |
 | ML | Machine Learning |
 | MLLM | Multimodal Large Language Model |
@@ -329,6 +336,7 @@ The table below maps each abbreviated form to its full expansion. Entries are so
 | OD | Origin-Destination |
 | ODOT | Oregon Department of Transportation |
 | OECR | Office of Equity and Civil Rights |
+| OEO | Office of Economic Opportunity |
 | OGC | Open Geospatial Consortium |
 | OMB | Office of Management and Budget |
 | OMF | Open Mobility Foundation |
@@ -358,6 +366,7 @@ The table below maps each abbreviated form to its full expansion. Entries are so
 | PPNA | Personalized Pedestrian Network Analysis |
 | PROST | Parks, Recreation, Open Space, and Trails |
 | PROWAG | Public Right-of-Way Accessibility Guidelines |
+| PRRS | Pattern Recognition in Remote Sensing |
 | PS&E | Plans, Specifications, and Estimates |
 | PSAC | Pedestrian Safety Advisory Council |
 | PSRC | Puget Sound Regional Council |
@@ -373,7 +382,9 @@ The table below maps each abbreviated form to its full expansion. Entries are so
 | RCW | Revised Code of Washington |
 | RFC | Request for Comments |
 | RGC | Regional Growth Center |
+| RIMS | Regional Input-Output Modeling System |
 | RL | Reinforcement Learning |
+| RMSE | Root Mean Square Error |
 | ROW | Right of Way |
 | RRFB | Rectangular Rapid Flashing Beacon |
 | RSO | Registered Student Organization |
@@ -403,6 +414,7 @@ The table below maps each abbreviated form to its full expansion. Entries are so
 | SME | Subject Matter Expert |
 | SNAP | Supplemental Nutrition Assistance Program |
 | SNG | Seattle Neighborhood Greenways |
+| SOGR | State of Good Repair |
 | SOP | Standard Operating Procedure |
 | SOTA | State of the Art |
 | SOV | Single Occupancy Vehicle |
@@ -457,6 +469,7 @@ The table below maps each abbreviated form to its full expansion. Entries are so
 | UAA | University of Alaska Anchorage |
 | UGA | Urban Growth Area |
 | UI | User Interface / Unincorporated |
+| UMTA | Urban Mass Transportation Administration |
 | UN | United Nations |
 | UNDESA | United Nations Department of Economic and Social Affairs |
 | US | United States |
