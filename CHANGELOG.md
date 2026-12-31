@@ -8,10 +8,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## v17.11.1 (2026-12-30)
 
-### Added
+### Changes
 
-- **Wiki**: Added 13 abbreviations to the abbreviations list and glossary
-    - Details: _ACS, CTAA, CZ, ERS, FIPS, HUD, mIoU, OEO, PRRS, RIMS, RMSE, SOGR, and UMTA_
+- **Wiki**: Expanded abbreviations list
 
 ## v17.11.0 (2026-12-30)
 
