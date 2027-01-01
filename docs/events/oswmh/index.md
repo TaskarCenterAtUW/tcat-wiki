@@ -1,12 +1,12 @@
 ---
-title: OpenSidewalks Mappy Hours
+title: TCAT Office Hours
 ---
 
 <!-- @format -->
 
-## OpenSidewalks Mappy Hours / TCAT Office Hours
+## TCAT Office Hours
 
-The Taskar Center for Accessible Technology is happy to share our "OSW Mappy Hours / TCAT Office Hours" weekly meetings!
+The Taskar Center for Accessible Technology is happy to share our "TCAT Office Hours" weekly meetings!
 
 These meetings held regularly via Zoom with members of TCAT are open to all for questions and support related to mapping, OpenSidewalks, OpenStreetMap, AccessMap, AVIV ScoutRoute, Walksheds, Specialized Community-Led Impact Opportunities (SCLIO), and more!
 
@@ -14,7 +14,7 @@ These meetings held regularly via Zoom with members of TCAT are open to all for 
 
 ### Meeting Information & Links
 
-- **Calendar Event:** [&#91;Virtual&#93; OSW Mappy Hours / TCAT Office Hours](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MDR2cGs2YzJmazl2Nm1pcWJhM3ZhOGN0Z3FfMjAyNTExMTFUMTYwMDAwWiBjX2F0M29tcXVnNGxzM2pvdXBsY3Q5OHFvM2djQGc&tmsrc=c_at3omqug4ls3jouplct98qo3gc%40group.calendar.google.com&scp=ALL)
+- **Calendar Event:** [&#91;Virtual&#93; TCAT Office Hours](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MDR2cGs2YzJmazl2Nm1pcWJhM3ZhOGN0Z3FfMjAyNTExMTFUMTYwMDAwWiBjX2F0M29tcXVnNGxzM2pvdXBsY3Q5OHFvM2djQGc&tmsrc=c_at3omqug4ls3jouplct98qo3gc%40group.calendar.google.com&scp=ALL)
 - **Schedule:** Weekly, on Tuesdays, from 8:00 AM - 10:00 AM (PT)
 - **Meeting Location:** Zoom ([link to room](https://washington.zoom.us/j/98269654220))
 - **Meeting Notes:** [TCAT Office Hours Meeting Notes (requires a UW account)](https://docs.google.com/document/d/1SwfAW0a42_DFDgko22O-707dAoCvP3KafV47ixC5gLM/edit?tab=t.2nldj8jv044e)
@@ -27,7 +27,7 @@ These meetings held regularly via Zoom with members of TCAT are open to all for 
 
 #### Regular TCAT Attendees
 
-_\[In-call]_ **Primary Support:** Amy B. ([amykateb@uw.edu](mailto:amykateb@uw.edu)), Ryan L. ([ryanliu8@uw.edu](mailto:ryanliu8@uw.edu))
+_\[In-call]_ **Primary Support:** Amy B. ([amykateb@uw.edu](mailto:amykateb@uw.edu))
 
 _\[On-call]_ **AccessMap & Walksheds Support:** Anat C. ([caspian@cs.washington.edu](mailto:caspian@cs.washington.edu)), Sam Y. ([wisam@uw.edu](mailto:wisam@uw.edu))
 

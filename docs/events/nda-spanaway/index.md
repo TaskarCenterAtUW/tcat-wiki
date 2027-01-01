@@ -34,3 +34,11 @@ asr_api_key_env_var: "TDEI_API_KEY"
 ## NDA Spanaway Walk/Roll
 
 The **Spanaway Walk/Roll Event** was an in-person pedestrian accessibility audit led by the [Nondrivers Alliance](https://nondrivers.org/) (NDA) in coordination with the Taskar Center for Accessible Technology (TCAT).
+
+### Contribution Report
+
+The [Mapping Momentum](../../workspaces/mapping-momentum/index.md) report below summarizes the mapping done during this event. Contributors are shown as numbered participants instead of by name. To learn how to use the report, see [Event Reports](../../workspaces/mapping-momentum/user-manual/event-reports.md).
+
+[**Open the NDA Spanaway Walk/Roll contribution report as a full page**](https://taskarcenteratuw.github.io/mapping-momentum/events/2026-01-29-nda-spanaway/)
+
+<iframe class="mapping-momentum-report" src="https://taskarcenteratuw.github.io/mapping-momentum/events/2026-01-29-nda-spanaway/" title="NDA Spanaway Walk/Roll contribution report" loading="lazy"></iframe>

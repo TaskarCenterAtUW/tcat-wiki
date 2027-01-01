@@ -219,6 +219,22 @@ abbr[title],
     }
 }
 
+/* Embedded Mapping Momentum reports. The report scrolls inside the frame, which stays
+   shorter than the screen so that the page can still be scrolled past it on phones.
+   color-scheme passes the wiki's light or dark mode to the report's Auto theme. */
+.md-typeset iframe.mapping-momentum-report {
+    display: block;
+    width: 100%;
+    height: min(75vh, 45rem);
+    margin: 1em 0;
+    border: 1px solid var(--md-default-fg-color--light);
+    border-radius: 0.3rem;
+    color-scheme: light;
+}
+[data-md-color-scheme="slate"] .md-typeset iframe.mapping-momentum-report {
+    color-scheme: dark;
+}
+
 /* Horizontal rules always clear floating images; remove vertical padding */
 .md-typeset hr {
     clear: both;

@@ -34,3 +34,11 @@ asr_api_key_env_var: "TDEI_API_KEY"
 ## NDA Everett Walk/Roll
 
 The **Everett Walk/Roll Event** was an in-person pedestrian accessibility audit led by the [Nondrivers Alliance](https://nondrivers.org/) (NDA) in coordination with the Taskar Center for Accessible Technology (TCAT).
+
+### Contribution Report
+
+The [Mapping Momentum](../../workspaces/mapping-momentum/index.md) report below summarizes the mapping done during this event. Contributors are shown as numbered participants instead of by name. To learn how to use the report, see [Event Reports](../../workspaces/mapping-momentum/user-manual/event-reports.md).
+
+[**Open the NDA Everett Walk/Roll contribution report as a full page**](https://taskarcenteratuw.github.io/mapping-momentum/events/2026-03-26-nda-everett/)
+
+<iframe class="mapping-momentum-report" src="https://taskarcenteratuw.github.io/mapping-momentum/events/2026-03-26-nda-everett/" title="NDA Everett Walk/Roll contribution report" loading="lazy"></iframe>

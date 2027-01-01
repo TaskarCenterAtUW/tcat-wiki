@@ -6,6 +6,17 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/) and [Conventional Commits](https://www.conventionalcommits.org/).
 
+## v17.12.0 (2026-12-31)
+
+### Added
+
+- **Wiki**: Embedded the published Mapping Momentum contribution reports on event pages, and the report library on the events index
+- **Wiki**: Added event pages for 15 events with published Mapping Momentum reports
+
+### Changed
+
+- **Wiki**: Renamed OpenSidewalks Mappy Hours to TCAT Office Hours on the events pages
+
 ## v17.11.2 (2026-12-31)
 
 ### Changes

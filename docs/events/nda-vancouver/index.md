@@ -82,6 +82,14 @@ Review the current sidewalk and pedestrian data for the route area using the OSC
 
 [**OSConnect Data Viewer - Vancouver, WA**](https://osconnect-viewer.tdei.us/#map=15/45.64/-122.65)
 
+### Contribution Report
+
+The [Mapping Momentum](../../workspaces/mapping-momentum/index.md) report below summarizes the mapping done during this event. Contributors are shown as numbered participants instead of by name. To learn how to use the report, see [Event Reports](../../workspaces/mapping-momentum/user-manual/event-reports.md).
+
+[**Open the NDA Vancouver Walk/Roll contribution report as a full page**](https://taskarcenteratuw.github.io/mapping-momentum/events/2026-01-20-nda-vancouver/)
+
+<iframe class="mapping-momentum-report" src="https://taskarcenteratuw.github.io/mapping-momentum/events/2026-01-20-nda-vancouver/" title="NDA Vancouver Walk/Roll contribution report" loading="lazy"></iframe>
+
 ### Learn More
 
 To learn more about the projects and initiatives behind this event:
