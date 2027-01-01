@@ -58,6 +58,7 @@
 *[CCR]: Community Comparison Ratio
 *[CDP]: Census-Designated Place
 *[CDTC]: Chelan-Douglas Transportation Council
+*[CEL]: Common Expression Language
 *[CHIIR]: Conference on Human Information Interaction and Retrieval
 *[CIEP]: Coalition on Inclusive Emergency Planning
 *[CMF]: Crash Modification Factor
@@ -87,12 +88,14 @@
 *[DB]: Design-Build / Database
 *[dBA]: Decibels Adjusted
 *[DBB]: Design-Bid-Build
+*[DBE]: Disadvantaged Business Enterprise
 *[DE-9IM]: Dimensionally Extended Nine-Intersection Model
 *[DEM]: Digital Elevation Model
 *[DESA]: Department of Economic and Social Affairs
 *[DFS]: Depth-First Search
 *[DITA]: Darwin Information Typing Architecture
 *[DOT]: Department of Transportation
+*[DRT]: Demand-Responsive Transit
 *[DS]: Data Science
 *[DSB]: Department of Services for the Blind
 *[DSM]: Digital Surface Model
@@ -106,6 +109,7 @@
 *[EPSG]: European Petroleum Survey Group
 *[EPV]: Events Per Variable
 *[ERS]: Economic Research Service
+*[ESB]: Emerging Small Business
 *[ETL]: Extract, Transform, Load
 *[ETRS89]: European Terrestrial Reference System 1989
 *[EVLOS]: Extended Visual Line of Sight
@@ -126,6 +130,7 @@
 *[G3ict]: Global Initiative for Inclusive Information and Communication Technologies
 *[GAAD]: Global Accessibility Awareness Day
 *[GATIS]: General Active Transportation Infrastructure Specification
+*[GBFS]: General Bikeshare Feed Specification
 *[GDP]: Gross Domestic Product
 *[GeoAI]: Geospatial Artificial Intelligence
 *[GERS]: Global Entity Reference System
@@ -141,6 +146,7 @@
 *[GS]: Gaussian Solutions
 *[GTFS-Flex]: General Transit Feed Specification, Flex Extension
 *[GTFS-Pathways]: General Transit Feed Specification, Pathways Extension
+*[GTFS-RT]: General Transit Feed Specification, Realtime Extension
 *[GTFS]: General Transit Feed Specification
 *[GWF]: Geospatial World Forum
 *[GXAPS]: Grade Crossing Accident Prediction System
@@ -198,10 +204,12 @@
 *[LoRA]: Low-Rank Adaptation
 *[LoS]: Line of Sight
 *[LRS]: Linear Referencing System
+*[LRT]: Light Rail Transit
 *[LRTP]: Long-Range Transportation Plan
 *[LTS]: Level of Traffic Stress
 *[LVLM]: Large Vision Language Model
 *[MAIS]: Maximum Abbreviated Injury Scale
+*[MBE]: Minority Business Enterprise
 *[MBTA]: Massachusetts Bay Transportation Authority
 *[MCP]: Model Context Protocol
 *[MDIP]: Mobility Data Interoperability Principles
@@ -250,6 +258,7 @@
 *[NPV]: Net Present Value
 *[NSF]: National Science Foundation
 *[NSR]: Normalized Sidewalk Reach
+*[NTD]: National Transit Database
 *[NYPL]: New York Public Library
 *[O&M]: Operating and Maintenance
 *[OakDOT]: City of Oakland Department of Transportation
@@ -291,6 +300,7 @@
 *[PS&E]: Plans, Specifications, and Estimates
 *[PSAC]: Pedestrian Safety Advisory Council
 *[PSRC]: Puget Sound Regional Council
+*[PTBA]: Public Transportation Benefit Area
 *[PUMA]: Public Use Microdata Area
 *[PUMS]: Public Use Microdata Sample
 *[PWG]: Pedestrian Working Group
@@ -368,6 +378,7 @@
 *[TCRP]: Transit Cooperative Research Program
 *[TDEI]: Transportation Data Exchange Initiative
 *[TDM]: Transportation Demand Management
+*[TDS]: Transactional Data Specification
 *[TEA-21]: Transportation Equity Act for the 21st Century
 *[TFTF]: Transportation Funding Task Force
 *[TIB]: Transportation Improvement Board
@@ -425,6 +436,7 @@
 *[WAI-ARIA]: Web Accessibility Initiative - Accessible Rich Internet Applications
 *[WAI]: Web Accessibility Initiative
 *[WASILC]: Washington Statewide Independent Living Council
+*[WBE]: Women-Owned Business Enterprise
 *[WCAG]: Web Content Accessibility Guidelines
 *[WCoG]: Whatcom Council of Governments
 *[WFS]: Web Feature Service
