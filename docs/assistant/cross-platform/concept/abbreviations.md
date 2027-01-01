@@ -48,7 +48,7 @@ topics:
 risk_level: low
 authority_level: official
 publication_status: published
-last_reviewed: 2026-12-30
+last_reviewed: 2026-12-31
 retrieval_priority: high
 assistant_behavior:
     allow_inference: false
@@ -65,7 +65,7 @@ tags:
 
 ## Short Answer
 
-This page lists all 447 abbreviations, acronyms, and initialisms used across TCAT Wiki documentation and TCAT platforms and tools.
+This page lists all 459 abbreviations, acronyms, and initialisms used across TCAT Wiki documentation and TCAT platforms and tools.
 
 ## Significance
 
@@ -137,6 +137,7 @@ The table below maps each abbreviated form to its full expansion. Entries are so
 | CCR | Community Comparison Ratio |
 | CDP | Census-Designated Place |
 | CDTC | Chelan-Douglas Transportation Council |
+| CEL | Common Expression Language |
 | CHIIR | Conference on Human Information Interaction and Retrieval |
 | CIEP | Coalition on Inclusive Emergency Planning |
 | CMF | Crash Modification Factor |
@@ -166,12 +167,14 @@ The table below maps each abbreviated form to its full expansion. Entries are so
 | DB | Design-Build / Database |
 | dBA | Decibels Adjusted |
 | DBB | Design-Bid-Build |
+| DBE | Disadvantaged Business Enterprise |
 | DE-9IM | Dimensionally Extended Nine-Intersection Model |
 | DEM | Digital Elevation Model |
 | DESA | Department of Economic and Social Affairs |
 | DFS | Depth-First Search |
 | DITA | Darwin Information Typing Architecture |
 | DOT | Department of Transportation |
+| DRT | Demand-Responsive Transit |
 | DS | Data Science |
 | DSB | Department of Services for the Blind |
 | DSM | Digital Surface Model |
@@ -185,6 +188,7 @@ The table below maps each abbreviated form to its full expansion. Entries are so
 | EPSG | European Petroleum Survey Group |
 | EPV | Events Per Variable |
 | ERS | Economic Research Service |
+| ESB | Emerging Small Business |
 | ETL | Extract, Transform, Load |
 | ETRS89 | European Terrestrial Reference System 1989 |
 | EVLOS | Extended Visual Line of Sight |
@@ -205,6 +209,7 @@ The table below maps each abbreviated form to its full expansion. Entries are so
 | G3ict | Global Initiative for Inclusive Information and Communication Technologies |
 | GAAD | Global Accessibility Awareness Day |
 | GATIS | General Active Transportation Infrastructure Specification |
+| GBFS | General Bikeshare Feed Specification |
 | GDP | Gross Domestic Product |
 | GeoAI | Geospatial Artificial Intelligence |
 | GERS | Global Entity Reference System |
@@ -221,6 +226,7 @@ The table below maps each abbreviated form to its full expansion. Entries are so
 | GTFS | General Transit Feed Specification |
 | GTFS-Flex | General Transit Feed Specification, Flex Extension |
 | GTFS-Pathways | General Transit Feed Specification, Pathways Extension |
+| GTFS-RT | General Transit Feed Specification, Realtime Extension |
 | GWF | Geospatial World Forum |
 | GXAPS | Grade Crossing Accident Prediction System |
 | HAWK | High-Intensity Activated Crosswalk Beacon |
@@ -277,10 +283,12 @@ The table below maps each abbreviated form to its full expansion. Entries are so
 | LoRA | Low-Rank Adaptation |
 | LoS | Line of Sight |
 | LRS | Linear Referencing System |
+| LRT | Light Rail Transit |
 | LRTP | Long-Range Transportation Plan |
 | LTS | Level of Traffic Stress |
 | LVLM | Large Vision Language Model |
 | MAIS | Maximum Abbreviated Injury Scale |
+| MBE | Minority Business Enterprise |
 | MBTA | Massachusetts Bay Transportation Authority |
 | MCP | Model Context Protocol |
 | MDIP | Mobility Data Interoperability Principles |
@@ -329,6 +337,7 @@ The table below maps each abbreviated form to its full expansion. Entries are so
 | NPV | Net Present Value |
 | NSF | National Science Foundation |
 | NSR | Normalized Sidewalk Reach |
+| NTD | National Transit Database |
 | NYPL | New York Public Library |
 | O&M | Operating and Maintenance |
 | OakDOT | City of Oakland Department of Transportation |
@@ -370,6 +379,7 @@ The table below maps each abbreviated form to its full expansion. Entries are so
 | PS&E | Plans, Specifications, and Estimates |
 | PSAC | Pedestrian Safety Advisory Council |
 | PSRC | Puget Sound Regional Council |
+| PTBA | Public Transportation Benefit Area |
 | PUMA | Public Use Microdata Area |
 | PUMS | Public Use Microdata Sample |
 | PWG | Pedestrian Working Group |
@@ -447,6 +457,7 @@ The table below maps each abbreviated form to its full expansion. Entries are so
 | TCRP | Transit Cooperative Research Program |
 | TDEI | Transportation Data Exchange Initiative |
 | TDM | Transportation Demand Management |
+| TDS | Transactional Data Specification |
 | TEA-21 | Transportation Equity Act for the 21st Century |
 | TFTF | Transportation Funding Task Force |
 | TIB | Transportation Improvement Board |
@@ -504,6 +515,7 @@ The table below maps each abbreviated form to its full expansion. Entries are so
 | WAI | Web Accessibility Initiative |
 | WAI-ARIA | Web Accessibility Initiative - Accessible Rich Internet Applications |
 | WASILC | Washington Statewide Independent Living Council |
+| WBE | Women-Owned Business Enterprise |
 | WCAG | Web Content Accessibility Guidelines |
 | WCoG | Whatcom Council of Governments |
 | WFS | Web Feature Service |
