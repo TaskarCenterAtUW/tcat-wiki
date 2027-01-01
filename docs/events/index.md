@@ -36,6 +36,16 @@ _No upcoming events are listed yet._
 
 ---
 
+### Mapping Momentum Report Library
+
+The [Mapping Momentum](../workspaces/mapping-momentum/index.md) report library below has a map of mapping events and a list of every published report. Contributors are shown as numbered participants instead of by name. To learn how to find and open reports, see [Report Library](../workspaces/mapping-momentum/user-manual/report-library.md).
+
+[**Open the Mapping Momentum report library as a full page**](https://taskarcenteratuw.github.io/mapping-momentum/)
+
+<iframe class="mapping-momentum-report" src="https://taskarcenteratuw.github.io/mapping-momentum/" title="Mapping Momentum report library" loading="lazy"></iframe>
+
+---
+
 ### Past Events
 
 #### State of the Map US 2026
