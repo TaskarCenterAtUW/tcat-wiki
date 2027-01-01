@@ -14,9 +14,9 @@ The main TCAT events calendar can be found at [https://tcat.cs.washington.edu/ev
 
 ### Recurring Events
 
-#### OpenSidewalks Mappy Hours
+#### TCAT Office Hours
 
-**Name:** OpenSidewalks Mappy Hours / TCAT Office Hours
+**Name:** TCAT Office Hours
 
 **Organizers:** [TCAT](https://tcat.cs.washington.edu/)
 
@@ -26,7 +26,7 @@ The main TCAT events calendar can be found at [https://tcat.cs.washington.edu/ev
 
 **Related Content:**
 
-Visit the [OpenSidewalks Mappy Hours](oswmh/index.md) page for more information, points of contact, and FAQ!
+Visit the [TCAT Office Hours](oswmh/index.md) page for more information, points of contact, and FAQ!
 
 ---
 

@@ -81,7 +81,7 @@ const titleMapSource = {
     "mr marymoor village": "Move Redmond: Marymoor Village Walk & Talk",
     "olympia connected": "Olympia, Connected",
     nda: "NDA",
-    oswmh: "OpenSidewalks Mappy Hours",
+    oswmh: "TCAT Office Hours",
     "otp snohomish wa": "OTP Snohomish, WA",
     otp26: "OpenThePaths 2026",
     "sdf 2025": "Seattle Design Festival 2025",
