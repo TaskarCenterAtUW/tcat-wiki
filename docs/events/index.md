@@ -48,6 +48,78 @@ The [Mapping Momentum](../workspaces/mapping-momentum/index.md) report library b
 
 ### Past Events
 
+#### SRTS: Cleveland
+
+**Name:** SRTS: Cleveland
+
+**Time:** November 15th, 2026
+
+**Related Content:**
+
+Visit the [SRTS: Cleveland](srts-cleveland/index.md) page to view the event's contribution report!
+
+---
+
+#### SRTS: John Stanford Int'l (2)
+
+**Name:** SRTS: John Stanford Int'l (2)
+
+**Time:** November 1st, 2026
+
+**Related Content:**
+
+Visit the [SRTS: John Stanford Int'l (2)](srts-john-stanford-intl-2/index.md) page to view the event's contribution report!
+
+---
+
+#### SRTS: John Stanford Int'l (1)
+
+**Name:** SRTS: John Stanford Int'l (1)
+
+**Time:** October 18th, 2026
+
+**Related Content:**
+
+Visit the [SRTS: John Stanford Int'l (1)](srts-john-stanford-intl-1/index.md) page to view the event's contribution report!
+
+---
+
+#### OTP Snohomish, WA
+
+**Name:** OTP Snohomish, WA
+
+**Time:** October 15th, 2026
+
+**Related Content:**
+
+Visit the [OTP Snohomish, WA](otp-snohomish-wa/index.md) page to view the event's contribution report!
+
+---
+
+#### Move Redmond: Downtown Redmond Walk & Talk
+
+**Name:** Move Redmond: Downtown Redmond Walk & Talk
+
+**Time:** October 8th, 2026
+
+**Related Content:**
+
+Visit the [Move Redmond: Downtown Redmond Walk & Talk](mr-downtown-redmond/index.md) page to view the event's contribution report!
+
+---
+
+#### Move Redmond: Marymoor Village Walk & Talk
+
+**Name:** Move Redmond: Marymoor Village Walk & Talk
+
+**Time:** October 2nd, 2026
+
+**Related Content:**
+
+Visit the [Move Redmond: Marymoor Village Walk & Talk](mr-marymoor-village/index.md) page to view the event's contribution report!
+
+---
+
 #### State of the Map US 2026
 
 **Name:** State of the Map US 2026
@@ -59,6 +131,90 @@ The [Mapping Momentum](../workspaces/mapping-momentum/index.md) report library b
 **Time:** June 11th - 13th, 2026
 
 **Location:** In-person: [The Madison Concourse Hotel and Governor's Club, 1 W Dayton St, Madison, WI 53703, US](https://maps.app.goo.gl/579X4yzt3XRimr6k9)
+
+---
+
+#### KCM Access Pathways
+
+**Name:** KCM Access Pathways
+
+**Time:** June 10th, 2026
+
+**Related Content:**
+
+Visit the [KCM Access Pathways](kcm-access-pathways/index.md) page to view the event's contribution report!
+
+---
+
+#### KCM Transit Route Facilities
+
+**Name:** KCM Transit Route Facilities
+
+**Time:** June 10th, 2026
+
+**Related Content:**
+
+Visit the [KCM Transit Route Facilities](kcm-transit-route-facilities/index.md) page to view the event's contribution report!
+
+---
+
+#### KCM Walk Audit
+
+**Name:** KCM Walk Audit
+
+**Time:** June 10th, 2026
+
+**Related Content:**
+
+Visit the [KCM Walk Audit](kcm-walk-audit/index.md) page to view the event's contribution report!
+
+---
+
+#### CTANW Leavenworth Walk/Roll
+
+**Name:** CTANW Leavenworth Walk/Roll
+
+**Time:** May 19th, 2026
+
+**Related Content:**
+
+Visit the [CTANW Leavenworth Walk/Roll](ctanw-leavenworth/index.md) page to view the event's contribution report!
+
+---
+
+#### GAAD 2026 Bremerton
+
+**Name:** GAAD 2026 Bremerton
+
+**Time:** May 15th, 2026
+
+**Related Content:**
+
+Visit the [GAAD 2026 Bremerton](gaad-2026-bremerton/index.md) page to view the event's contribution report!
+
+---
+
+#### GAAD 2026 Seattle
+
+**Name:** GAAD 2026 Seattle
+
+**Time:** May 15th, 2026
+
+**Related Content:**
+
+Visit the [GAAD 2026 Seattle](gaad-2026-seattle/index.md) page to view the event's contribution report!
+
+---
+
+#### GAAD 2026 Tacoma
+
+**Name:** GAAD 2026 Tacoma
+
+**Time:** May 15th, 2026
+
+**Related Content:**
+
+Visit the [GAAD 2026 Tacoma](gaad-2026-tacoma/index.md) page to view the event's contribution report!
 
 ---
 
@@ -77,6 +233,18 @@ The [Mapping Momentum](../workspaces/mapping-momentum/index.md) report library b
 **Related Content:**
 
 Visit the [CSUN 2026](csun26/index.md) page for more information!
+
+---
+
+#### SCLIO Goldendale
+
+**Name:** SCLIO Goldendale
+
+**Time:** September 3, 2025, to March 3, 2026
+
+**Related Content:**
+
+Visit the [SCLIO Goldendale](sclio-goldendale/index.md) page to view the project's contribution report!
 
 ---
 
@@ -150,3 +318,15 @@ Visit the [Clark County Walk/Roll Event](nda-vancouver/index.md) page to access 
 **Related Content:**
 
 Visit the [Mappy New Year 2026](mny26/index.md) page to access resources and guides!
+
+---
+
+#### Seattle Design Festival 2025
+
+**Name:** Seattle Design Festival 2025
+
+**Time:** August 16th, 2025
+
+**Related Content:**
+
+Visit the [Seattle Design Festival 2025](sdf-2025/index.md) page to view the event's contribution report!

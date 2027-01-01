@@ -1122,12 +1122,21 @@ nav = [
             "events/csun26/index.md",
             {"Event Summary Report" = "events/csun26/report.md"}
         ]},
+        {"Ctanw Leavenworth" = [ "events/ctanw-leavenworth/index.md" ]},
+        {"Gaad 2026 Bremerton" = [ "events/gaad-2026-bremerton/index.md" ]},
+        {"Gaad 2026 Seattle" = [ "events/gaad-2026-seattle/index.md" ]},
+        {"Gaad 2026 Tacoma" = [ "events/gaad-2026-tacoma/index.md" ]},
+        {"Kcm Access Pathways" = [ "events/kcm-access-pathways/index.md" ]},
+        {"Kcm Transit Route Facilities" = [ "events/kcm-transit-route-facilities/index.md" ]},
+        {"Kcm Walk Audit" = [ "events/kcm-walk-audit/index.md" ]},
         {"Mny26" = [
             "events/mny26/index.md",
             {"Mapping Guide" = "events/mny26/mapping-guide.md"},
             {"Event Summary Report" = "events/mny26/report.md"},
             {"Validation Guide" = "events/mny26/validation-guide.md"}
         ]},
+        {"Mr Downtown Redmond" = [ "events/mr-downtown-redmond/index.md" ]},
+        {"Mr Marymoor Village" = [ "events/mr-marymoor-village/index.md" ]},
         {"Nda Everett" = [ "events/nda-everett/index.md" ]},
         {"Nda Sedro Woolley" = [ "events/nda-sedro-woolley/index.md" ]},
         {"Nda Spanaway" = [ "events/nda-spanaway/index.md" ]},
@@ -1143,7 +1152,13 @@ nav = [
             {"Event Summary Report" = "events/olympia-connected/report.md"},
             {"Validation Guide" = "events/olympia-connected/validation-guide.md"}
         ]},
-        {"Oswmh" = [ "events/oswmh/index.md" ]}
+        {"Oswmh" = [ "events/oswmh/index.md" ]},
+        {"Otp Snohomish Wa" = [ "events/otp-snohomish-wa/index.md" ]},
+        {"Sclio Goldendale" = [ "events/sclio-goldendale/index.md" ]},
+        {"Sdf 2025" = [ "events/sdf-2025/index.md" ]},
+        {"Srts Cleveland" = [ "events/srts-cleveland/index.md" ]},
+        {"Srts John Stanford Intl 1" = [ "events/srts-john-stanford-intl-1/index.md" ]},
+        {"Srts John Stanford Intl 2" = [ "events/srts-john-stanford-intl-2/index.md" ]}
     ]},
     {"OpenSidewalks" = [
         "opensidewalks/index.md",

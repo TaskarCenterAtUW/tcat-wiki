@@ -73,11 +73,22 @@ const titleMapSource = {
     // --- Events ---
     csun: "CSUN",
     csun26: "CSUN 2026",
+    ctanw: "CTANW",
+    gaad: "GAAD",
+    kcm: "KCM",
     mny26: "Mappy New Year 2026",
+    "mr downtown redmond": "Move Redmond: Downtown Redmond Walk & Talk",
+    "mr marymoor village": "Move Redmond: Marymoor Village Walk & Talk",
     "olympia connected": "Olympia, Connected",
     nda: "NDA",
     oswmh: "OpenSidewalks Mappy Hours",
+    "otp snohomish wa": "OTP Snohomish, WA",
     otp26: "OpenThePaths 2026",
+    "sdf 2025": "Seattle Design Festival 2025",
+    srts: "SRTS",
+    "srts cleveland": "SRTS: Cleveland",
+    "srts john stanford intl 1": "SRTS: John Stanford Int'l (1)",
+    "srts john stanford intl 2": "SRTS: John Stanford Int'l (2)",
 
     // --- Tutorials ---
     "osw in osmustm": "OSW in the OSM US TM",
