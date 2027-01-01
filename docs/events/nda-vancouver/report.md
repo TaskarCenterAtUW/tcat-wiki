@@ -36,9 +36,9 @@ Gaiser Hall to Washington Street
 | Metric              | Value  |
 | :------------------ | :----- |
 | **Contributors**    | 22     |
-| **Total elements**  | 141    |
+| **Total elements**  | 148    |
 | **Nodes submitted** | 37     |
-| **Ways submitted**  | 104    |
+| **Ways submitted**  | 111    |
 | **Footways mapped** | 2.3 mi |
 
 #### What Was Observed
